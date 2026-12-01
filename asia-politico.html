@@ -44,24 +44,22 @@
     .wrap{max-width:none;width:281mm;padding:0;margin:0;}
     .print-page-body{display:flex; flex-direction:column; width:281mm; height:194mm;}
     .map-frame-screen{display:none !important;}
-    .print-title-bar{
-      display:flex; align-items:baseline; justify-content:space-between;
-      height:9mm; flex-shrink:0; border-bottom:0.4mm solid var(--ink);
-      margin-bottom:2mm; padding-bottom:1mm;
-    }
+    .print-title-bar{display:flex; justify-content:flex-end; height:4mm; flex-shrink:0; order:2; margin:0; padding:0; border:none;}
+    .print-title-bar > div:first-child{display:none !important;}
+    .print-title-bar .pt-meta br{display:none;}
     .print-title-bar h1{font-family:'Fraunces',serif;font-size:14pt;margin:0;}
-    .print-title-bar .pt-meta{font-family:'IBM Plex Mono',monospace;font-size:7pt;color:#333;text-align:right;line-height:1.5;}
+    .print-title-bar .pt-meta{font-family:'IBM Plex Mono',monospace;font-size:5.5pt;color:#333;text-align:right;line-height:4mm;}
     .print-title-bar .pt-cat{
       font-family:'IBM Plex Mono',monospace;font-size:7pt;background:var(--ink);color:var(--paper);
       padding:1mm 2.5mm;border-radius:1mm;margin-right:4mm;
     }
     .map-frame-print{
       margin:0 !important; padding:0 !important; border:none !important; background:var(--water) !important;
-      width:281mm !important; height:179mm !important; display:flex !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
       align-items:center; justify-content:center; overflow:hidden;
       border-radius:0 !important;
     }
-    .map-frame-print svg{display:block; width:198.2mm; height:178.42mm; flex-shrink:0;}
+    .map-frame-print svg{display:block; width:211.06mm; height:190mm; flex-shrink:0;}
   }
   header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
   .brand{display:flex;align-items:baseline;gap:10px;}
