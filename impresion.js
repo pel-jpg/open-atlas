@@ -8,6 +8,8 @@
   });}
   function fit(){
     reset();
+    var pr=document.createElement('div'); pr.style.cssText='position:absolute;visibility:hidden;width:100mm;height:1px';
+    document.body.appendChild(pr); var k=pr.getBoundingClientRect().width/100||3.7795; pr.remove(); /* px por mm en este contexto */
     frames().forEach(function(f){
       var r=f.getBoundingClientRect(); if(r.width<50||r.height<50) return;
       var s=f.querySelector('svg'); if(!s) return;
@@ -16,10 +18,10 @@
       var sr=s.getBoundingClientRect();
       if(sr.width>=r.width-3&&sr.height<=r.height+3) return; /* ya cabe sin recortes ni bandas */
       var a=vb[2]/vb[3];
-      var W=Math.min(r.width,(f.parentElement||f).getBoundingClientRect().width||r.width), H=r.height-2;
+      var W=Math.min(r.width,(f.parentElement||f).getBoundingClientRect().width||r.width), H=r.height-0.5*k;
       var w=Math.min(W,a*H), h=w/a;
-      f.style.setProperty('width',w+'px','important');
-      f.style.setProperty('height',h+'px','important');
+      f.style.setProperty('width',(w/k)+'mm','important');
+      f.style.setProperty('height',(h/k)+'mm','important');
       f.style.setProperty('margin','0 auto','important');
       s.style.setProperty('width','100%','important');
       s.style.setProperty('height','100%','important');
