@@ -32,10 +32,11 @@
       var vb=(s.getAttribute('viewBox')||'').trim().split(/[\s,]+/).map(Number);
       if(vb.length<4||!(vb[2]>0)||!(vb[3]>0)) return;
       var sr=s.getBoundingClientRect();
-      var fw=declared(f,'width',k)||r.width, fh=declared(f,'height',k)||r.height;
+      var fw=declared(f,'width',k)||r.width, fh=declared(f,'height',k)||declared(s,'height',k)||r.height;
       if(sr.width>=fw-3&&sr.height<=fh+3) return; /* ya cabe sin recortes ni bandas */
       var a=vb[2]/vb[3];
-      var dw=declared(f,'width',k), dh=declared(f,'height',k);
+      var dw=declared(f,'width',k)||declared(document.body,'width',k)||declared(document.documentElement,'width',k);
+      var dh=declared(f,'height',k)||declared(s,'height',k);
       var W=dw||Math.min(r.width,(f.parentElement||f).getBoundingClientRect().width||r.width), H=(dh||r.height)-0.5*k;
       var w=Math.min(W,a*H), h=w/a;
       f.style.setProperty('width',(w/k)+'mm','important');
