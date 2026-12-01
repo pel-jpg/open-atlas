@@ -27,7 +27,7 @@
   var img=ov.querySelector('img'),tt=ov.querySelector('h2'),gp=ov.querySelector('.ficha-grp'),tx=ov.querySelector('.ficha-txt'),dt=ov.querySelector('.ficha-dato'),xb=ov.querySelector('.ficha-x'),mr=ov.querySelector('.ficha-more'),lk=ov.querySelector('.ficha-link');
   var back=null;
   function open(n){var f=data[n];if(!f)return;
-    img.src=f.img;img.alt='Detalle: '+n.toLowerCase();tt.textContent=n;gp.textContent=f.grupo||'';tx.textContent=f.txt;
+    img.src=f.img;img.alt='Detalle: '+n.toLowerCase();tt.textContent=n;gp.textContent=f.grupo||'';gp.style.display=f.grupo?'':'none';tx.textContent=f.txt;
     if(f.dato){dt.textContent='Dato: '+f.dato;dt.style.display='';}else dt.style.display='none';
     if(f.link){lk.href=f.link;lk.textContent=(f.linktxt||'Ver en detalle')+' →';mr.style.display='';}else mr.style.display='none';
     back=document.activeElement;ov.hidden=false;xb.focus();}
