@@ -98,5 +98,11 @@
   var saved=null;
   window.addEventListener('beforeprint',function(){saved={x:V.x,y:V.y,w:V.w,h:V.h};V={x:B.x,y:B.y,w:B.w,h:B.h};apply();});
   window.addEventListener('afterprint',function(){if(saved){V=saved;saved=null;apply();}});
+  /* usado por buscador.js: encuadra una caja (en coordenadas del mapa) con algo de margen */
+  window.AtlasZoom={fit:function(x,y,w,h){
+    var minW=B.w/4;w=Math.max(w*1.5,minW);h=Math.max(h*1.5,minW*B.h/B.w);
+    var f=Math.max(w/B.w,h/B.h);V.w=B.w*f;V.h=B.h*f;clamp0();
+    V.x=x-V.w/2;V.y=y-V.h/2;clamp();apply();
+  },reset:function(){V={x:B.x,y:B.y,w:B.w,h:B.h};apply();}};
   apply();
 })();
