@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel para GoatCounter</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Panel gratuito y abierto para ver las estadísticas de GoatCounter con gráficos claros. Sin servidor, sin cookies, tus datos no salen de tu navegador.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <h1>Panel para GoatCounter</h1>
+    <div class="bar-actions">
+      <button id="btn-refresh" class="ghost" hidden>Actualizar</button>
+      <button id="btn-disconnect" class="ghost" hidden>Desconectar</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="connect" class="card">
+    <h2>Conecta tu GoatCounter</h2>
+    <p class="muted">Todo ocurre en tu navegador: la clave se guarda solo aquí y las peticiones van directamente a tu GoatCounter. No hay servidor intermedio ni cookies.</p>
+    <form id="form-connect" autocomplete="off">
+      <label>Dirección de tu GoatCounter
+        <input id="in-site" placeholder="misitio  (o  misitio.goatcounter.com)" value="atlasabierto" required>
+      </label>
+      <label>Clave de la API (solo lectura)
+        <input id="in-token" type="password" placeholder="Ajustes → API → Crear clave (permiso: leer estadísticas)" required>
+      </label>
+      <div class="row">
+        <button type="submit">Conectar</button>
+        <button type="button" id="btn-demo" class="ghost">Ver con datos de ejemplo</button>
+      </div>
+      <p id="msg" class="msg" role="status"></p>
+    </form>
+    <details>
+      <summary>¿Prefieres no usar una clave?</summary>
+      <p class="muted">En GoatCounter ve a Ajustes → Exportar, descarga el CSV y súbelo aquí. Verás visitas, páginas, referentes y países. Los navegadores y sistemas solo aparecen con la API.</p>
+      <input type="file" id="in-csv" accept=".csv,text/csv">
+    </details>
+  </section>
+
+  <section id="dash" hidden>
+    <div class="toolbar">
+      <div class="seg" id="seg-range" role="group" aria-label="Periodo">
+        <button data-d="7">7 días</button>
+        <button data-d="30" class="on">30 días</button>
+        <button data-d="90">90 días</button>
+      </div>
+      <div class="seg" id="seg-view" role="group" aria-label="Agrupar por">
+        <button data-v="day" class="on">Día</button>
+        <button data-v="week">Semana</button>
+        <button data-v="hour">Hora</button>
+      </div>
+      <span id="src" class="muted"></span>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="card">
+      <div class="card-h"><h2>Visitas</h2>
+        <button id="btn-note" class="ghost small">+ Anotar una fecha</button></div>
+      <div id="chart" class="chart" aria-label="Gráfico de visitas"></div>
+      <p class="muted small" id="chart-hint"></p>
+    </div>
+
+    <div class="card">
+      <h2>Horas con más visitas</h2>
+      <div id="hours" class="chart" aria-label="Visitas por hora del día"></div>
+      <p class="muted small" id="hours-hint"></p>
+    </div>
+
+    <div class="grid2">
+      <div class="card"><div class="card-h"><h2>Páginas más vistas</h2>
+        <button id="btn-groups" class="ghost small">Agrupar</button></div>
+        <div id="pages"></div></div>
+      <div class="card"><h2>De dónde llegan</h2><div id="refs"></div></div>
+      <div class="card"><h2>Países</h2><div id="locs"></div></div>
+      <div class="card"><h2>Dispositivos</h2><div id="devs"></div></div>
+    </div>
+    <p class="muted small foot">Proyecto abierto · licencia MIT · no es un producto oficial de GoatCounter.</p>
+  </section>
+</main>
+
+<dialog id="dlg-note">
+  <form method="dialog" id="form-note">
+    <h3>Anotar una fecha</h3>
+    <p class="muted small">Sirve para ver el efecto de un envío, una publicación o un cambio. Se guarda solo en este navegador.</p>
+    <label>Fecha <input type="date" id="note-date" required></label>
+    <label>Texto <input id="note-text" maxlength="40" placeholder="Envío a colegios" required></label>
+    <div class="row"><button value="ok">Guardar</button><button value="cancel" class="ghost" formnovalidate>Cancelar</button></div>
+    <ul id="note-list" class="notes"></ul>
+  </form>
+</dialog>
+
+<dialog id="dlg-groups">
+  <form method="dialog" id="form-groups">
+    <h3>Agrupar páginas</h3>
+    <p class="muted small">Una regla por línea con el formato <code>Nombre = texto que contiene la ruta</code>. Ejemplo: <code>España = /espana</code></p>
+    <textarea id="groups-text" rows="7" placeholder="España = /espana&#10;Europa = /europa"></textarea>
+    <div class="row"><button value="ok">Guardar</button><button value="cancel" class="ghost" formnovalidate>Cancelar</button></div>
+  </form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
