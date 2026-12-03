@@ -89,7 +89,8 @@
     .map-frame{margin:0 !important;border:none !important;padding:0 !important;
       width:194mm !important; height:279mm !important; display:flex !important;
       align-items:center; justify-content:center;}
-    .map-frame svg{display:block; width:193mm; height:279mm; flex-shrink:0;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:194mm; height:279mm; flex-shrink:0;}
   }
   .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
   .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
@@ -169,10 +170,6 @@
   .acts{margin-top:28px}
   .acts li{margin-bottom:6px}
   .src li{margin-bottom:6px;font-size:13.5px}
-  @media print{
-    .map-frame{background:#fff !important;width:281mm !important;height:179mm !important;}
-    .map-frame svg{width:281mm !important;height:162mm !important;}
-  }
   svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
   .map-frame{background:#F5EFE4 !important;}
   .olabel{fill:#2e2014;font-size:24px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}

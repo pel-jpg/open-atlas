@@ -82,14 +82,15 @@
   footer p{font-size:12.5px;color:var(--ink-soft);}
   @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
   @media print{
-    @page{ size: 210mm 297mm; margin: 8mm; }
-    html, body{background:#fff; margin:0 !important; padding:0 !important; width:194mm; height:281mm;}
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
     header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
-    .wrap{max-width:none;padding:0;margin:0;width:194mm;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
     .map-frame{margin:0 !important;border:none !important;padding:0 !important;
-      width:194mm !important; height:279mm !important; display:flex !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
       align-items:center; justify-content:center;}
-    .map-frame svg{display:block; width:194mm; height:265mm; flex-shrink:0;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
   }
   .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
   .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
@@ -169,10 +170,6 @@
   .acts{margin-top:28px}
   .acts li{margin-bottom:6px}
   .src li{margin-bottom:6px;font-size:13.5px}
-  @media print{
-    .map-frame{background:#fff !important;width:281mm !important;height:179mm !important;}
-    .map-frame svg{width:281mm !important;height:162mm !important;}
-  }
   svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
   .map-frame{background:#F5EFE4 !important;}
   .cap{fill:#7a6a58;font-size:46px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
@@ -224,7 +221,7 @@
       <span class="tag category">BIOLOGÍA</span>
       <span class="tag license">CC BY 4.0 — Basado en BodyParts3D</span>
       <span class="tag">Nivel: ESO</span>
-      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 vertical</button>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
     </div>
   <div class="details">
     <div>
