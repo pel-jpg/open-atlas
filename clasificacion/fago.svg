@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270"><rect width="400" height="270" fill="#E9EEF1"/>
+<rect x="-20" y="205" width="440" height="90" rx="40" fill="#cbd9c2" stroke="#7d9a70" stroke-width="3"/>
+<path d="M178 190 L107 200 L82 212" fill="none" stroke="#4c6f8a" stroke-width="4" stroke-linecap="round"/>
+<path d="M187 190 L146 200 L132 212" fill="none" stroke="#4c6f8a" stroke-width="4" stroke-linecap="round"/>
+<path d="M213 190 L254 200 L268 212" fill="none" stroke="#4c6f8a" stroke-width="4" stroke-linecap="round"/>
+<path d="M222 190 L293 200 L318 212" fill="none" stroke="#4c6f8a" stroke-width="4" stroke-linecap="round"/>
+<path d="M200 186 L200 150" stroke="#4c6f8a" stroke-width="2"/>
+<rect x="190" y="104" width="20" height="84" rx="4" fill="#5b87a8" stroke="#2f5a7a" stroke-width="3"/>
+<line x1="190" y1="112" x2="210" y2="112" stroke="#2f5a7a" stroke-width="2"/>
+<line x1="190" y1="124" x2="210" y2="124" stroke="#2f5a7a" stroke-width="2"/>
+<line x1="190" y1="136" x2="210" y2="136" stroke="#2f5a7a" stroke-width="2"/>
+<line x1="190" y1="148" x2="210" y2="148" stroke="#2f5a7a" stroke-width="2"/>
+<line x1="190" y1="160" x2="210" y2="160" stroke="#2f5a7a" stroke-width="2"/>
+<line x1="190" y1="172" x2="210" y2="172" stroke="#2f5a7a" stroke-width="2"/>
+<polygon points="176,196 224,196 214,186 186,186" fill="#2f5a7a"/>
+<rect x="184" y="96" width="32" height="10" rx="3" fill="#2f5a7a"/>
+<polygon points="200,6 252,34 252,82 200,104 148,82 148,34" fill="#e0a640" stroke="#8a5f12" stroke-width="4" stroke-linejoin="round"/>
+<path d="M174 36 q13 22 26 0 t26 0 M170 58 q15 24 30 0 t30 0 M176 80 q12 -16 24 0 t24 0" fill="none" stroke="#7a2a6b" stroke-width="5" stroke-linecap="round"/></svg>

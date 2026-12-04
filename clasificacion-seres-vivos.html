@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clasificación de los seres vivos — Los cinco reinos y los virus · Atlas Abierto</title>
+<meta name="description" content="Clasificación de los seres vivos para ESO: moneras, protoctistas, hongos, plantas, animales y virus, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/clasificacion-seres-vivos.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Clasificación de los seres vivos — Los cinco reinos y los virus · Atlas Abierto">
+<meta property="og:description" content="Clasificación de los seres vivos para ESO: moneras, protoctistas, hongos, plantas, animales y virus, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/clasificacion-seres-vivos.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:3200/1600;margin:0 auto;display:block}}
+  
+  .phcap{fill:#fff;font-style:italic;font-family:'IBM Plex Sans',sans-serif;font-weight:500;paint-order:stroke;stroke:rgba(20,15,8,.8);stroke-width:6px;stroke-linejoin:round;pointer-events:none}
+  .trl{fill:#9a6a12;font-size:21px;font-family:'IBM Plex Mono',monospace;letter-spacing:1.5px;font-weight:600}
+  .trv{fill:#2e2014;font-size:28px;font-family:'IBM Plex Sans',sans-serif;font-weight:500}
+  .brk{fill:#4B5A45;font-size:38px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .credit{fill:#7a6a58;font-size:20px;font-family:'IBM Plex Mono',monospace}
+  .wl{stroke:#2e2014;stroke-width:1.6;opacity:.45;display:none}
+  body.mudo svg .wl{display:inline}
+  .juego-on svg .wl{display:none}
+  body.mudo svg .brk,body.mudo svg .phcap{display:none !important}
+  body.mudo svg .legend-block text{display:inline !important}
+  .juego-on svg .legend-block text{display:inline !important}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"Clasificación de los seres vivos — Los cinco reinos y los virus","description":"Clasificación de los seres vivos para ESO: moneras, protoctistas, hongos, plantas, animales y virus, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/clasificacion-seres-vivos.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Biología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"Clasificación de los seres vivos","item":"https://atlasabierto.org/clasificacion-seres-vivos.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Clasificación de los seres vivos</div>
+    <h1>Clasificación de los seres vivos</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres y los rasgos para que el alumnado los escriba. Pulsa cualquier grupo para ver su <strong>ficha</strong> con la imagen ampliada, o <strong>Jugar</strong> para localizar cada grupo a partir de sus características.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3200 1600" width="3200" height="1600" role="img" aria-label="Lámina: clasificación de los seres vivos en cinco reinos y virus"><rect width="3200" height="1600" fill="#F5EFE4"/><g id="dibujo">
+<rect x="20" y="20" width="3160" height="1560" rx="14" fill="#F7F2E8" stroke="#a98c75" stroke-width="2"/>
+<text class="cap" x="1600" y="90" text-anchor="middle">Los cinco reinos de los seres vivos y los virus</text>
+<path d="M70 206 v-22 h500 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="320.0" y="168" text-anchor="middle">Procariotas · sin núcleo</text>
+<path d="M590 206 v-22 h2060 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="1620.0" y="168" text-anchor="middle">Eucariotas · con núcleo</text>
+<path d="M2710 206 v-22 h420 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="2920.0" y="168" text-anchor="middle">Acelulares</text>
+<rect x="70" y="220" width="500" height="1280" rx="22" fill="#FFFDF8" stroke="#B5563A" stroke-width="5"/>
+<path d="M70 242 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v63 h-500 z" fill="#F2DDD3"/>
+<line x1="70" y1="305" x2="570" y2="305" stroke="#B5563A" stroke-width="4"/>
+<clipPath id="cp-Mon0"><rect x="90" y="325" width="460" height="310" rx="14"/></clipPath>
+<image href="clasificacion/bact.webp" x="90" y="325" width="460" height="310" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Mon0)"/>
+<rect x="90" y="325" width="460" height="310" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="104" y="621" style="font-size:26px">Bacteria (S. aureus)</text>
+<clipPath id="cp-Mon1"><rect x="90" y="655" width="460" height="310" rx="14"/></clipPath>
+<image href="clasificacion/cian.webp" x="90" y="655" width="460" height="310" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Mon1)"/>
+<rect x="90" y="655" width="460" height="310" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="104" y="951" style="font-size:26px">Cianobacteria (Nostoc)</text>
+<g class="legend-block"><text class="trl" x="90" y="1009">CÉLULA</text></g>
+<text class="trv" x="90" y="1039">Procariota (sin núcleo)</text>
+<line class="wl" x1="90" y1="1043" x2="550" y2="1043"/><line class="wl" x1="90" y1="1073" x2="550" y2="1073"/>
+<g class="legend-block"><text class="trl" x="90" y="1109">ORGANIZACIÓN</text></g>
+<text class="trv" x="90" y="1139">Unicelular</text>
+<line class="wl" x1="90" y1="1143" x2="550" y2="1143"/><line class="wl" x1="90" y1="1173" x2="550" y2="1173"/>
+<g class="legend-block"><text class="trl" x="90" y="1209">NUTRICIÓN</text></g>
+<text class="trv" x="90" y="1239">Autótrofa o heterótrofa</text>
+<line class="wl" x1="90" y1="1243" x2="550" y2="1243"/><line class="wl" x1="90" y1="1273" x2="550" y2="1273"/>
+<g class="legend-block"><text class="trl" x="90" y="1309">PARED CELULAR</text></g>
+<text class="trv" x="90" y="1339">Sí (no es de celulosa)</text>
+<line class="wl" x1="90" y1="1343" x2="550" y2="1343"/><line class="wl" x1="90" y1="1373" x2="550" y2="1373"/>
+<g class="legend-block"><text class="trl" x="90" y="1409">EJEMPLOS</text></g>
+<text class="trv" x="90" y="1439">Bacterias y cianobacterias</text>
+<line class="wl" x1="90" y1="1443" x2="550" y2="1443"/><line class="wl" x1="90" y1="1473" x2="550" y2="1473"/>
+<rect x="590" y="220" width="500" height="1280" rx="22" fill="#FFFDF8" stroke="#2F7F86" stroke-width="5"/>
+<path d="M590 242 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v63 h-500 z" fill="#D5E8E9"/>
+<line x1="590" y1="305" x2="1090" y2="305" stroke="#2F7F86" stroke-width="4"/>
+<clipPath id="cp-Pro0"><rect x="610" y="325" width="460" height="380" rx="14"/></clipPath>
+<image href="clasificacion/prot.webp" x="610" y="325" width="460" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Pro0)"/>
+<rect x="610" y="325" width="460" height="380" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="624" y="691" style="font-size:26px">Paramecio (protozoo)</text>
+<clipPath id="cp-Pro1"><rect x="610" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/lami.webp" x="610" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Pro1)"/>
+<rect x="610" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="624" y="951" style="font-size:22px">Laminaria</text>
+<clipPath id="cp-Pro2"><rect x="848" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/ulva.webp" x="848" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Pro2)"/>
+<rect x="848" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="862" y="951" style="font-size:22px">Lechuga de mar</text>
+<g class="legend-block"><text class="trl" x="610" y="1009">CÉLULA</text></g>
+<text class="trv" x="610" y="1039">Eucariota (con núcleo)</text>
+<line class="wl" x1="610" y1="1043" x2="1070" y2="1043"/><line class="wl" x1="610" y1="1073" x2="1070" y2="1073"/>
+<g class="legend-block"><text class="trl" x="610" y="1109">ORGANIZACIÓN</text></g>
+<text class="trv" x="610" y="1139">Unicelular o pluricelular</text>
+<line class="wl" x1="610" y1="1143" x2="1070" y2="1143"/><line class="wl" x1="610" y1="1173" x2="1070" y2="1173"/>
+<g class="legend-block"><text class="trl" x="610" y="1209">NUTRICIÓN</text></g>
+<text class="trv" x="610" y="1239">Autótrofa (algas) o</text>
+<text class="trv" x="610" y="1269">heterótrofa (protozoos)</text>
+<line class="wl" x1="610" y1="1243" x2="1070" y2="1243"/><line class="wl" x1="610" y1="1273" x2="1070" y2="1273"/>
+<g class="legend-block"><text class="trl" x="610" y="1309">PARED CELULAR</text></g>
+<text class="trv" x="610" y="1339">Algas: sí · Protozoos: no</text>
+<line class="wl" x1="610" y1="1343" x2="1070" y2="1343"/><line class="wl" x1="610" y1="1373" x2="1070" y2="1373"/>
+<g class="legend-block"><text class="trl" x="610" y="1409">EJEMPLOS</text></g>
+<text class="trv" x="610" y="1439">Algas y protozoos</text>
+<line class="wl" x1="610" y1="1443" x2="1070" y2="1443"/><line class="wl" x1="610" y1="1473" x2="1070" y2="1473"/>
+<rect x="1110" y="220" width="500" height="1280" rx="22" fill="#FFFDF8" stroke="#7C5A8C" stroke-width="5"/>
+<path d="M1110 242 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v63 h-500 z" fill="#E6DCEB"/>
+<line x1="1110" y1="305" x2="1610" y2="305" stroke="#7C5A8C" stroke-width="4"/>
+<clipPath id="cp-Hon0"><rect x="1130" y="325" width="460" height="380" rx="14"/></clipPath>
+<image href="clasificacion/aman.webp" x="1130" y="325" width="460" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Hon0)"/>
+<rect x="1130" y="325" width="460" height="380" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="1144" y="691" style="font-size:26px">Amanita muscaria</text>
+<clipPath id="cp-Hon1"><rect x="1130" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/bole.webp" x="1130" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Hon1)"/>
+<rect x="1130" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="1144" y="951" style="font-size:22px">Boletus edulis</text>
+<clipPath id="cp-Hon2"><rect x="1368" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/cant.webp" x="1368" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Hon2)"/>
+<rect x="1368" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="1382" y="951" style="font-size:22px">Rebozuelo</text>
+<g class="legend-block"><text class="trl" x="1130" y="1009">CÉLULA</text></g>
+<text class="trv" x="1130" y="1039">Eucariota (con núcleo)</text>
+<line class="wl" x1="1130" y1="1043" x2="1590" y2="1043"/><line class="wl" x1="1130" y1="1073" x2="1590" y2="1073"/>
+<g class="legend-block"><text class="trl" x="1130" y="1109">ORGANIZACIÓN</text></g>
+<text class="trv" x="1130" y="1139">Unicelular o pluricelular</text>
+<line class="wl" x1="1130" y1="1143" x2="1590" y2="1143"/><line class="wl" x1="1130" y1="1173" x2="1590" y2="1173"/>
+<g class="legend-block"><text class="trl" x="1130" y="1209">NUTRICIÓN</text></g>
+<text class="trv" x="1130" y="1239">Heterótrofa, por absorción</text>
+<line class="wl" x1="1130" y1="1243" x2="1590" y2="1243"/><line class="wl" x1="1130" y1="1273" x2="1590" y2="1273"/>
+<g class="legend-block"><text class="trl" x="1130" y="1309">PARED CELULAR</text></g>
+<text class="trv" x="1130" y="1339">Sí, de quitina</text>
+<line class="wl" x1="1130" y1="1343" x2="1590" y2="1343"/><line class="wl" x1="1130" y1="1373" x2="1590" y2="1373"/>
+<g class="legend-block"><text class="trl" x="1130" y="1409">EJEMPLOS</text></g>
+<text class="trv" x="1130" y="1439">Setas, mohos y levaduras</text>
+<line class="wl" x1="1130" y1="1443" x2="1590" y2="1443"/><line class="wl" x1="1130" y1="1473" x2="1590" y2="1473"/>
+<rect x="1630" y="220" width="500" height="1280" rx="22" fill="#FFFDF8" stroke="#3F7D3A" stroke-width="5"/>
+<path d="M1630 242 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v63 h-500 z" fill="#DCEAD3"/>
+<line x1="1630" y1="305" x2="2130" y2="305" stroke="#3F7D3A" stroke-width="4"/>
+<clipPath id="cp-Pla0"><rect x="1650" y="325" width="460" height="380" rx="14"/></clipPath>
+<image href="clasificacion/enci.webp" x="1650" y="325" width="460" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Pla0)"/>
+<rect x="1650" y="325" width="460" height="380" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="1664" y="691" style="font-size:26px">Encina</text>
+<clipPath id="cp-Pla1"><rect x="1650" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/amap.webp" x="1650" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Pla1)"/>
+<rect x="1650" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="1664" y="951" style="font-size:22px">Amapola</text>
+<clipPath id="cp-Pla2"><rect x="1888" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/poli.webp" x="1888" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Pla2)"/>
+<rect x="1888" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="1902" y="951" style="font-size:22px">Helecho polipodio</text>
+<g class="legend-block"><text class="trl" x="1650" y="1009">CÉLULA</text></g>
+<text class="trv" x="1650" y="1039">Eucariota (con núcleo)</text>
+<line class="wl" x1="1650" y1="1043" x2="2110" y2="1043"/><line class="wl" x1="1650" y1="1073" x2="2110" y2="1073"/>
+<g class="legend-block"><text class="trl" x="1650" y="1109">ORGANIZACIÓN</text></g>
+<text class="trv" x="1650" y="1139">Pluricelular</text>
+<line class="wl" x1="1650" y1="1143" x2="2110" y2="1143"/><line class="wl" x1="1650" y1="1173" x2="2110" y2="1173"/>
+<g class="legend-block"><text class="trl" x="1650" y="1209">NUTRICIÓN</text></g>
+<text class="trv" x="1650" y="1239">Autótrofa (fotosíntesis)</text>
+<line class="wl" x1="1650" y1="1243" x2="2110" y2="1243"/><line class="wl" x1="1650" y1="1273" x2="2110" y2="1273"/>
+<g class="legend-block"><text class="trl" x="1650" y="1309">PARED CELULAR</text></g>
+<text class="trv" x="1650" y="1339">Sí, de celulosa</text>
+<line class="wl" x1="1650" y1="1343" x2="2110" y2="1343"/><line class="wl" x1="1650" y1="1373" x2="2110" y2="1373"/>
+<g class="legend-block"><text class="trl" x="1650" y="1409">EJEMPLOS</text></g>
+<text class="trv" x="1650" y="1439">Musgos, helechos, árboles</text>
+<line class="wl" x1="1650" y1="1443" x2="2110" y2="1443"/><line class="wl" x1="1650" y1="1473" x2="2110" y2="1473"/>
+<rect x="2150" y="220" width="500" height="1280" rx="22" fill="#FFFDF8" stroke="#C0862B" stroke-width="5"/>
+<path d="M2150 242 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v63 h-500 z" fill="#F3E4C6"/>
+<line x1="2150" y1="305" x2="2650" y2="305" stroke="#C0862B" stroke-width="4"/>
+<clipPath id="cp-Ani0"><rect x="2170" y="325" width="460" height="380" rx="14"/></clipPath>
+<image href="clasificacion/linc.webp" x="2170" y="325" width="460" height="380" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Ani0)"/>
+<rect x="2170" y="325" width="460" height="380" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="2184" y="691" style="font-size:26px">Lince ibérico</text>
+<clipPath id="cp-Ani1"><rect x="2170" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/abej.webp" x="2170" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Ani1)"/>
+<rect x="2170" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="2184" y="951" style="font-size:22px">Abeja de la miel</text>
+<clipPath id="cp-Ani2"><rect x="2408" y="725" width="222" height="240" rx="14"/></clipPath>
+<image href="clasificacion/buit.webp" x="2408" y="725" width="222" height="240" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Ani2)"/>
+<rect x="2408" y="725" width="222" height="240" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="2422" y="951" style="font-size:22px">Buitre leonino</text>
+<g class="legend-block"><text class="trl" x="2170" y="1009">CÉLULA</text></g>
+<text class="trv" x="2170" y="1039">Eucariota (con núcleo)</text>
+<line class="wl" x1="2170" y1="1043" x2="2630" y2="1043"/><line class="wl" x1="2170" y1="1073" x2="2630" y2="1073"/>
+<g class="legend-block"><text class="trl" x="2170" y="1109">ORGANIZACIÓN</text></g>
+<text class="trv" x="2170" y="1139">Pluricelular</text>
+<line class="wl" x1="2170" y1="1143" x2="2630" y2="1143"/><line class="wl" x1="2170" y1="1173" x2="2630" y2="1173"/>
+<g class="legend-block"><text class="trl" x="2170" y="1209">NUTRICIÓN</text></g>
+<text class="trv" x="2170" y="1239">Heterótrofa, por ingestión</text>
+<line class="wl" x1="2170" y1="1243" x2="2630" y2="1243"/><line class="wl" x1="2170" y1="1273" x2="2630" y2="1273"/>
+<g class="legend-block"><text class="trl" x="2170" y="1309">PARED CELULAR</text></g>
+<text class="trv" x="2170" y="1339">No tienen</text>
+<line class="wl" x1="2170" y1="1343" x2="2630" y2="1343"/><line class="wl" x1="2170" y1="1373" x2="2630" y2="1373"/>
+<g class="legend-block"><text class="trl" x="2170" y="1409">EJEMPLOS</text></g>
+<text class="trv" x="2170" y="1439">Invertebrados y vertebrados</text>
+<line class="wl" x1="2170" y1="1443" x2="2630" y2="1443"/><line class="wl" x1="2170" y1="1473" x2="2630" y2="1473"/>
+<rect x="2710" y="220" width="420" height="1280" rx="22" fill="#FFFDF8" stroke="#5A6676" stroke-width="5" stroke-dasharray="14 10"/>
+<path d="M2710 242 a22 22 0 0 1 22 -22 h376 a22 22 0 0 1 22 22 v63 h-420 z" fill="#E1E5EA"/>
+<line x1="2710" y1="305" x2="3130" y2="305" stroke="#5A6676" stroke-width="4"/>
+<clipPath id="cp-Vir0"><rect x="2730" y="325" width="380" height="370" rx="14"/></clipPath>
+<image href="clasificacion/virus.svg" x="2730" y="325" width="380" height="370" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Vir0)"/>
+<rect x="2730" y="325" width="380" height="370" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="2744" y="681" style="font-size:24px">Coronavirus (dibujo)</text>
+<clipPath id="cp-Vir1"><rect x="2730" y="715" width="380" height="250" rx="14"/></clipPath>
+<image href="clasificacion/fago.svg" x="2730" y="715" width="380" height="250" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-Vir1)"/>
+<rect x="2730" y="715" width="380" height="250" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/>
+<text class="phcap" x="2744" y="951" style="font-size:22px">Bacteriófago (dibujo)</text>
+<g class="legend-block"><text class="trl" x="2730" y="1009">CÉLULA</text></g>
+<text class="trv" x="2730" y="1039">No son células</text>
+<line class="wl" x1="2730" y1="1043" x2="3110" y2="1043"/><line class="wl" x1="2730" y1="1073" x2="3110" y2="1073"/>
+<g class="legend-block"><text class="trl" x="2730" y="1109">ESTRUCTURA</text></g>
+<text class="trv" x="2730" y="1139">Material genético +</text>
+<text class="trv" x="2730" y="1169">cubierta de proteínas</text>
+<line class="wl" x1="2730" y1="1143" x2="3110" y2="1143"/><line class="wl" x1="2730" y1="1173" x2="3110" y2="1173"/>
+<g class="legend-block"><text class="trl" x="2730" y="1209">NUTRICIÓN</text></g>
+<text class="trv" x="2730" y="1239">No se nutren</text>
+<line class="wl" x1="2730" y1="1243" x2="3110" y2="1243"/><line class="wl" x1="2730" y1="1273" x2="3110" y2="1273"/>
+<g class="legend-block"><text class="trl" x="2730" y="1309">REPRODUCCIÓN</text></g>
+<text class="trv" x="2730" y="1339">Solo dentro de una célula</text>
+<line class="wl" x1="2730" y1="1343" x2="3110" y2="1343"/><line class="wl" x1="2730" y1="1373" x2="3110" y2="1373"/>
+<g class="legend-block"><text class="trl" x="2730" y="1409">EJEMPLOS</text></g>
+<text class="trv" x="2730" y="1439">Gripe, covid, bacteriófagos</text>
+<line class="wl" x1="2730" y1="1443" x2="3110" y2="1443"/><line class="wl" x1="2730" y1="1473" x2="3110" y2="1473"/>
+<g class="legend-block"><text class="credit" x="1600" y="1556" text-anchor="middle">Fotos: iNaturalist (CC BY / CC0) y Wikimedia Commons (dominio público) · dibujos de virus: Atlas Abierto · autores y enlaces en la ficha de cada grupo y al pie de la página</text></g>
+</g><g id="hitzones"><path class="organo" data-cat="ti-clas" data-name="Moneras" d="M70 220 h500 v1280 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clas" data-name="Protoctistas" d="M590 220 h500 v1280 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clas" data-name="Hongos" d="M1110 220 h500 v1280 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clas" data-name="Plantas" d="M1630 220 h500 v1280 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clas" data-name="Animales" d="M2150 220 h500 v1280 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clas" data-name="Virus" d="M2710 220 h420 v1280 h-420Z" fill="transparent"/></g><g id="nombres"><text class="olabel" data-cat="ti-clas" data-name="Moneras" x="320.0" y="280" text-anchor="middle" style="font-size:54px;font-style:normal;font-weight:700">Moneras</text><text class="olabel" data-cat="ti-clas" data-name="Protoctistas" x="840.0" y="280" text-anchor="middle" style="font-size:54px;font-style:normal;font-weight:700">Protoctistas</text><text class="olabel" data-cat="ti-clas" data-name="Hongos" x="1360.0" y="280" text-anchor="middle" style="font-size:54px;font-style:normal;font-weight:700">Hongos</text><text class="olabel" data-cat="ti-clas" data-name="Plantas" x="1880.0" y="280" text-anchor="middle" style="font-size:54px;font-style:normal;font-weight:700">Plantas</text><text class="olabel" data-cat="ti-clas" data-name="Animales" x="2400.0" y="280" text-anchor="middle" style="font-size:54px;font-style:normal;font-weight:700">Animales</text><text class="olabel" data-cat="ti-clas" data-name="Virus" x="2920.0" y="280" text-anchor="middle" style="font-size:54px;font-style:normal;font-weight:700">Virus</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">BIOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Fotos de terceros acreditadas</span>
+      <span class="tag">Nivel: ESO · 1º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre esta lámina</h2>
+      <p>Los científicos agrupan a los seres vivos según lo que tienen en común. En 1º de ESO se estudian <strong>cinco reinos</strong>: <strong>moneras</strong>, <strong>protoctistas</strong>, <strong>hongos</strong>, <strong>plantas</strong> y <strong>animales</strong>. Para decidir a qué reino pertenece un ser vivo basta con hacerse tres preguntas: ¿tiene núcleo en sus células?, ¿es unicelular o pluricelular?, ¿cómo se alimenta? Los <strong>virus</strong> se muestran aparte porque no están formados por células.</p>
+      <h2>Cómo leerla</h2>
+      <ul>
+        <li><strong>Procariotas:</strong> células sin núcleo. Solo las moneras (bacterias y cianobacterias).</li>
+        <li><strong>Eucariotas:</strong> células con núcleo. Protoctistas, hongos, plantas y animales.</li>
+        <li><strong>Autótrofos y heterótrofos:</strong> las plantas y las algas fabrican su alimento; hongos y animales lo toman de otros seres.</li>
+        <li><strong>Pared celular:</strong> la tienen moneras, hongos (quitina), plantas (celulosa) y algas; los animales no.</li>
+        <li><strong>Virus:</strong> sin células; necesitan parasitar una célula para reproducirse.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado complete los rasgos de cada reino en las líneas en blanco.</li>
+        <li>Pulsar <strong>Jugar</strong> e identificar cada grupo a partir de sus características.</li>
+        <li>Clasificar seres vivos que el alumnado conozca (la levadura, la seta, el alga del plato de sushi) y justificar la respuesta.</li>
+        <li>Relacionar con <a href="celula-animal.html" style="color:#8a5a22">la célula animal</a> y <a href="celula-vegetal.html" style="color:#8a5a22">la célula vegetal</a>: ¿en qué se parecen y en qué se diferencian?</li>
+      </ul>
+      <h2 id="creditos">Fuente y licencia</h2><p>La estructura y los textos son originales de Atlas Abierto y se publican con licencia <strong>CC BY 4.0</strong>: puedes copiarlos, adaptarlos y usarlos citando Atlas Abierto (atlasabierto.org). Los dos dibujos de virus son originales de Atlas Abierto. Las <strong>fotografías</strong> son de terceros, con licencia libre, y conservan la suya:</p>
+      <ul class="src"><li>Bacteria (Staphylococcus aureus): Eric Erbe y Christopher Pooley (USDA-ARS) (dominio público), en <a href="https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus,_50,000x,_USDA,_ARS,_EMU.jpg" style="color:#8a5a22" rel="noopener">Wikimedia Commons</a>.</li><li>Cianobacteria (Nostoc): Jason Grant (CC BY), en <a href="https://www.inaturalist.org/observations/90745840" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Paramecio: Zihao Wang (CC BY), en <a href="https://www.inaturalist.org/observations/166490064" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Laminaria (Laminaria digitata): InAweofGod&#x27;sCreation (CC BY), en <a href="https://www.inaturalist.org/observations/768090" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Lechuga de mar (Ulva lactuca): sin atribución obligatoria (CC0), en <a href="https://www.inaturalist.org/observations/102359625" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Amanita muscaria: Jarro Nevsbaru (CC BY), en <a href="https://www.inaturalist.org/observations/316848962" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Boletus edulis: sin atribución obligatoria (CC0), en <a href="https://www.inaturalist.org/observations/187524159" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Rebozuelo (Cantharellus cibarius): Petra Caltová (CC BY), en <a href="https://www.inaturalist.org/observations/34913901" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Encina (Quercus ilex): Duarte Frade (CC BY), en <a href="https://www.inaturalist.org/observations/318922760" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Amapola (Papaver rhoeas): Kai Löhr (CC BY), en <a href="https://www.inaturalist.org/observations/253326803" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Helecho polipodio (Polypodium cambricum): zebedeugalinha (CC BY), en <a href="https://www.inaturalist.org/observations/333587253" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Lince ibérico (Lynx pardinus): Nils (CC BY), en <a href="https://www.inaturalist.org/observations/111290125" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Abeja de la miel (Apis mellifera): Albertus Horn (CC BY), en <a href="https://www.inaturalist.org/observations/42785968" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Buitre leonino (Gyps fulvus): Людмила Алимова (CC BY), en <a href="https://www.inaturalist.org/observations/236273282" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li></ul>
+      <p style="margin-top:12px">Licencias: <a href="https://creativecommons.org/licenses/by/4.0/deed.es" style="color:#8a5a22" rel="noopener">CC BY 4.0</a> (hay que citar al autor) y <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.es" style="color:#8a5a22" rel="noopener">CC0</a> / dominio público (uso libre). Las fotos se han recortado para encajar en la lámina.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">Biología: los seres vivos</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">6 grupos: 5 reinos y los virus</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Maquetación original de Atlas Abierto con fotografías libres</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente (las fotos, según sus autores)</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.</p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Moneras": {"grupo": "Procariotas · sin núcleo", "img": "ficha/clas-moneras.webp", "txt": "Reino de los seres vivos más pequeños y sencillos: bacterias y cianobacterias. Sus células son procariotas: no tienen núcleo, así que el ADN está suelto en el citoplasma. Son siempre unicelulares y tienen pared celular. Algunas, como las cianobacterias, hacen la fotosíntesis; otras se alimentan de materia orgánica.", "dato": "En un solo gramo de tierra hay millones de bacterias. Las cianobacterias fueron de los primeros seres vivos que liberaron oxígeno a la atmósfera.", "link": "https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus,_50,000x,_USDA,_ARS,_EMU.jpg", "linktxt": "Foto de la bacteria: Eric Erbe y Christopher Pooley, USDA-ARS (dominio público)"}, "Protoctistas": {"grupo": "Eucariotas · con núcleo", "img": "ficha/clas-protoctistas.webp", "txt": "Reino que reúne a los seres eucariotas más sencillos: las algas (que hacen la fotosíntesis) y los protozoos (que se alimentan de otros seres). Casi todos viven en el agua o en lugares muy húmedos. Pueden ser unicelulares, como el paramecio, o pluricelulares sencillos, como las algas pardas y verdes, que no forman verdaderos tejidos.", "dato": "Las algas microscópicas del fitoplancton producen buena parte del oxígeno que respiramos.", "link": "https://www.inaturalist.org/observations/166490064", "linktxt": "Foto del paramecio: Zihao Wang (CC BY) en iNaturalist"}, "Hongos": {"grupo": "Eucariotas · con núcleo", "img": "ficha/clas-hongos.webp", "txt": "Seres eucariotas que no hacen la fotosíntesis: son heterótrofos y se alimentan absorbiendo las sustancias de lo que descomponen (restos de plantas y animales). Su pared celular es de quitina. Pueden ser unicelulares (levaduras) o pluricelulares (setas y mohos). Lo que llamamos «seta» es solo el cuerpo que produce las esporas; el resto del hongo está bajo tierra.", "dato": "Las levaduras hacen que el pan suba y la masa fermente, y el moho Penicillium dio origen al primer antibiótico, la penicilina.", "link": "https://www.inaturalist.org/observations/316848962", "linktxt": "Foto de la amanita: Jarro Nevsbaru (CC BY) en iNaturalist"}, "Plantas": {"grupo": "Eucariotas · con núcleo", "img": "ficha/clas-plantas.webp", "txt": "Seres pluricelulares y eucariotas que fabrican su propio alimento mediante la fotosíntesis (son autótrofos). Sus células tienen pared de celulosa y cloroplastos. Incluye musgos, helechos, plantas con piñas como los pinos y plantas con flores como la amapola o los árboles de hoja ancha.", "dato": "Las plantas están fijas al suelo: por eso no pueden huir, pero sí producen su alimento con la luz del Sol.", "link": "https://www.inaturalist.org/observations/318922760", "linktxt": "Foto de la encina: Duarte Frade (CC BY) en iNaturalist"}, "Animales": {"grupo": "Eucariotas · con núcleo", "img": "ficha/clas-animales.webp", "txt": "Seres pluricelulares y eucariotas que no pueden fabricar su alimento: son heterótrofos y lo consiguen ingiriendo otros seres vivos. Sus células no tienen pared celular. La mayoría se mueve y tiene órganos de los sentidos. Se dividen en invertebrados (como la abeja) y vertebrados (como el lince o el buitre).", "dato": "Más del 95 % de las especies animales conocidas son invertebrados.", "link": "https://www.inaturalist.org/observations/111290125", "linktxt": "Foto del lince: Nils (CC BY) en iNaturalist"}, "Virus": {"grupo": "Acelulares · no son células", "img": "ficha/clas-virus.webp", "txt": "Los virus no están formados por células: son partículas muy simples, con material genético (ADN o ARN) envuelto en una cubierta de proteínas. No se nutren ni crecen y solo pueden reproducirse dentro de una célula a la que parasitan. Por eso no se incluyen en ninguno de los cinco reinos. Unos atacan a animales y plantas (gripe, covid) y otros a las bacterias (bacteriófagos).", "dato": "Los virus son miles de veces más pequeños que una célula: no se ven con un microscopio óptico normal."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261204a" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
