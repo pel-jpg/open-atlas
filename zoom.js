@@ -9,7 +9,8 @@
   var css=document.createElement('style');css.textContent=
    '.map-frame,.map-frame-screen{position:relative}'+
    '.zoom-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 8px;background:var(--paper,#f4efe0);border-bottom:1px solid var(--line-strong,#8a8f7d)}'+
-   '.zoom-ctl{display:flex;gap:6px}'+
+   '.zoom-ctl{display:flex;gap:6px;margin-left:auto}'+
+   '@media (pointer:coarse){.zoom-bar:not(:has(.busq)){display:none}}'+
    '.zoom-ctl button{width:34px;height:34px;border-radius:6px;border:1px solid var(--line-strong,#8a8f7d);background:var(--paper,#f4efe0);color:var(--ink,#22301F);font-size:21px;line-height:1;cursor:pointer;font-family:"IBM Plex Mono",monospace;padding:0}'+
    '.zoom-ctl button:hover{background:var(--ink,#22301F);color:var(--paper,#f4efe0)}'+
    '.zoom-ctl button[disabled]{opacity:.4;cursor:default}'+
@@ -24,10 +25,9 @@
    '@media print{.zoom-bar,.zoom-rot,.zoom-ctl{display:none !important}}';
   document.head.appendChild(css);
   var bar=document.createElement('div');bar.className='zoom-bar';
-  var hint=document.createElement('span');hint.className='zoom-hint';hint.innerHTML='<span class="pc">Ctrl + rueda para ampliar · arrastra para mover</span><span class="tc">Pulsa + para ampliar · luego arrastra o pellizca</span>';
   var ctl=document.createElement('div');ctl.className='zoom-ctl';
   ctl.innerHTML='<button type="button" data-z="in" aria-label="Ampliar" title="Ampliar">+</button><button type="button" data-z="out" aria-label="Reducir" title="Reducir">−</button><button type="button" data-z="reset" class="zr" aria-label="Vista completa" title="Vista completa">⤢</button>';
-  bar.appendChild(hint);bar.appendChild(ctl);frame.insertBefore(bar,frame.firstChild);
+  bar.appendChild(ctl);frame.insertBefore(bar,frame.firstChild);
   var rot=document.createElement('p');rot.className='zoom-rot';rot.textContent='Consejo: gira el móvil en horizontal para ver el mapa más grande.';frame.insertBefore(rot,bar);
   if(window.IntersectionObserver){try{new IntersectionObserver(function(en){ctl.classList.toggle('fuera',!en[0].isIntersecting);},{threshold:.15}).observe(frame);}catch(e){}}
   /* si el usuario amplía la página con el pellizco del navegador, los botones fijos quedan fuera de pantalla: seguimos la ventana visible */
@@ -100,7 +100,7 @@
   window.addEventListener('afterprint',function(){if(saved){V=saved;saved=null;apply();}});
   /* usado por buscador.js: encuadra una caja (en coordenadas del mapa) con algo de margen */
   window.AtlasZoom={fit:function(x,y,w,h){
-    var minW=B.w/4;w=Math.max(w*1.5,minW);h=Math.max(h*1.5,minW*B.h/B.w);
+    var minW=B.w/1.8;w=Math.max(w*2.5,minW);h=Math.max(h*2.5,minW*B.h/B.w);
     var f=Math.max(w/B.w,h/B.h);V.w=B.w*f;V.h=B.h*f;clamp0();
     V.x=x-V.w/2;V.y=y-V.h/2;clamp();apply();
   },reset:function(){V={x:B.x,y:B.y,w:B.w,h:B.h};apply();}};

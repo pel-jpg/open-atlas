@@ -71,6 +71,10 @@
       g.setAttribute('x',r.x-pad);g.setAttribute('y',r.y-pad);g.setAttribute('width',r.w+2*pad);g.setAttribute('height',r.h+2*pad);
       g.setAttribute('rx',pad);marca(g,'rgba(217,56,30,.15)');svg.appendChild(g);ring.push(g);
     }
+    if(r.w<u*3&&r.h<u*3){
+      var c=document.createElementNS(NS,'circle');c.setAttribute('cx',r.x+r.w/2);c.setAttribute('cy',r.y+r.h/2);c.setAttribute('r',(u*1.5).toFixed(2));
+      marca(c,'none');svg.appendChild(c);ring.push(c);
+    }
     var n=0;
     (function parpadeo(){if(!ring.length)return;n++;ring.forEach(function(g){g.style.opacity=(n%2)?'1':'.3';});if(n<9)timer=setTimeout(parpadeo,380);else timer=setTimeout(quitar,2500);})();
   }
@@ -96,7 +100,7 @@
    '.busq li.sel small,.busq li:hover small{color:inherit;opacity:.8}'+
    '.busq-msg{margin:0;padding:6px 10px;font-size:12.5px;background:#fff6d8;color:#5a4a1f;border-bottom:1px solid var(--line-strong,#8a8f7d)}'+
    'body.mudo .busq,body.juego-on .busq{display:none}'+
-   '@media (max-width:760px){.zoom-bar .zoom-hint{display:none}.busq{max-width:none;flex:1 1 auto}.busq input{height:40px;font-size:16px}}'+
+   '@media (max-width:760px){.busq{max-width:none;flex:1 1 auto}.busq input{height:40px;font-size:16px}}'+
    '@media print{.busq,.busq-msg,.busq-ring{display:none !important}}';
   document.head.appendChild(css);
 
