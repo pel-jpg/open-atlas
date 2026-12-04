@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clasificación de los animales — Vertebrados e invertebrados · Atlas Abierto</title>
+<meta name="description" content="Clasificación de los animales para ESO: peces, anfibios, reptiles, aves, mamíferos, poríferos, cnidarios, anélidos, moluscos, artrópodos y equinodermos, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/clasificacion-animales.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Clasificación de los animales — Vertebrados e invertebrados · Atlas Abierto">
+<meta property="og:description" content="Clasificación de los animales para ESO: peces, anfibios, reptiles, aves, mamíferos, poríferos, cnidarios, anélidos, moluscos, artrópodos y equinodermos, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/clasificacion-animales.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:3200/1600;margin:0 auto;display:block}}
+  
+  .phcap{fill:#fff;font-style:italic;font-family:'IBM Plex Sans',sans-serif;font-weight:500;paint-order:stroke;stroke:rgba(20,15,8,.8);stroke-width:6px;stroke-linejoin:round;pointer-events:none}
+  .trl{fill:#9a6a12;font-size:21px;font-family:'IBM Plex Mono',monospace;letter-spacing:1.5px;font-weight:600}
+  .trv{fill:#2e2014;font-size:28px;font-family:'IBM Plex Sans',sans-serif;font-weight:500}
+  .brk{fill:#4B5A45;font-size:38px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .credit{fill:#7a6a58;font-size:20px;font-family:'IBM Plex Mono',monospace}
+  .wl{stroke:#2e2014;stroke-width:1.6;opacity:.45;display:none}
+  body.mudo svg .wl{display:inline}
+  .juego-on svg .wl{display:none}
+  body.mudo svg .brk,body.mudo svg .phcap{display:none !important}
+  body.mudo svg .legend-block text{display:inline !important}
+  .juego-on svg .legend-block text{display:inline !important}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"Clasificación de los animales — Vertebrados e invertebrados","description":"Clasificación de los animales para ESO: peces, anfibios, reptiles, aves, mamíferos, poríferos, cnidarios, anélidos, moluscos, artrópodos y equinodermos, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/clasificacion-animales.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Biología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"Clasificación de los animales","item":"https://atlasabierto.org/clasificacion-animales.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Clasificación de los animales</div>
+    <h1>Clasificación de los animales</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres y los rasgos para que el alumnado los escriba. Pulsa cualquier grupo para ver su <strong>ficha</strong> con la imagen ampliada, o <strong>Jugar</strong> para localizar cada grupo a partir de sus características.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3200 1600" width="3200" height="1600" role="img" aria-label="Lámina: clasificación de los animales en vertebrados e invertebrados"><rect width="3200" height="1600" fill="#F5EFE4"/><g id="dibujo">
+<rect x="20" y="20" width="3160" height="1560" rx="14" fill="#F7F2E8" stroke="#a98c75" stroke-width="2"/>
+<text class="cap" x="1600" y="70" text-anchor="middle">Los grandes grupos de animales</text>
+<path d="M60 176 v-22 h3080 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="1600.0" y="142" text-anchor="middle">Vertebrados · con columna vertebral</text>
+<path d="M60 886 v-22 h3080 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="1600.0" y="852" text-anchor="middle">Invertebrados · sin columna vertebral</text>
+<rect x="60" y="190" width="600" height="620" rx="22" fill="#FFFDF8" stroke="#2F7FB0" stroke-width="5"/>
+<path d="M60 212 a22 22 0 0 1 22 -22 h556 a22 22 0 0 1 22 22 v48 h-600 z" fill="#dee9ec"/><line x1="60" y1="260" x2="660" y2="260" stroke="#2F7FB0" stroke-width="4"/>
+<clipPath id="cp-pece0"><rect x="80" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/peces1.webp" x="80" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-pece0)"/><rect x="80" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="92" y="464" style="font-size:23px">Trucha común</text>
+<clipPath id="cp-pece1"><rect x="368" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/peces2.webp" x="368" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-pece1)"/><rect x="368" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="380" y="464" style="font-size:23px">Pintarroja</text>
+<g class="legend-block"><text class="trl" x="80" y="512">PIEL</text></g><text class="trv" x="80" y="546">Escamas</text><line class="wl" x1="80" y1="566" x2="640" y2="566"/>
+<g class="legend-block"><text class="trl" x="80" y="590">RESPIRACIÓN</text></g><text class="trv" x="80" y="624">Branquias</text><line class="wl" x1="80" y1="644" x2="640" y2="644"/>
+<g class="legend-block"><text class="trl" x="80" y="668">REPRODUCCIÓN</text></g><text class="trv" x="80" y="702">Ovípara</text><line class="wl" x1="80" y1="722" x2="640" y2="722"/>
+<g class="legend-block"><text class="trl" x="80" y="746">TEMPERATURA</text></g><text class="trv" x="80" y="780">Variable (sangre fría)</text><line class="wl" x1="80" y1="800" x2="640" y2="800"/>
+<rect x="680" y="190" width="600" height="620" rx="22" fill="#FFFDF8" stroke="#4E9A4A" stroke-width="5"/>
+<path d="M680 212 a22 22 0 0 1 22 -22 h556 a22 22 0 0 1 22 22 v48 h-600 z" fill="#e3eddc"/><line x1="680" y1="260" x2="1280" y2="260" stroke="#4E9A4A" stroke-width="4"/>
+<clipPath id="cp-anfi0"><rect x="700" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/anfibios1.webp" x="700" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-anfi0)"/><rect x="700" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="712" y="464" style="font-size:23px">Ranita meridional</text>
+<clipPath id="cp-anfi1"><rect x="988" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/anfibios2.webp" x="988" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-anfi1)"/><rect x="988" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1000" y="464" style="font-size:23px">Salamandra</text>
+<g class="legend-block"><text class="trl" x="700" y="512">PIEL</text></g><text class="trv" x="700" y="546">Desnuda y húmeda</text><line class="wl" x1="700" y1="566" x2="1260" y2="566"/>
+<g class="legend-block"><text class="trl" x="700" y="590">RESPIRACIÓN</text></g><text class="trv" x="700" y="624">Branquias, pulmones y piel</text><line class="wl" x1="700" y1="644" x2="1260" y2="644"/>
+<g class="legend-block"><text class="trl" x="700" y="668">REPRODUCCIÓN</text></g><text class="trv" x="700" y="702">Ovípara, con metamorfosis</text><line class="wl" x1="700" y1="722" x2="1260" y2="722"/>
+<g class="legend-block"><text class="trl" x="700" y="746">TEMPERATURA</text></g><text class="trv" x="700" y="780">Variable (sangre fría)</text><line class="wl" x1="700" y1="800" x2="1260" y2="800"/>
+<rect x="1300" y="190" width="600" height="620" rx="22" fill="#FFFDF8" stroke="#8A7A2E" stroke-width="5"/>
+<path d="M1300 212 a22 22 0 0 1 22 -22 h556 a22 22 0 0 1 22 22 v48 h-600 z" fill="#ece8d8"/><line x1="1300" y1="260" x2="1900" y2="260" stroke="#8A7A2E" stroke-width="4"/>
+<clipPath id="cp-rept0"><rect x="1320" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/reptiles1.webp" x="1320" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-rept0)"/><rect x="1320" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1332" y="464" style="font-size:23px">Lagartija roquera</text>
+<clipPath id="cp-rept1"><rect x="1608" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/reptiles2.webp" x="1608" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-rept1)"/><rect x="1608" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1620" y="464" style="font-size:23px">Galápago leproso</text>
+<g class="legend-block"><text class="trl" x="1320" y="512">PIEL</text></g><text class="trv" x="1320" y="546">Escamas secas</text><line class="wl" x1="1320" y1="566" x2="1880" y2="566"/>
+<g class="legend-block"><text class="trl" x="1320" y="590">RESPIRACIÓN</text></g><text class="trv" x="1320" y="624">Pulmones</text><line class="wl" x1="1320" y1="644" x2="1880" y2="644"/>
+<g class="legend-block"><text class="trl" x="1320" y="668">REPRODUCCIÓN</text></g><text class="trv" x="1320" y="702">Ovípara (huevo con cáscara)</text><line class="wl" x1="1320" y1="722" x2="1880" y2="722"/>
+<g class="legend-block"><text class="trl" x="1320" y="746">TEMPERATURA</text></g><text class="trv" x="1320" y="780">Variable (sangre fría)</text><line class="wl" x1="1320" y1="800" x2="1880" y2="800"/>
+<rect x="1920" y="190" width="600" height="620" rx="22" fill="#FFFDF8" stroke="#C0602B" stroke-width="5"/>
+<path d="M1920 212 a22 22 0 0 1 22 -22 h556 a22 22 0 0 1 22 22 v48 h-600 z" fill="#f5e4d7"/><line x1="1920" y1="260" x2="2520" y2="260" stroke="#C0602B" stroke-width="4"/>
+<clipPath id="cp-aves0"><rect x="1940" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/aves1.webp" x="1940" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-aves0)"/><rect x="1940" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1952" y="464" style="font-size:23px">Cigüeña blanca</text>
+<clipPath id="cp-aves1"><rect x="2228" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/aves2.webp" x="2228" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-aves1)"/><rect x="2228" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2240" y="464" style="font-size:23px">Petirrojo</text>
+<g class="legend-block"><text class="trl" x="1940" y="512">PIEL</text></g><text class="trv" x="1940" y="546">Plumas</text><line class="wl" x1="1940" y1="566" x2="2500" y2="566"/>
+<g class="legend-block"><text class="trl" x="1940" y="590">RESPIRACIÓN</text></g><text class="trv" x="1940" y="624">Pulmones</text><line class="wl" x1="1940" y1="644" x2="2500" y2="644"/>
+<g class="legend-block"><text class="trl" x="1940" y="668">REPRODUCCIÓN</text></g><text class="trv" x="1940" y="702">Ovípara (huevo con cáscara)</text><line class="wl" x1="1940" y1="722" x2="2500" y2="722"/>
+<g class="legend-block"><text class="trl" x="1940" y="746">TEMPERATURA</text></g><text class="trv" x="1940" y="780">Constante (sangre caliente)</text><line class="wl" x1="1940" y1="800" x2="2500" y2="800"/>
+<rect x="2540" y="190" width="600" height="620" rx="22" fill="#FFFDF8" stroke="#9A4B3C" stroke-width="5"/>
+<path d="M2540 212 a22 22 0 0 1 22 -22 h556 a22 22 0 0 1 22 22 v48 h-600 z" fill="#efe1da"/><line x1="2540" y1="260" x2="3140" y2="260" stroke="#9A4B3C" stroke-width="4"/>
+<clipPath id="cp-mami0"><rect x="2560" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/mamiferos1.webp" x="2560" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-mami0)"/><rect x="2560" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2572" y="464" style="font-size:23px">Cabra montés</text>
+<clipPath id="cp-mami1"><rect x="2848" y="278" width="272" height="200" rx="14"/></clipPath><image href="clasificacion-animales/mamiferos2.webp" x="2848" y="278" width="272" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-mami1)"/><rect x="2848" y="278" width="272" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2860" y="464" style="font-size:23px">Delfín común</text>
+<g class="legend-block"><text class="trl" x="2560" y="512">PIEL</text></g><text class="trv" x="2560" y="546">Pelo</text><line class="wl" x1="2560" y1="566" x2="3120" y2="566"/>
+<g class="legend-block"><text class="trl" x="2560" y="590">RESPIRACIÓN</text></g><text class="trv" x="2560" y="624">Pulmones</text><line class="wl" x1="2560" y1="644" x2="3120" y2="644"/>
+<g class="legend-block"><text class="trl" x="2560" y="668">REPRODUCCIÓN</text></g><text class="trv" x="2560" y="702">Vivípara; crías con leche</text><line class="wl" x1="2560" y1="722" x2="3120" y2="722"/>
+<g class="legend-block"><text class="trl" x="2560" y="746">TEMPERATURA</text></g><text class="trv" x="2560" y="780">Constante (sangre caliente)</text><line class="wl" x1="2560" y1="800" x2="3120" y2="800"/>
+<rect x="60" y="900" width="500" height="620" rx="22" fill="#FFFDF8" stroke="#C99A2E" stroke-width="5"/>
+<path d="M60 922 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v48 h-500 z" fill="#f6edd8"/><line x1="60" y1="970" x2="560" y2="970" stroke="#C99A2E" stroke-width="4"/>
+<clipPath id="cp-pori0"><rect x="80" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/poriferos1.webp" x="80" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-pori0)"/><rect x="80" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="92" y="1174" style="font-size:23px">Esponja amarilla</text>
+<clipPath id="cp-pori1"><rect x="318" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/poriferos2.webp" x="318" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-pori1)"/><rect x="318" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="330" y="1174" style="font-size:23px">Esponja de mar</text>
+<g class="legend-block"><text class="trl" x="80" y="1222">CUERPO</text></g><text class="trv" x="80" y="1256">Con poros y sin órganos</text><line class="wl" x1="80" y1="1276" x2="540" y2="1276"/>
+<g class="legend-block"><text class="trl" x="80" y="1300">MOVIMIENTO</text></g><text class="trv" x="80" y="1334">Fijos al fondo</text><line class="wl" x1="80" y1="1354" x2="540" y2="1354"/>
+<g class="legend-block"><text class="trl" x="80" y="1378">ALIMENTACIÓN</text></g><text class="trv" x="80" y="1412">Filtran el agua</text><line class="wl" x1="80" y1="1432" x2="540" y2="1432"/>
+<g class="legend-block"><text class="trl" x="80" y="1456">HÁBITAT</text></g><text class="trv" x="80" y="1490">Acuáticos</text><line class="wl" x1="80" y1="1510" x2="540" y2="1510"/>
+<rect x="576" y="900" width="500" height="620" rx="22" fill="#FFFDF8" stroke="#B8588A" stroke-width="5"/>
+<path d="M576 922 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v48 h-500 z" fill="#f4e3e6"/><line x1="576" y1="970" x2="1076" y2="970" stroke="#B8588A" stroke-width="4"/>
+<clipPath id="cp-cnid0"><rect x="596" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/cnidarios1.webp" x="596" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-cnid0)"/><rect x="596" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="608" y="1174" style="font-size:23px">Anémona de mar</text>
+<clipPath id="cp-cnid1"><rect x="834" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/cnidarios2.webp" x="834" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-cnid1)"/><rect x="834" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="846" y="1174" style="font-size:23px">Medusa</text>
+<g class="legend-block"><text class="trl" x="596" y="1222">CUERPO</text></g><text class="trv" x="596" y="1256">Simetría radial</text><line class="wl" x1="596" y1="1276" x2="1056" y2="1276"/>
+<g class="legend-block"><text class="trl" x="596" y="1300">DEFENSA</text></g><text class="trv" x="596" y="1334">Tentáculos urticantes</text><line class="wl" x1="596" y1="1354" x2="1056" y2="1354"/>
+<g class="legend-block"><text class="trl" x="596" y="1378">FORMAS</text></g><text class="trv" x="596" y="1412">Pólipo y medusa</text><line class="wl" x1="596" y1="1432" x2="1056" y2="1432"/>
+<g class="legend-block"><text class="trl" x="596" y="1456">HÁBITAT</text></g><text class="trv" x="596" y="1490">Acuáticos</text><line class="wl" x1="596" y1="1510" x2="1056" y2="1510"/>
+<rect x="1092" y="900" width="500" height="620" rx="22" fill="#FFFDF8" stroke="#A0605A" stroke-width="5"/>
+<path d="M1092 922 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v48 h-500 z" fill="#f0e4df"/><line x1="1092" y1="970" x2="1592" y2="970" stroke="#A0605A" stroke-width="4"/>
+<clipPath id="cp-anel0"><rect x="1112" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/anelidos1.webp" x="1112" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-anel0)"/><rect x="1112" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1124" y="1174" style="font-size:23px">Lombriz de tierra</text>
+<clipPath id="cp-anel1"><rect x="1350" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/anelidos2.webp" x="1350" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-anel1)"/><rect x="1350" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1362" y="1174" style="font-size:23px">Sanguijuela</text>
+<g class="legend-block"><text class="trl" x="1112" y="1222">CUERPO</text></g><text class="trv" x="1112" y="1256">Blando, dividido en anillos</text><line class="wl" x1="1112" y1="1276" x2="1572" y2="1276"/>
+<g class="legend-block"><text class="trl" x="1112" y="1300">MOVIMIENTO</text></g><text class="trv" x="1112" y="1334">Reptan</text><line class="wl" x1="1112" y1="1354" x2="1572" y2="1354"/>
+<g class="legend-block"><text class="trl" x="1112" y="1378">RESPIRACIÓN</text></g><text class="trv" x="1112" y="1412">A través de la piel</text><line class="wl" x1="1112" y1="1432" x2="1572" y2="1432"/>
+<g class="legend-block"><text class="trl" x="1112" y="1456">HÁBITAT</text></g><text class="trv" x="1112" y="1490">Suelo húmedo y agua</text><line class="wl" x1="1112" y1="1510" x2="1572" y2="1510"/>
+<rect x="1608" y="900" width="500" height="620" rx="22" fill="#FFFDF8" stroke="#6A63A8" stroke-width="5"/>
+<path d="M1608 922 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v48 h-500 z" fill="#e7e4eb"/><line x1="1608" y1="970" x2="2108" y2="970" stroke="#6A63A8" stroke-width="4"/>
+<clipPath id="cp-molu0"><rect x="1628" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/moluscos1.webp" x="1628" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-molu0)"/><rect x="1628" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1640" y="1174" style="font-size:23px">Caracol común</text>
+<clipPath id="cp-molu1"><rect x="1866" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/moluscos2.webp" x="1866" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-molu1)"/><rect x="1866" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1878" y="1174" style="font-size:23px">Pulpo común</text>
+<g class="legend-block"><text class="trl" x="1628" y="1222">CUERPO</text></g><text class="trv" x="1628" y="1256">Blando, con o sin concha</text><line class="wl" x1="1628" y1="1276" x2="2088" y2="1276"/>
+<g class="legend-block"><text class="trl" x="1628" y="1300">MOVIMIENTO</text></g><text class="trv" x="1628" y="1334">Pie musculoso</text><line class="wl" x1="1628" y1="1354" x2="2088" y2="1354"/>
+<g class="legend-block"><text class="trl" x="1628" y="1378">RESPIRACIÓN</text></g><text class="trv" x="1628" y="1412">Branquias o pulmón</text><line class="wl" x1="1628" y1="1432" x2="2088" y2="1432"/>
+<g class="legend-block"><text class="trl" x="1628" y="1456">GRUPOS</text></g><text class="trv" x="1628" y="1490">Caracoles, mejillones, pulpos</text><line class="wl" x1="1628" y1="1510" x2="2088" y2="1510"/>
+<rect x="2124" y="900" width="500" height="620" rx="22" fill="#FFFDF8" stroke="#3F8F7C" stroke-width="5"/>
+<path d="M2124 922 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v48 h-500 z" fill="#e0ebe4"/><line x1="2124" y1="970" x2="2624" y2="970" stroke="#3F8F7C" stroke-width="4"/>
+<clipPath id="cp-artr0"><rect x="2144" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/artropodos1.webp" x="2144" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-artr0)"/><rect x="2144" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2156" y="1174" style="font-size:23px">Mariposa macaón</text>
+<clipPath id="cp-artr1"><rect x="2382" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/artropodos2.webp" x="2382" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-artr1)"/><rect x="2382" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2394" y="1174" style="font-size:23px">Araña de jardín</text>
+<g class="legend-block"><text class="trl" x="2144" y="1222">CUERPO</text></g><text class="trv" x="2144" y="1256">Patas articuladas</text><line class="wl" x1="2144" y1="1276" x2="2604" y2="1276"/>
+<g class="legend-block"><text class="trl" x="2144" y="1300">PROTECCIÓN</text></g><text class="trv" x="2144" y="1334">Exoesqueleto duro</text><line class="wl" x1="2144" y1="1354" x2="2604" y2="1354"/>
+<g class="legend-block"><text class="trl" x="2144" y="1378">GRUPOS</text></g><text class="trv" x="2144" y="1412">Insectos, arácnidos, crustáceos</text><line class="wl" x1="2144" y1="1432" x2="2604" y2="1432"/>
+<g class="legend-block"><text class="trl" x="2144" y="1456">HÁBITAT</text></g><text class="trv" x="2144" y="1490">Todos los ambientes</text><line class="wl" x1="2144" y1="1510" x2="2604" y2="1510"/>
+<rect x="2640" y="900" width="500" height="620" rx="22" fill="#FFFDF8" stroke="#D0743C" stroke-width="5"/>
+<path d="M2640 922 a22 22 0 0 1 22 -22 h456 a22 22 0 0 1 22 22 v48 h-500 z" fill="#f7e7da"/><line x1="2640" y1="970" x2="3140" y2="970" stroke="#D0743C" stroke-width="4"/>
+<clipPath id="cp-equi0"><rect x="2660" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/equinodermos1.webp" x="2660" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-equi0)"/><rect x="2660" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2672" y="1174" style="font-size:23px">Estrella de mar</text>
+<clipPath id="cp-equi1"><rect x="2898" y="988" width="222" height="200" rx="14"/></clipPath><image href="clasificacion-animales/equinodermos2.webp" x="2898" y="988" width="222" height="200" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-equi1)"/><rect x="2898" y="988" width="222" height="200" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2910" y="1174" style="font-size:23px">Erizo de mar</text>
+<g class="legend-block"><text class="trl" x="2660" y="1222">CUERPO</text></g><text class="trv" x="2660" y="1256">Simetría radial</text><line class="wl" x1="2660" y1="1276" x2="3120" y2="1276"/>
+<g class="legend-block"><text class="trl" x="2660" y="1300">PIEL</text></g><text class="trv" x="2660" y="1334">Con espinas</text><line class="wl" x1="2660" y1="1354" x2="3120" y2="1354"/>
+<g class="legend-block"><text class="trl" x="2660" y="1378">MOVIMIENTO</text></g><text class="trv" x="2660" y="1412">Pies ambulacrales</text><line class="wl" x1="2660" y1="1432" x2="3120" y2="1432"/>
+<g class="legend-block"><text class="trl" x="2660" y="1456">HÁBITAT</text></g><text class="trv" x="2660" y="1490">Marinos</text><line class="wl" x1="2660" y1="1510" x2="3120" y2="1510"/>
+<g class="legend-block"><text class="credit" x="1600" y="1556" text-anchor="middle">Fotos: iNaturalist (CC BY / CC0) · autores y enlaces en la ficha de cada grupo y al pie de la página</text></g></g><g id="hitzones"><path class="organo" data-cat="ti-clan" data-name="Peces" d="M60 190 h600 v620 h-600Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Anfibios" d="M680 190 h600 v620 h-600Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Reptiles" d="M1300 190 h600 v620 h-600Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Aves" d="M1920 190 h600 v620 h-600Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Mamíferos" d="M2540 190 h600 v620 h-600Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Poríferos" d="M60 900 h500 v620 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Cnidarios" d="M576 900 h500 v620 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Anélidos" d="M1092 900 h500 v620 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Moluscos" d="M1608 900 h500 v620 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Artrópodos" d="M2124 900 h500 v620 h-500Z" fill="transparent"/><path class="organo" data-cat="ti-clan" data-name="Equinodermos" d="M2640 900 h500 v620 h-500Z" fill="transparent"/></g><g id="nombres"><text class="olabel" data-cat="ti-clan" data-name="Peces" x="360.0" y="238" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Peces</text><text class="olabel" data-cat="ti-clan" data-name="Anfibios" x="980.0" y="238" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Anfibios</text><text class="olabel" data-cat="ti-clan" data-name="Reptiles" x="1600.0" y="238" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Reptiles</text><text class="olabel" data-cat="ti-clan" data-name="Aves" x="2220.0" y="238" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Aves</text><text class="olabel" data-cat="ti-clan" data-name="Mamíferos" x="2840.0" y="238" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Mamíferos</text><text class="olabel" data-cat="ti-clan" data-name="Poríferos" x="310.0" y="948" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Poríferos</text><text class="olabel" data-cat="ti-clan" data-name="Cnidarios" x="826.0" y="948" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Cnidarios</text><text class="olabel" data-cat="ti-clan" data-name="Anélidos" x="1342.0" y="948" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Anélidos</text><text class="olabel" data-cat="ti-clan" data-name="Moluscos" x="1858.0" y="948" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Moluscos</text><text class="olabel" data-cat="ti-clan" data-name="Artrópodos" x="2374.0" y="948" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Artrópodos</text><text class="olabel" data-cat="ti-clan" data-name="Equinodermos" x="2890.0" y="948" text-anchor="middle" style="font-size:44px;font-style:normal;font-weight:700">Equinodermos</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">BIOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Fotos de terceros acreditadas</span>
+      <span class="tag">Nivel: ESO · 1º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre esta lámina</h2>
+      <p>Los animales se agrupan según tengan o no <strong>columna vertebral</strong>. Los <strong>vertebrados</strong> (peces, anfibios, reptiles, aves y mamíferos) tienen esqueleto interno con columna vertebral; los <strong>invertebrados</strong> (poríferos, cnidarios, anélidos, moluscos, artrópodos y equinodermos) no la tienen y son la gran mayoría de las especies. Para identificar un grupo basta fijarse en la piel, la respiración, la reproducción y la temperatura del cuerpo.</p>
+      <h2>Cómo leerla</h2>
+      <ul>
+        <li><strong>Sangre fría y sangre caliente:</strong> peces, anfibios y reptiles cambian de temperatura con el ambiente; aves y mamíferos la mantienen constante.</li>
+        <li><strong>Ovíparos y vivíparos:</strong> casi todos ponen huevos; la mayoría de los mamíferos tienen crías que se desarrollan dentro de la madre.</li>
+        <li><strong>Simetría radial:</strong> cnidarios y equinodermos tienen el cuerpo organizado alrededor de un centro, como una estrella.</li>
+        <li><strong>Artrópodos:</strong> el grupo con más especies; su exoesqueleto y sus patas articuladas los distinguen.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado complete los rasgos de cada grupo en las líneas en blanco.</li>
+        <li>Pulsar <strong>Jugar</strong> e identificar cada grupo a partir de sus características.</li>
+        <li>Clasificar animales que el alumnado conozca (el delfín, el murciélago, el pulpo, la araña) y justificar la respuesta.</li>
+        <li>Volver a <a href="clasificacion-seres-vivos.html" style="color:#8a5a22">la clasificación de los seres vivos</a> para situar a los animales entre los cinco reinos.</li>
+      </ul>
+      <h2 id="creditos">Fuente y licencia</h2><p>La estructura y los textos son originales de Atlas Abierto y se publican con licencia <strong>CC BY 4.0</strong>: puedes copiarlos, adaptarlos y usarlos citando Atlas Abierto (atlasabierto.org). Las <strong>fotografías</strong> son de terceros, con licencia libre, y conservan la suya:</p>
+      <ul class="src"><li>Trucha común: mnauky (CC BY), en <a href="https://www.inaturalist.org/observations/410278367" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Pintarroja: Simon Colenutt (CC BY), en <a href="https://www.inaturalist.org/observations/236124309" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Ranita meridional: Martiño Cabana Otero (CC BY), en <a href="https://www.inaturalist.org/observations/148094637" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Salamandra: Ken-ichi Ueda (CC BY), en <a href="https://www.inaturalist.org/observations/294041" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Lagartija roquera: Hannes Dahm (CC BY), en <a href="https://www.inaturalist.org/observations/289604886" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Galápago leproso: Javier Sánchez Álvarez (CC BY), en <a href="https://www.inaturalist.org/observations/300193053" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Cigüeña blanca: Вячеслав Юсупов (CC BY), en <a href="https://www.inaturalist.org/observations/331422707" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Petirrojo: Alexis Tinker-Tsavalas (CC BY), en <a href="https://www.inaturalist.org/observations/19776476" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Cabra montés: Santiago Martín-Bravo (CC BY), en <a href="https://www.inaturalist.org/observations/184712298" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Delfín común: Cricket Raspet (CC BY), en <a href="https://www.inaturalist.org/observations/129718440" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Esponja amarilla: Donald Davesne (CC BY), en <a href="https://www.inaturalist.org/observations/264126807" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Esponja de mar: Vsevolod Rudyi (CC BY), en <a href="https://www.inaturalist.org/observations/383094694" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Anémona de mar: Donald Davesne (CC BY), en <a href="https://www.inaturalist.org/observations/252173532" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Medusa: Michiel de Groot (CC BY), en <a href="https://www.inaturalist.org/observations/22382538" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Lombriz de tierra: José Garrido (CC BY), en <a href="https://www.inaturalist.org/observations/49226260" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Sanguijuela: Claude Kolwelter (CC BY), en <a href="https://www.inaturalist.org/observations/40132577" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Caracol común: Alin (CC BY), en <a href="https://www.inaturalist.org/observations/363138870" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Pulpo común: Golfopolikayak (CC BY), en <a href="https://www.inaturalist.org/observations/299781028" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Mariposa macaón: Diego González Dopico (CC BY), en <a href="https://www.inaturalist.org/observations/203770159" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Araña de jardín: Tina Ellegaard Poulsen (CC BY), en <a href="https://www.inaturalist.org/observations/59807939" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Estrella de mar: Darren Obbard (CC BY), en <a href="https://www.inaturalist.org/observations/151512394" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Erizo de mar: Sarah Faulwetter (CC BY), en <a href="https://www.inaturalist.org/observations/289606213" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li></ul>
+      <p style="margin-top:12px">Licencias: <a href="https://creativecommons.org/licenses/by/4.0/deed.es" style="color:#8a5a22" rel="noopener">CC BY 4.0</a> (hay que citar al autor) y <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.es" style="color:#8a5a22" rel="noopener">CC0</a> (uso libre). Las fotos se han recortado para encajar en la lámina.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">Biología: los animales</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">11 grupos: 5 vertebrados y 6 invertebrados</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Maquetación original de Atlas Abierto con fotografías libres</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente (las fotos, según sus autores)</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.</p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Peces": {"grupo": "Vertebrados", "img": "ficha/clan-peces.webp", "txt": "Vertebrados acuáticos con el cuerpo cubierto de escamas, aletas para nadar y branquias para respirar. Son ovíparos y de sangre fría: su temperatura cambia con la del agua. Hay peces óseos (trucha, dorada) y cartilaginosos (tiburones, rayas, pintarroja).", "dato": "La pintarroja es un pequeño tiburón de nuestras costas: su esqueleto es de cartílago, no de hueso.", "link": "https://www.inaturalist.org/observations/410278367", "linktxt": "Foto: mnauky (CC BY) en iNaturalist"}, "Anfibios": {"grupo": "Vertebrados", "img": "ficha/clan-anfibios.webp", "txt": "Vertebrados de piel desnuda y húmeda. Las larvas (renacuajos) viven en el agua y respiran por branquias; los adultos tienen pulmones y respiran también por la piel. Son ovíparos, sufren una metamorfosis y son de sangre fría. Incluye ranas, sapos, tritones y salamandras.", "dato": "Respiran en parte por la piel, por eso necesitan vivir en lugares húmedos.", "link": "https://www.inaturalist.org/observations/148094637", "linktxt": "Foto: Martiño Cabana Otero (CC BY) en iNaturalist"}, "Reptiles": {"grupo": "Vertebrados", "img": "ficha/clan-reptiles.webp", "txt": "Vertebrados con la piel cubierta de escamas secas, que evitan perder agua. Respiran por pulmones, son ovíparos (ponen huevos con cáscara) y de sangre fría. Incluye lagartos, serpientes, tortugas y cocodrilos.", "dato": "Como son de sangre fría, los reptiles se calientan al sol para poder activarse.", "link": "https://www.inaturalist.org/observations/289604886", "linktxt": "Foto: Hannes Dahm (CC BY) en iNaturalist"}, "Aves": {"grupo": "Vertebrados", "img": "ficha/clan-aves.webp", "txt": "Vertebrados con el cuerpo cubierto de plumas, alas y pico sin dientes. Respiran por pulmones, son ovíparos (huevos con cáscara dura) y de sangre caliente: mantienen constante su temperatura. Casi todas pueden volar.", "dato": "Las plumas sirven para volar y para conservar el calor, pero no todas las aves vuelan: el avestruz y el pingüino no lo hacen.", "link": "https://www.inaturalist.org/observations/331422707", "linktxt": "Foto: Вячеслав Юсупов (CC BY) en iNaturalist"}, "Mamíferos": {"grupo": "Vertebrados", "img": "ficha/clan-mamiferos.webp", "txt": "Vertebrados con el cuerpo cubierto de pelo, que respiran por pulmones y son de sangre caliente. La mayoría son vivíparos: las crías se desarrollan dentro de la madre y se alimentan con la leche de sus mamas. Viven en tierra, en el agua y en el aire (murciélagos).", "dato": "El delfín vive en el mar, pero es un mamífero: respira aire por pulmones y amamanta a sus crías.", "link": "https://www.inaturalist.org/observations/184712298", "linktxt": "Foto: Santiago Martín-Bravo (CC BY) en iNaturalist"}, "Poríferos": {"grupo": "Invertebrados", "img": "ficha/clan-poriferos.webp", "txt": "Las esponjas son los animales más sencillos: no tienen órganos ni tejidos verdaderos y su cuerpo está lleno de poros por donde entra el agua. Viven fijas al fondo y se alimentan filtrando el agua. Son acuáticas, casi todas marinas.", "dato": "Durante siglos se usaron esponjas naturales para el aseo, hasta que aparecieron las sintéticas.", "link": "https://www.inaturalist.org/observations/264126807", "linktxt": "Foto: Donald Davesne (CC BY) en iNaturalist"}, "Cnidarios": {"grupo": "Invertebrados", "img": "ficha/clan-cnidarios.webp", "txt": "Animales acuáticos de cuerpo con simetría radial y tentáculos con células urticantes, que usan para defenderse y capturar presas. Pueden ser pólipos, fijos al fondo (anémonas, corales), o medusas, que flotan libremente.", "dato": "El picor que produce una medusa se debe a las células urticantes de sus tentáculos.", "link": "https://www.inaturalist.org/observations/252173532", "linktxt": "Foto: Donald Davesne (CC BY) en iNaturalist"}, "Anélidos": {"grupo": "Invertebrados", "img": "ficha/clan-anelidos.webp", "txt": "Gusanos de cuerpo blando, alargado y dividido en anillos. Muchos respiran a través de la piel, que debe estar húmeda. Viven en el suelo (lombriz de tierra), en agua dulce (sanguijuelas) o en el mar (poliquetos).", "dato": "La lombriz de tierra airea y abona el suelo al excavar galerías y alimentarse de materia en descomposición.", "link": "https://www.inaturalist.org/observations/49226260", "linktxt": "Foto: José Garrido (CC BY) en iNaturalist"}, "Moluscos": {"grupo": "Invertebrados", "img": "ficha/clan-moluscos.webp", "txt": "Animales de cuerpo blando, muchos con una concha protectora, que se mueven con un pie musculoso. Se dividen en gasterópodos (caracol), bivalvos (mejillón, almeja) y cefalópodos (pulpo, calamar). Respiran por branquias o por pulmón.", "dato": "El pulpo es un molusco sin concha, tiene tres corazones y es uno de los invertebrados más inteligentes.", "link": "https://www.inaturalist.org/observations/363138870", "linktxt": "Foto: Alin (CC BY) en iNaturalist"}, "Artrópodos": {"grupo": "Invertebrados", "img": "ficha/clan-artropodos.webp", "txt": "Es el grupo con más especies. Tienen el cuerpo protegido por un exoesqueleto duro y patas articuladas. Se dividen en insectos (tres pares de patas), arácnidos (cuatro pares), crustáceos y miriápodos (ciempiés y milpiés).", "dato": "Los insectos son más de la mitad de todas las especies animales conocidas.", "link": "https://www.inaturalist.org/observations/203770159", "linktxt": "Foto: Diego González Dopico (CC BY) en iNaturalist"}, "Equinodermos": {"grupo": "Invertebrados", "img": "ficha/clan-equinodermos.webp", "txt": "Animales marinos de simetría radial, con la piel espinosa y un esqueleto interno de placas calcáreas. Se mueven con pequeños pies ambulacrales. Incluyen las estrellas, los erizos y los pepinos de mar.", "dato": "Las estrellas de mar pueden regenerar un brazo perdido.", "link": "https://www.inaturalist.org/observations/151512394", "linktxt": "Foto: Darren Obbard (CC BY) en iNaturalist"}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261204b" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
