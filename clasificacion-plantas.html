@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clasificación de las plantas — Musgos, helechos, gimnospermas y angiospermas · Atlas Abierto</title>
+<meta name="description" content="Clasificación de las plantas para ESO: musgos, helechos, gimnospermas y angiospermas, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/clasificacion-plantas.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Clasificación de las plantas — Musgos, helechos, gimnospermas y angiospermas · Atlas Abierto">
+<meta property="og:description" content="Clasificación de las plantas para ESO: musgos, helechos, gimnospermas y angiospermas, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/clasificacion-plantas.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:3200/1600;margin:0 auto;display:block}}
+  
+  .phcap{fill:#fff;font-style:italic;font-family:'IBM Plex Sans',sans-serif;font-weight:500;paint-order:stroke;stroke:rgba(20,15,8,.8);stroke-width:6px;stroke-linejoin:round;pointer-events:none}
+  .trl{fill:#9a6a12;font-size:21px;font-family:'IBM Plex Mono',monospace;letter-spacing:1.5px;font-weight:600}
+  .trv{fill:#2e2014;font-size:28px;font-family:'IBM Plex Sans',sans-serif;font-weight:500}
+  .brk{fill:#4B5A45;font-size:38px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .credit{fill:#7a6a58;font-size:20px;font-family:'IBM Plex Mono',monospace}
+  .wl{stroke:#2e2014;stroke-width:1.6;opacity:.45;display:none}
+  body.mudo svg .wl{display:inline}
+  .juego-on svg .wl{display:none}
+  body.mudo svg .brk,body.mudo svg .phcap{display:none !important}
+  body.mudo svg .legend-block text{display:inline !important}
+  .juego-on svg .legend-block text{display:inline !important}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"Clasificación de las plantas — Musgos, helechos, gimnospermas y angiospermas","description":"Clasificación de las plantas para ESO: musgos, helechos, gimnospermas y angiospermas, con fotos reales, rasgos de cada grupo, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/clasificacion-plantas.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Biología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"Clasificación de las plantas","item":"https://atlasabierto.org/clasificacion-plantas.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Clasificación de las plantas</div>
+    <h1>Clasificación de las plantas</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres y los rasgos para que el alumnado los escriba. Pulsa cualquier grupo para ver su <strong>ficha</strong> con la imagen ampliada, o <strong>Jugar</strong> para localizar cada grupo a partir de sus características.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3200 1600" width="3200" height="1600" role="img" aria-label="Lámina: clasificación de las plantas en musgos, helechos, gimnospermas y angiospermas"><rect width="3200" height="1600" fill="#F5EFE4"/><g id="dibujo">
+<rect x="20" y="20" width="3160" height="1560" rx="14" fill="#F7F2E8" stroke="#a98c75" stroke-width="2"/>
+<text class="cap" x="1600" y="72" text-anchor="middle">Los grandes grupos de plantas</text>
+<path d="M78 198 v-22 h740 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="448.0" y="164" text-anchor="middle">Sin vasos conductores</text>
+<path d="M846 198 v-22 h2276 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="1984.0" y="164" text-anchor="middle">Con vasos conductores</text>
+<path d="M78 270 v-22 h1508 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="832.0" y="236" text-anchor="middle">Se reproducen por esporas</text>
+<path d="M1614 270 v-22 h1508 v22" fill="none" stroke="#7a6a58" stroke-width="3"/><text class="brk" x="2368.0" y="236" text-anchor="middle">Se reproducen por semillas</text>
+<rect x="78" y="290" width="740" height="1200" rx="24" fill="#FFFDF8" stroke="#5E9C45" stroke-width="5"/>
+<path d="M78 314 a24 24 0 0 1 24 -24 h692 a24 24 0 0 1 24 24 v66 h-740 z" fill="#e5eddb"/><line x1="78" y1="380" x2="818" y2="380" stroke="#5E9C45" stroke-width="4"/>
+<clipPath id="cp-musg0"><rect x="98" y="398" width="700" height="340" rx="14"/></clipPath><image href="clasificacion-plantas/musgos1.webp" x="98" y="398" width="700" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-musg0)"/><rect x="98" y="398" width="700" height="340" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="112" y="724" style="font-size:28px">Musgo (Polytrichum)</text>
+<clipPath id="cp-musg1"><rect x="98" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/musgos2.webp" x="98" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-musg1)"/><rect x="98" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="112" y="964" style="font-size:24px">Hepática</text>
+<clipPath id="cp-musg2"><rect x="456" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/musgos3.webp" x="456" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-musg2)"/><rect x="456" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="470" y="964" style="font-size:24px">Esfagno</text>
+<g class="legend-block"><text class="trl" x="98" y="1026">VASOS CONDUCTORES</text></g><text class="trv" x="98" y="1062">No tienen</text><line class="wl" x1="98" y1="1080" x2="798" y2="1080"/>
+<g class="legend-block"><text class="trl" x="98" y="1104">RAÍZ, TALLO Y HOJAS</text></g><text class="trv" x="98" y="1140">No verdaderos (con rizoides)</text><line class="wl" x1="98" y1="1158" x2="798" y2="1158"/>
+<g class="legend-block"><text class="trl" x="98" y="1182">REPRODUCCIÓN</text></g><text class="trv" x="98" y="1218">Por esporas</text><line class="wl" x1="98" y1="1236" x2="798" y2="1236"/>
+<g class="legend-block"><text class="trl" x="98" y="1260">SEMILLAS</text></g><text class="trv" x="98" y="1296">No tienen</text><line class="wl" x1="98" y1="1314" x2="798" y2="1314"/>
+<g class="legend-block"><text class="trl" x="98" y="1338">FLORES Y FRUTOS</text></g><text class="trv" x="98" y="1374">No tienen</text><line class="wl" x1="98" y1="1392" x2="798" y2="1392"/>
+<g class="legend-block"><text class="trl" x="98" y="1416">HÁBITAT</text></g><text class="trv" x="98" y="1452">Lugares húmedos y sombríos</text><line class="wl" x1="98" y1="1470" x2="798" y2="1470"/>
+<rect x="846" y="290" width="740" height="1200" rx="24" fill="#FFFDF8" stroke="#2E8B7A" stroke-width="5"/>
+<path d="M846 314 a24 24 0 0 1 24 -24 h692 a24 24 0 0 1 24 24 v66 h-740 z" fill="#deebe4"/><line x1="846" y1="380" x2="1586" y2="380" stroke="#2E8B7A" stroke-width="4"/>
+<clipPath id="cp-hele0"><rect x="866" y="398" width="700" height="340" rx="14"/></clipPath><image href="clasificacion-plantas/helechos1.webp" x="866" y="398" width="700" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-hele0)"/><rect x="866" y="398" width="700" height="340" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="880" y="724" style="font-size:28px">Helecho común</text>
+<clipPath id="cp-hele1"><rect x="866" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/helechos2.webp" x="866" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-hele1)"/><rect x="866" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="880" y="964" style="font-size:24px">Soros del polipodio</text>
+<clipPath id="cp-hele2"><rect x="1224" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/helechos3.webp" x="1224" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-hele2)"/><rect x="1224" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1238" y="964" style="font-size:24px">Helecho macho</text>
+<g class="legend-block"><text class="trl" x="866" y="1026">VASOS CONDUCTORES</text></g><text class="trv" x="866" y="1062">Sí tienen</text><line class="wl" x1="866" y1="1080" x2="1566" y2="1080"/>
+<g class="legend-block"><text class="trl" x="866" y="1104">RAÍZ, TALLO Y HOJAS</text></g><text class="trv" x="866" y="1140">Sí (hojas: frondes)</text><line class="wl" x1="866" y1="1158" x2="1566" y2="1158"/>
+<g class="legend-block"><text class="trl" x="866" y="1182">REPRODUCCIÓN</text></g><text class="trv" x="866" y="1218">Por esporas, en los soros</text><line class="wl" x1="866" y1="1236" x2="1566" y2="1236"/>
+<g class="legend-block"><text class="trl" x="866" y="1260">SEMILLAS</text></g><text class="trv" x="866" y="1296">No tienen</text><line class="wl" x1="866" y1="1314" x2="1566" y2="1314"/>
+<g class="legend-block"><text class="trl" x="866" y="1338">FLORES Y FRUTOS</text></g><text class="trv" x="866" y="1374">No tienen</text><line class="wl" x1="866" y1="1392" x2="1566" y2="1392"/>
+<g class="legend-block"><text class="trl" x="866" y="1416">HÁBITAT</text></g><text class="trv" x="866" y="1452">Zonas húmedas y umbrías</text><line class="wl" x1="866" y1="1470" x2="1566" y2="1470"/>
+<rect x="1614" y="290" width="740" height="1200" rx="24" fill="#FFFDF8" stroke="#8A6D3B" stroke-width="5"/>
+<path d="M1614 314 a24 24 0 0 1 24 -24 h692 a24 24 0 0 1 24 24 v66 h-740 z" fill="#ece6da"/><line x1="1614" y1="380" x2="2354" y2="380" stroke="#8A6D3B" stroke-width="4"/>
+<clipPath id="cp-gimn0"><rect x="1634" y="398" width="700" height="340" rx="14"/></clipPath><image href="clasificacion-plantas/gimnospermas1.webp" x="1634" y="398" width="700" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-gimn0)"/><rect x="1634" y="398" width="700" height="340" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1648" y="724" style="font-size:28px">Pino carrasco</text>
+<clipPath id="cp-gimn1"><rect x="1634" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/gimnospermas2.webp" x="1634" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-gimn1)"/><rect x="1634" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="1648" y="964" style="font-size:24px">Piñas</text>
+<clipPath id="cp-gimn2"><rect x="1992" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/gimnospermas3.webp" x="1992" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-gimn2)"/><rect x="1992" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2006" y="964" style="font-size:24px">Tejo</text>
+<g class="legend-block"><text class="trl" x="1634" y="1026">VASOS CONDUCTORES</text></g><text class="trv" x="1634" y="1062">Sí tienen</text><line class="wl" x1="1634" y1="1080" x2="2334" y2="1080"/>
+<g class="legend-block"><text class="trl" x="1634" y="1104">RAÍZ, TALLO Y HOJAS</text></g><text class="trv" x="1634" y="1140">Sí (hojas en aguja o escama)</text><line class="wl" x1="1634" y1="1158" x2="2334" y2="1158"/>
+<g class="legend-block"><text class="trl" x="1634" y="1182">REPRODUCCIÓN</text></g><text class="trv" x="1634" y="1218">Por semillas</text><line class="wl" x1="1634" y1="1236" x2="2334" y2="1236"/>
+<g class="legend-block"><text class="trl" x="1634" y="1260">SEMILLAS</text></g><text class="trv" x="1634" y="1296">Desnudas, en piñas o conos</text><line class="wl" x1="1634" y1="1314" x2="2334" y2="1314"/>
+<g class="legend-block"><text class="trl" x="1634" y="1338">FLORES Y FRUTOS</text></g><text class="trv" x="1634" y="1374">Sin flores vistosas ni frutos</text><line class="wl" x1="1634" y1="1392" x2="2334" y2="1392"/>
+<g class="legend-block"><text class="trl" x="1634" y="1416">HÁBITAT</text></g><text class="trv" x="1634" y="1452">Bosques de coníferas</text><line class="wl" x1="1634" y1="1470" x2="2334" y2="1470"/>
+<rect x="2382" y="290" width="740" height="1200" rx="24" fill="#FFFDF8" stroke="#C0527A" stroke-width="5"/>
+<path d="M2382 314 a24 24 0 0 1 24 -24 h692 a24 24 0 0 1 24 24 v66 h-740 z" fill="#f5e2e4"/><line x1="2382" y1="380" x2="3122" y2="380" stroke="#C0527A" stroke-width="4"/>
+<clipPath id="cp-angi0"><rect x="2402" y="398" width="700" height="340" rx="14"/></clipPath><image href="clasificacion-plantas/angiospermas1.webp" x="2402" y="398" width="700" height="340" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-angi0)"/><rect x="2402" y="398" width="700" height="340" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2416" y="724" style="font-size:28px">Amapola</text>
+<clipPath id="cp-angi1"><rect x="2402" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/angiospermas2.webp" x="2402" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-angi1)"/><rect x="2402" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2416" y="964" style="font-size:24px">Girasol</text>
+<clipPath id="cp-angi2"><rect x="2760" y="758" width="342" height="220" rx="14"/></clipPath><image href="clasificacion-plantas/angiospermas3.webp" x="2760" y="758" width="342" height="220" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-angi2)"/><rect x="2760" y="758" width="342" height="220" rx="14" fill="none" stroke="rgba(34,48,31,.25)" stroke-width="2"/><text class="phcap" x="2774" y="964" style="font-size:24px">Bellotas de encina</text>
+<g class="legend-block"><text class="trl" x="2402" y="1026">VASOS CONDUCTORES</text></g><text class="trv" x="2402" y="1062">Sí tienen</text><line class="wl" x1="2402" y1="1080" x2="3102" y2="1080"/>
+<g class="legend-block"><text class="trl" x="2402" y="1104">RAÍZ, TALLO Y HOJAS</text></g><text class="trv" x="2402" y="1140">Sí (hojas muy variadas)</text><line class="wl" x1="2402" y1="1158" x2="3102" y2="1158"/>
+<g class="legend-block"><text class="trl" x="2402" y="1182">REPRODUCCIÓN</text></g><text class="trv" x="2402" y="1218">Por semillas</text><line class="wl" x1="2402" y1="1236" x2="3102" y2="1236"/>
+<g class="legend-block"><text class="trl" x="2402" y="1260">SEMILLAS</text></g><text class="trv" x="2402" y="1296">Dentro de un fruto</text><line class="wl" x1="2402" y1="1314" x2="3102" y2="1314"/>
+<g class="legend-block"><text class="trl" x="2402" y="1338">FLORES Y FRUTOS</text></g><text class="trv" x="2402" y="1374">Sí tienen ambos</text><line class="wl" x1="2402" y1="1392" x2="3102" y2="1392"/>
+<g class="legend-block"><text class="trl" x="2402" y="1416">HÁBITAT</text></g><text class="trv" x="2402" y="1452">Casi todos los ambientes</text><line class="wl" x1="2402" y1="1470" x2="3102" y2="1470"/>
+<g class="legend-block"><text class="credit" x="1600" y="1544" text-anchor="middle">Fotos: iNaturalist (CC BY / CC0) · autores y enlaces en la ficha de cada grupo y al pie de la página</text></g></g><g id="hitzones"><path class="organo" data-cat="ti-clpl" data-name="Musgos" d="M78 290 h740 v1200 h-740Z" fill="transparent"/><path class="organo" data-cat="ti-clpl" data-name="Helechos" d="M846 290 h740 v1200 h-740Z" fill="transparent"/><path class="organo" data-cat="ti-clpl" data-name="Gimnospermas" d="M1614 290 h740 v1200 h-740Z" fill="transparent"/><path class="organo" data-cat="ti-clpl" data-name="Angiospermas" d="M2382 290 h740 v1200 h-740Z" fill="transparent"/></g><g id="nombres"><text class="olabel" data-cat="ti-clpl" data-name="Musgos" x="448.0" y="352" text-anchor="middle" style="font-size:52px;font-style:normal;font-weight:700">Musgos</text><text class="olabel" data-cat="ti-clpl" data-name="Helechos" x="1216.0" y="352" text-anchor="middle" style="font-size:52px;font-style:normal;font-weight:700">Helechos</text><text class="olabel" data-cat="ti-clpl" data-name="Gimnospermas" x="1984.0" y="352" text-anchor="middle" style="font-size:52px;font-style:normal;font-weight:700">Gimnospermas</text><text class="olabel" data-cat="ti-clpl" data-name="Angiospermas" x="2752.0" y="352" text-anchor="middle" style="font-size:52px;font-style:normal;font-weight:700">Angiospermas</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">BIOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Fotos de terceros acreditadas</span>
+      <span class="tag">Nivel: ESO · 1º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre esta lámina</h2>
+      <p>Las plantas se clasifican según tengan o no <strong>vasos conductores</strong> (tubos por los que circulan el agua y los nutrientes) y según se reproduzcan por <strong>esporas</strong> o por <strong>semillas</strong>. Así salen cuatro grandes grupos: <strong>musgos</strong>, <strong>helechos</strong>, <strong>gimnospermas</strong> y <strong>angiospermas</strong>.</p>
+      <h2>Cómo leerla</h2>
+      <ul>
+        <li><strong>Sin vasos conductores:</strong> los musgos, que por eso son pequeños y viven en sitios húmedos.</li>
+        <li><strong>Esporas:</strong> musgos y helechos. No hay flores ni semillas.</li>
+        <li><strong>Semillas desnudas:</strong> las gimnospermas las llevan al descubierto en piñas o conos.</li>
+        <li><strong>Flores y frutos:</strong> solo las angiospermas; el fruto protege las semillas.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado complete los rasgos de cada grupo en las líneas en blanco.</li>
+        <li>Pulsar <strong>Jugar</strong> e identificar cada grupo a partir de sus características.</li>
+        <li>Salir al patio o al parque, fotografiar tres plantas y clasificarlas con ayuda de la lámina.</li>
+        <li>Volver a <a href="clasificacion-seres-vivos.html" style="color:#8a5a22">la clasificación de los seres vivos</a> para situar a las plantas entre los cinco reinos.</li>
+      </ul>
+      <h2 id="creditos">Fuente y licencia</h2><p>La estructura y los textos son originales de Atlas Abierto y se publican con licencia <strong>CC BY 4.0</strong>: puedes copiarlos, adaptarlos y usarlos citando Atlas Abierto (atlasabierto.org). Las <strong>fotografías</strong> son de terceros, con licencia libre, y conservan la suya:</p>
+      <ul class="src"><li>Musgo (Polytrichum): Petr Kouba (CC BY), en <a href="https://www.inaturalist.org/observations/233243771" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Hepática: Radek Walkowiak (CC BY), en <a href="https://www.inaturalist.org/observations/64432452" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Esfagno: sin atribución obligatoria (CC0), en <a href="https://www.inaturalist.org/observations/35177171" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Helecho común: Nick Kleinschmidt (CC BY), en <a href="https://www.inaturalist.org/observations/196049523" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Soros del polipodio: Borja Fierro-Leva (CC BY), en <a href="https://www.inaturalist.org/observations/250858533" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Helecho macho: sin atribución obligatoria (CC0), en <a href="https://www.inaturalist.org/observations/325087923" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Pino carrasco: Oriol Sastre (CC BY), en <a href="https://www.inaturalist.org/observations/137257575" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Piñas: Mark (CC BY), en <a href="https://www.inaturalist.org/observations/182180777" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Tejo: Thibaud (CC BY), en <a href="https://www.inaturalist.org/observations/80939299" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Amapola: Andrew Bazdyrev (CC BY), en <a href="https://www.inaturalist.org/observations/48921922" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Girasol: Michelle W. （鍾偉瑋） (CC BY), en <a href="https://www.inaturalist.org/observations/61287321" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li><li>Bellotas de encina: Duarte Frade (CC BY), en <a href="https://www.inaturalist.org/observations/318922760" style="color:#8a5a22" rel="noopener">iNaturalist</a>.</li></ul>
+      <p style="margin-top:12px">Licencias: <a href="https://creativecommons.org/licenses/by/4.0/deed.es" style="color:#8a5a22" rel="noopener">CC BY 4.0</a> (hay que citar al autor) y <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.es" style="color:#8a5a22" rel="noopener">CC0</a> (uso libre). Las fotos se han recortado para encajar en la lámina.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">Biología: las plantas</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">4 grupos: musgos, helechos, gimnospermas y angiospermas</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Maquetación original de Atlas Abierto con fotografías libres</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente (las fotos, según sus autores)</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.</p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Musgos": {"grupo": "Plantas no vasculares", "img": "ficha/clpl-musgos.webp", "txt": "Plantas pequeñas que viven en lugares húmedos y sombríos. No tienen vasos conductores: absorben el agua por toda su superficie, por eso no pueden crecer mucho. No tienen raíz, tallo ni hojas verdaderos; se sujetan al suelo con unos filamentos llamados rizoides. Se reproducen por esporas, que se forman en unas cápsulas situadas en el extremo de finos tallitos. Incluye los musgos y las hepáticas.", "dato": "Los esfagnos forman las turberas y pueden absorber mucha más agua de la que pesan.", "link": "https://www.inaturalist.org/observations/233243771", "linktxt": "Foto: Petr Kouba (CC BY) en iNaturalist"}, "Helechos": {"grupo": "Plantas vasculares · sin semillas", "img": "ficha/clpl-helechos.webp", "txt": "Plantas con vasos conductores y con raíz, tallo y hojas verdaderos, pero sin flores ni semillas. Se reproducen por esporas, que se forman en los soros, esos puntitos del envés de las hojas (frondes). Viven en zonas húmedas y umbrías. Incluye los helechos y las colas de caballo.", "dato": "Hace unos 300 millones de años, enormes bosques de helechos y plantas parecidas dieron origen a buena parte del carbón que usamos.", "link": "https://www.inaturalist.org/observations/196049523", "linktxt": "Foto: Nick Kleinschmidt (CC BY) en iNaturalist"}, "Gimnospermas": {"grupo": "Plantas con semillas · sin flor", "img": "ficha/clpl-gimnospermas.webp", "txt": "Plantas con semillas «desnudas»: no están dentro de un fruto, sino al descubierto sobre las escamas de las piñas o conos. No tienen flores vistosas. Muchas son árboles o arbustos de hoja perenne, con hojas en forma de aguja o escama (coníferas). Incluye pinos, abetos, cipreses y tejos.", "dato": "Los piñones que comemos son las semillas de la piña del pino piñonero.", "link": "https://www.inaturalist.org/observations/137257575", "linktxt": "Foto: Oriol Sastre (CC BY) en iNaturalist"}, "Angiospermas": {"grupo": "Plantas con semillas · con flor", "img": "ficha/clpl-angiospermas.webp", "txt": "Es el grupo más numeroso de plantas. Tienen flores y, tras la fecundación, el ovario se transforma en un fruto que protege las semillas. Se dividen en monocotiledóneas (la semilla tiene una hoja embrionaria: trigo, maíz) y dicotiledóneas (tiene dos: judía, encina, amapola). Viven en casi todos los ambientes.", "dato": "Los insectos polinizan las flores mientras se alimentan de su néctar, y los animales ayudan a dispersar los frutos.", "link": "https://www.inaturalist.org/observations/48921922", "linktxt": "Foto: Andrew Bazdyrev (CC BY) en iNaturalist"}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261205a" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
