@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La costa — Acantilado, playa, flecha litoral y albufera · Atlas Abierto</title>
+<meta name="description" content="La costa para ESO: acantilado, plataforma de abrasión, cabo, farallón, bahía, playa, dunas, flecha litoral, albufera y marisma, en una vista en perspectiva. Con fichas, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/geologia-costa.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="La costa — Acantilado, playa, flecha litoral y albufera · Atlas Abierto">
+<meta property="og:description" content="La costa para ESO: acantilado, plataforma de abrasión, cabo, farallón, bahía, playa, dunas, flecha litoral, albufera y marisma, en una vista en perspectiva. Con fichas, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/geologia-costa.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:2520/1160;margin:0 auto;display:block}}
+  </style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"La costa — Acantilado, playa, flecha litoral y albufera","description":"La costa para ESO: acantilado, plataforma de abrasión, cabo, farallón, bahía, playa, dunas, flecha litoral, albufera y marisma, en una vista en perspectiva. Con fichas, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/geologia-costa.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"La costa — Acantilado, playa, flecha litoral y albufera","item":"https://atlasabierto.org/geologia-costa.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / La costa</div>
+    <h1>La costa</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres para que el alumnado los escriba. Pulsa cualquier estructura para ver su <strong>ficha</strong> con imagen ampliada y su función, o <strong>Jugar</strong> para localizar las partes señalándolas.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520 1160" width="2520" height="1160" role="img" aria-label="Lámina: la costa y sus formas"><rect width="2520" height="1160" fill="#F5EFE4"/><g id="dibujo"><rect x="20" y="20" width="2480" height="1120" rx="14" fill="#F8F2E7" stroke="#a98c75" stroke-width="2"/><text class="cap" x="1260" y="90" text-anchor="middle">La costa: formas de erosión y de acumulación</text><image href="geologia/costa.webp" x="500" y="150" width="1500" height="890"/><text class="sub" x="1260" y="1120" text-anchor="middle">Vista en perspectiva de una costa ideal: el relieve está exagerado.</text></g><g id="hitzones"><path class="organo" data-cat="ti-costa" data-name="Acantilado" d="M616 460 L612 460 L604 453 L598 452 L586 442 L582 442 L580 444 L570 443 L559 438 L552 433 L546 430 L542 430 L541 434 L530 434 L528 430 L525 428 L507 427 L506 432 L502 434 L502 436 L500 436 L500 440 L494 438 L494 431 L491 431 L490 435 L486 435 L482 430 L479 430 L477 430 L474 436 L470 436 L464 422 L460 422 L451 440 L432 439 L422 440 L421 436 L414 436 L406 456 L402 456 L398 449 L391 450 L388 452 L384 462 L378 470 L372 470 L368 468 L362 468 L358 470 L358 474 L354 478 L345 478 L336 474 L331 474 L326 479 L320 479 L319 477 L310 479 L306 476 L296 474 L292 470 L278 472 L275 478 L266 478 L265 475 L262 475 L262 480 L240 478 L233 482 L228 482 L222 480 L214 480 L213 476 L202 466 L200 466 L199 471 L189 470 L184 474 L176 474 L171 472 L170 468 L160 468 L151 458 L148 458 L144 462 L140 462 L138 460 L136 460 L134 462 L128 462 L128 459 L118 461 L106 460 L102 466 L92 468 L86 461 L67 460 L66 456 L61 454 L56 454 L54 455 L37 454 L36 450 L32 448 L32 452 L23 454 L22 456 L0 456 L0 592 L62 596 L76 598 L136 604 L136 606 L152 606 L170 612 L170 614 L182 614 L182 616 L190 616 L190 618 L202 620 L220 625 L223 622 L234 622 L241 615 L249 614 L256 609 L260 609 L280 618 L294 630 L298 630 L332 626 L332 624 L351 622 L356 620 L392 614 L395 610 L400 609 L400 606 L407 606 L408 603 L412 603 L412 601 L414 600 L422 598 L422 596 L426 596 L426 593 L433 592 L434 590 L438 590 L438 588 L442 588 L450 582 L454 582 L455 580 L459 580 L460 577 L466 575 L466 573 L470 572 L488 562 L494 562 L494 559 L504 556 L505 554 L517 550 L518 548 L527 545 L528 543 L539 540 L540 538 L544 538 L547 534 L560 529 L566 529 L569 526 L581 524 L595 518 L613 514 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Plataforma de abrasión" d="M577 527 L553 534 L533 545 L528 546 L527 548 L522 548 L521 550 L518 551 L515 554 L505 556 L504 559 L494 562 L494 564 L488 566 L488 567 L476 572 L474 574 L470 574 L459 580 L458 582 L450 586 L450 588 L446 588 L442 590 L434 594 L433 596 L426 597 L426 600 L422 600 L421 602 L412 604 L412 606 L407 606 L406 608 L402 609 L397 614 L364 618 L364 620 L336 624 L336 626 L320 626 L320 628 L297 631 L306 652 L312 669 L311 674 L304 674 L303 694 L296 696 L296 699 L292 699 L292 703 L286 704 L278 708 L274 708 L272 705 L270 705 L270 710 L256 712 L255 714 L230 714 L229 710 L221 710 L220 708 L218 708 L217 706 L214 704 L212 698 L208 698 L206 684 L206 656 L209 644 L218 630 L217 624 L202 622 L202 620 L187 619 L186 617 L179 617 L178 615 L162 613 L161 612 L153 610 L152 607 L136 606 L136 604 L96 602 L54 595 L0 593 L0 630 L14 630 L48 636 L90 640 L116 649 L148 656 L158 660 L168 661 L168 666 L166 668 L158 674 L132 704 L129 719 L130 734 L147 752 L150 752 L152 754 L165 758 L166 760 L170 760 L171 761 L182 762 L182 764 L244 764 L245 762 L252 762 L252 760 L277 756 L278 755 L290 752 L294 750 L302 748 L339 732 L360 715 L394 715 L412 712 L428 706 L432 706 L462 690 L480 674 L488 654 L484 640 L478 634 L465 626 L466 620 L566 566 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Cabo" d="M855 168 L856 176 L859 181 L860 190 L864 195 L866 206 L868 219 L882 219 L888 228 L893 256 L894 278 L902 276 L904 278 L917 328 L919 332 L924 332 L926 334 L932 356 L932 366 L938 384 L942 390 L946 405 L948 408 L954 409 L954 416 L956 416 L956 428 L960 428 L960 448 L965 463 L968 464 L968 470 L983 474 L992 474 L998 477 L1004 477 L1004 478 L1019 480 L1020 486 L1024 488 L1036 486 L1037 477 L1042 476 L1042 468 L1046 468 L1049 464 L1052 463 L1050 453 L1046 451 L1044 446 L1044 436 L1040 435 L1039 428 L1034 426 L1033 422 L1029 419 L1028 414 L1017 410 L1005 382 L1000 378 L994 369 L990 350 L985 338 L982 336 L979 316 L974 311 L971 290 L968 286 L962 272 L958 268 L956 259 L953 258 L951 248 L949 245 L946 244 L943 238 L938 235 L934 222 L930 220 L919 220 L918 218 L913 214 L910 200 L906 193 L902 191 L899 173 L896 165 L876 164 L861 166 Z M0 130 L0 456 L22 456 L24 451 L36 449 L40 451 L40 453 L46 453 L52 456 L54 456 L56 453 L61 453 L66 456 L68 460 L79 461 L88 460 L94 468 L98 466 L102 466 L106 460 L116 461 L128 458 L130 461 L134 461 L134 460 L144 461 L147 457 L151 457 L161 468 L170 468 L172 472 L178 474 L184 474 L188 470 L199 472 L200 467 L204 467 L216 479 L225 479 L228 482 L233 482 L238 478 L256 478 L262 482 L265 481 L266 477 L272 478 L276 476 L276 472 L292 470 L300 474 L304 474 L310 478 L326 478 L331 474 L353 478 L357 474 L357 470 L360 468 L367 467 L372 470 L378 470 L384 462 L388 452 L392 448 L398 448 L400 454 L404 455 L414 435 L421 436 L422 440 L427 440 L428 438 L450 441 L450 434 L455 432 L460 422 L464 422 L472 436 L474 436 L474 432 L477 430 L482 430 L486 434 L492 436 L494 439 L500 438 L502 433 L506 432 L506 428 L507 427 L524 428 L530 430 L530 434 L540 432 L541 429 L546 429 L558 438 L565 439 L568 442 L588 442 L598 452 L604 452 L612 458 L616 458 L618 427 L620 426 L620 422 L622 421 L627 362 L630 360 L632 352 L634 328 L636 326 L638 318 L644 311 L649 276 L654 272 L658 250 L662 246 L662 238 L666 238 L668 210 L670 209 L676 209 L677 197 L680 194 L677 186 L657 168 L646 149 L630 136 L620 130 L608 128 L600 132 L596 134 L584 134 L581 131 L553 140 L542 139 L536 143 L526 140 L518 140 L514 138 L506 140 L492 140 L488 142 L477 143 L474 141 L466 141 L460 138 L432 140 L422 136 L416 136 L405 130 L396 134 L386 132 L380 130 L356 130 L352 134 L346 134 L339 129 L330 132 L322 132 L320 134 L314 134 L311 131 L302 132 L300 130 L293 133 L287 134 L277 128 L260 128 L256 130 L246 131 L242 134 L232 133 L229 138 L220 138 L218 139 L214 139 L208 135 L201 136 L198 134 L182 138 L170 137 L168 134 L155 135 L152 138 L140 135 L136 138 L117 139 L102 144 L95 144 L82 138 L74 138 L67 133 L60 133 L48 129 L38 128 L34 130 L4 128 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Farallón" d="M401 624 L392 621 L384 622 L377 626 L372 632 L368 643 L368 656 L372 658 L372 662 L376 662 L376 666 L385 664 L394 666 L394 662 L398 662 L398 658 L400 658 L400 654 L406 654 L406 657 L412 656 L414 646 L406 630 Z M298 634 L280 619 L260 610 L256 610 L249 614 L243 614 L234 623 L224 622 L210 644 L206 656 L208 689 L212 691 L214 696 L226 696 L226 700 L231 697 L246 696 L252 700 L254 698 L260 699 L261 697 L268 697 L271 698 L271 692 L274 690 L279 689 L280 687 L286 687 L292 690 L292 686 L294 685 L295 682 L303 681 L304 674 L310 672 L306 652 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Bahía" d="M1090 562 L1084 548 L1080 544 L1080 540 L1035 542 L1024 540 L1016 537 L1014 532 L1008 530 L990 528 L942 513 L937 510 L915 504 L895 502 L888 500 L846 492 L725 494 L698 500 L632 508 L622 513 L595 520 L593 522 L578 525 L566 566 L514 593 L511 596 L494 605 L493 607 L488 608 L480 613 L480 616 L512 626 L526 627 L554 634 L599 640 L662 646 L700 648 L774 648 L869 644 L928 636 L962 630 L980 626 L992 624 L1038 610 L1039 608 L1044 608 L1045 606 L1061 600 L1078 588 L1088 576 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Playa" d="M614 514 L620 513 L625 510 L693 500 L725 494 L846 492 L888 500 L915 503 L962 517 L966 520 L972 520 L968 469 L966 468 L936 469 L919 474 L910 475 L902 479 L885 480 L864 480 L853 478 L826 477 L824 478 L788 478 L782 480 L748 478 L736 480 L720 480 L697 484 L680 484 L656 480 L640 474 L630 474 L618 468 L616 468 Z M1057 462 L1054 464 L1055 478 L1063 517 L1066 517 L1072 506 L1074 506 L1071 488 L1070 470 L1068 464 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Dunas" d="M616 466 L628 472 L638 473 L650 478 L660 478 L676 483 L694 484 L720 479 L736 480 L748 478 L782 479 L787 478 L824 478 L841 476 L867 480 L886 480 L906 477 L912 474 L920 474 L934 468 L967 468 L961 453 L960 428 L956 428 L956 416 L954 416 L953 408 L947 411 L918 414 L898 421 L891 421 L886 425 L854 428 L852 426 L844 423 L838 430 L830 430 L820 434 L806 434 L805 432 L795 430 L794 432 L786 432 L781 434 L768 434 L761 436 L752 436 L748 431 L744 434 L717 433 L716 434 L708 435 L691 423 L678 422 L662 414 L650 406 L640 404 L626 392 L624 392 L622 422 L620 423 L620 426 L618 427 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Flecha litoral" d="M1451 460 L1448 454 L1436 452 L1428 450 L1416 451 L1386 462 L1360 468 L1350 472 L1345 475 L1332 476 L1324 482 L1316 482 L1310 486 L1298 486 L1292 488 L1278 488 L1258 498 L1250 498 L1244 501 L1234 502 L1228 506 L1219 504 L1206 508 L1186 510 L1175 516 L1144 514 L1134 518 L1124 517 L1123 518 L1098 522 L1092 518 L1064 522 L1061 522 L1053 513 L1046 512 L1039 507 L1028 508 L1028 510 L1024 510 L1022 514 L1020 514 L1018 522 L1015 524 L1014 531 L1016 534 L1018 534 L1018 536 L1034 540 L1035 542 L1054 542 L1088 539 L1113 540 L1120 538 L1134 540 L1146 537 L1156 538 L1156 536 L1163 536 L1164 534 L1176 535 L1186 532 L1210 530 L1210 528 L1214 528 L1215 527 L1226 527 L1259 521 L1269 516 L1284 514 L1286 511 L1304 510 L1308 506 L1310 506 L1310 504 L1325 504 L1328 502 L1332 502 L1333 500 L1342 499 L1351 494 L1360 494 L1366 490 L1374 490 L1384 484 L1392 482 L1392 480 L1396 480 L1398 478 L1412 478 L1418 473 L1436 470 L1439 466 L1444 466 L1447 463 L1450 463 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Albufera" d="M1380 462 L1312 464 L1126 485 L1074 507 L1072 520 L1092 518 L1098 522 L1104 522 L1124 517 L1134 518 L1142 514 L1156 516 L1159 514 L1172 515 L1180 514 L1186 509 L1206 508 L1216 504 L1226 505 L1234 502 L1244 500 L1250 497 L1258 498 L1278 487 L1292 488 L1298 486 L1310 485 L1316 481 L1324 481 L1332 475 L1345 474 L1350 471 L1360 467 L1380 464 Z" fill="transparent"/><path class="organo" data-cat="ti-costa" data-name="Marisma" d="M1500 456 L1500 407 L1392 409 L1348 413 L1322 412 L1246 415 L1094 430 L1076 429 L1054 422 L1046 420 L1047 428 L1050 430 L1052 437 L1058 442 L1058 448 L1062 448 L1064 456 L1070 465 L1072 488 L1075 505 L1126 484 L1311 464 L1390 460 L1396 457 L1423 450 L1430 450 L1446 454 L1450 458 Z" fill="transparent"/></g><g id="nombres"><polyline class="leader" points="470,718 817,703" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="817" cy="703" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Acantilado" x="460" y="730" text-anchor="end">Acantilado</text><text class="sub" x="460" y="766" text-anchor="end" data-for="Acantilado">pared rocosa sobre el mar</text><polyline class="leader" points="470,968 674,868" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="674" cy="868" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Plataforma de abrasión" x="460" y="980" text-anchor="end">Plataforma de abrasión</text><text class="sub" x="460" y="1016" text-anchor="end" data-for="Plataforma de abrasión">suelo plano que deja el mar</text><polyline class="leader" points="470,468 860,480" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="860" cy="480" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Cabo" x="460" y="480" text-anchor="end">Cabo</text><text class="sub" x="460" y="516" text-anchor="end" data-for="Cabo">punta que entra en el mar</text><polyline class="leader" points="470,843 759,803" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="759" cy="803" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Farallón" x="460" y="855" text-anchor="end">Farallón</text><text class="sub" x="460" y="891" text-anchor="end" data-for="Farallón">roca aislada junto a la costa</text><polyline class="leader" points="2030,998 1290,720" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1290" cy="720" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Bahía" x="2040" y="1010" text-anchor="start">Bahía</text><text class="sub" x="2040" y="1046" text-anchor="start" data-for="Bahía">entrante del mar</text><polyline class="leader" points="2030,873 1335,643" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1335" cy="643" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Playa" x="2040" y="885" text-anchor="start">Playa</text><text class="sub" x="2040" y="921" text-anchor="start" data-for="Playa">arena que dejan las olas</text><polyline class="leader" points="470,593 1260,588" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1260" cy="588" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Dunas" x="460" y="605" text-anchor="end">Dunas</text><text class="sub" x="460" y="641" text-anchor="end" data-for="Dunas">arena que amontona el viento</text><polyline class="leader" points="2030,748 1535,674" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1535" cy="674" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Flecha litoral" x="2040" y="760" text-anchor="start">Flecha litoral</text><text class="sub" x="2040" y="796" text-anchor="start" data-for="Flecha litoral">lengua de arena en el mar</text><polyline class="leader" points="2030,623 1669,647" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1669" cy="647" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Albufera" x="2040" y="635" text-anchor="start">Albufera</text><text class="sub" x="2040" y="671" text-anchor="start" data-for="Albufera">laguna cerrada por arena</text><polyline class="leader" points="2030,498 1750,598" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1750" cy="598" r="7"/><text class="olabel" data-cat="ti-costa" data-name="Marisma" x="2040" y="510" text-anchor="start">Marisma</text><text class="sub" x="2040" y="546" text-anchor="start" data-for="Marisma">terreno bajo que se inunda</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">GEOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Dibujo original</span>
+      <span class="tag">Nivel: ESO · 1º y 4º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este dibujo</h2>
+      <p>La <strong>costa</strong> es la franja donde se encuentran la tierra y el mar. El oleaje, las corrientes y el viento la van modelando: en unos sitios <strong>erosionan</strong> y la costa retrocede; en otros <strong>depositan</strong> arena y la costa avanza. Esta lámina muestra una costa ideal con <strong>10 partes</strong> señaladas: las que forma la erosión (el <strong>acantilado</strong>, la <strong>plataforma de abrasión</strong>, el <strong>cabo</strong> y el <strong>farallón</strong>) y las que forma la acumulación de sedimentos (la <strong>bahía</strong>, la <strong>playa</strong>, las <strong>dunas</strong>, la <strong>flecha litoral</strong>, la <strong>albufera</strong> y la <strong>marisma</strong>).</p>
+      <h2>Cómo leerlo</h2>
+      <ul>
+        <li><strong>A la izquierda, costa alta:</strong> el mar golpea la base de la roca y forma un acantilado. Al retroceder, deja una plataforma de abrasión y, a veces, rocas sueltas, los farallones.</li>
+        <li><strong>En el centro, costa baja:</strong> en la bahía el oleaje llega suave y la arena se acumula en la playa; detrás, el viento forma dunas.</li>
+        <li><strong>A la derecha</strong>, las corrientes costeras transportan arena a lo largo de la costa y forman una flecha litoral. Detrás queda una laguna, la albufera, y una marisma en sus orillas.</li>
+        <li><strong>Es una costa ideal</strong>: se ha generado por ordenador en perspectiva, con el relieve exagerado para que se vean bien todas las partes.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado escriba el nombre de las 10 partes de la costa.</li>
+        <li>Pulsar <strong>Jugar</strong> y localizar las 10 partes.</li>
+        <li>Clasificar las 10 partes en dos columnas: formadas por <strong>erosión</strong> y formadas por <strong>acumulación</strong>.</li>
+        <li>Buscar en el mapa de <a href="espana-costeros.html" style="color:#8a5a22">accidentes costeros de España</a> ejemplos reales de cabos, bahías y albuferas.</li>
+        <li>Relacionar con las láminas del <a href="geologia-rio.html" style="color:#8a5a22">río</a> y del <a href="geologia-glaciar.html" style="color:#8a5a22">glaciar</a>: son tres agentes geológicos que modelan el relieve.</li>
+      </ul>
+      <h2>Fuente y licencia</h2><p>Lámina original de Atlas Abierto: imagen generada por ordenador a partir de un terreno sintético (no representa una costa real), con las formas del litoral que se estudian en la ESO. Licencia CC BY 4.0: puede copiarse y adaptarse citando la fuente.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">GEOLOGÍA: EL RELIEVE Y LOS AGENTES GEOLÓGICOS</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">10 estructuras</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Dibujo original de Atlas Abierto</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Acantilado": {"grupo": "", "img": "ficha/geo-acantilado.webp?v=1", "txt": "Pared de roca, casi vertical, que cae directamente al mar. Las olas golpean y socavan su base, y la parte de arriba se desploma, de modo que la costa va retrocediendo.", "dato": "Las costas con acantilados se llaman costas altas."}, "Plataforma de abrasión": {"grupo": "", "img": "ficha/geo-plataforma-de-abrasion.webp?v=1", "txt": "Superficie rocosa, casi plana y poco profunda, que queda a los pies del acantilado. Es lo que deja el mar al ir retrocediendo la costa: el oleaje sigue desgastándola con la arena y los cantos que arrastra.", "dato": "Con la marea baja a veces queda al descubierto."}, "Cabo": {"grupo": "", "img": "ficha/geo-cabo.webp?v=1", "txt": "Punta de tierra que se adentra en el mar. Suele estar formado por rocas duras, que resisten la erosión mejor que las de alrededor. El oleaje se concentra en los cabos y los desgasta con mucha fuerza.", "dato": "Un cabo muy grande se llama península."}, "Farallón": {"grupo": "", "img": "ficha/geo-farallon.webp?v=1", "txt": "Isla rocosa, alta y de paredes verticales, junto a la costa. Es un resto de un cabo: el mar fue cortando la roca más débil y solo quedó la más dura, separada de tierra.", "dato": "Con el tiempo, la erosión lo acabará derribando."}, "Bahía": {"grupo": "", "img": "ficha/geo-bahia.webp?v=1", "txt": "Entrante del mar en la costa, de boca ancha, protegido por cabos a los lados. Dentro llega menos oleaje, y por eso se acumula la arena y se forman playas.", "dato": "Una bahía muy grande se llama golfo."}, "Playa": {"grupo": "", "img": "ficha/geo-playa.webp?v=1", "txt": "Franja de arena o de gravas que las olas depositan en la orilla. Es una forma de acumulación: se forma donde el oleaje es suave, como en las bahías.", "dato": "La arena procede de la erosión de las rocas y de lo que arrastran los ríos."}, "Dunas": {"grupo": "", "img": "ficha/geo-dunas.webp?v=1", "txt": "Montículos de arena que el viento amontona detrás de la playa. Se forman cuando la arena está seca y sopla viento desde el mar, y las plantas ayudan a fijarlas.", "dato": "Las dunas se desplazan lentamente si no hay vegetación."}, "Flecha litoral": {"grupo": "", "img": "ficha/geo-flecha-litoral.webp?v=1", "txt": "Lengua de arena alargada que parte de la costa y se adentra en el mar. La forman las corrientes costeras, que transportan arena a lo largo de la costa y la dejan donde esta cambia de dirección.", "dato": "Esas corrientes se llaman deriva litoral."}, "Albufera": {"grupo": "", "img": "ficha/geo-albufera.webp?v=1", "txt": "Laguna de agua salobre separada del mar por una flecha litoral o una barra de arena. Se comunica con el mar por canales estrechos o por filtración.", "dato": "Un ejemplo conocido es la Albufera de Valencia."}, "Marisma": {"grupo": "", "img": "ficha/geo-marisma.webp?v=1", "txt": "Terreno llano y bajo, cubierto de agua poco profunda y de plantas, que se inunda con las mareas o con la laguna. Se forma detrás de las flechas litorales, donde se acumulan sedimentos finos.", "dato": "Son zonas de gran biodiversidad y de paso de muchas aves."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261211a" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
