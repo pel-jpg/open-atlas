@@ -10,7 +10,7 @@
       data=j.map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);return e;});cb();
     }).catch(function(){loading=false;});
   }
-  var SYN={rio:'hidrografia',costa:'costeros',montana:'relieve',hueso:'esqueletico',musculo:'muscular',cerebro:'nervioso',ojo:'vista',oreja:'oido',lengua:'gusto',nariz:'olfato',piel:'tacto',digestion:'digestivo',respiracion:'respiratorio',pulmon:'respiratorio',riñon:'urinario',hormona:'endocrino',volcan:'geologico',terremoto:'geologico',sismo:'geologico',frontera:'politico',pais:'politico',capital:'politico'};
+  var SYN={rio:'hidrografia',lago:'hidrografia',cuenca:'hidrografia',cordillera:'relieve',sierra:'relieve',costa:'costeros',montana:'relieve',hueso:'esqueletico',musculo:'muscular',cerebro:'nervioso',ojo:'vista',oreja:'oido',lengua:'gusto',nariz:'olfato',piel:'tacto',digestion:'digestivo',respiracion:'respiratorio',pulmon:'respiratorio',riñon:'urinario',hormona:'endocrino',volcan:'geologico',terremoto:'geologico',sismo:'geologico',frontera:'politico',pais:'politico',capital:'politico'};
   function stem(w){return w.length>3?w.replace(/(es|s)$/,''):w;}
   function has(text,w){return new RegExp('(^|[^a-z0-9])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).test(text);}
   function score(e,words){
@@ -33,7 +33,9 @@
     var q=norm(input.value).trim();
     list.innerHTML='';active=-1;shown=[];
     if(q.length<2){list.hidden=true;status.textContent='';input.setAttribute('aria-expanded','false');return;}
-    var words=q.split(/\s+/).filter(function(w){return w.length>1;});
+    var STOP={de:1,del:1,la:1,las:1,el:1,los:1,en:1,y:1,e:1,un:1,una:1,con:1,por:1,para:1,al:1,que:1,mapa:1,mapas:1};
+    var words=q.split(/\s+/).filter(function(w){return w.length>1&&!STOP[w];});
+    if(!words.length)words=q.split(/\s+/).filter(function(w){return w.length>1;});
     var res=[];
     data.forEach(function(e){var s=score(e,words);if(s)res.push([s,e]);});
     res.sort(function(a,b){return b[0]-a[0]||a[1].t.localeCompare(b[1].t,'es');});

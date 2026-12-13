@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El viento en el desierto — Dunas, yardang, hamada y oasis · Atlas Abierto</title>
+<meta name="description" content="El modelado del viento para ESO: barján, duna longitudinal, erg, reg, hamada, yardang, seta rocosa, cubeta de deflación, oasis y rizaduras, en una vista en perspectiva. Con fichas, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/geologia-viento.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="El viento en el desierto — Dunas, yardang, hamada y oasis · Atlas Abierto">
+<meta property="og:description" content="El modelado del viento para ESO: barján, duna longitudinal, erg, reg, hamada, yardang, seta rocosa, cubeta de deflación, oasis y rizaduras, en una vista en perspectiva. Con fichas, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/geologia-viento.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:2520/1160;margin:0 auto;display:block}}
+  </style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"El viento en el desierto — Dunas, yardang, hamada y oasis","description":"El modelado del viento para ESO: barján, duna longitudinal, erg, reg, hamada, yardang, seta rocosa, cubeta de deflación, oasis y rizaduras, en una vista en perspectiva. Con fichas, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/geologia-viento.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"El viento en el desierto — Dunas, yardang, hamada y oasis","item":"https://atlasabierto.org/geologia-viento.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / El viento</div>
+    <h1>El viento en el desierto</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres para que el alumnado los escriba. Pulsa cualquier estructura para ver su <strong>ficha</strong> con imagen ampliada y su función, o <strong>Jugar</strong> para localizar las partes señalándolas.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520 1160" width="2520" height="1160" role="img" aria-label="Lámina: el viento y el desierto"><rect width="2520" height="1160" fill="#F5EFE4"/><g id="dibujo"><rect x="20" y="20" width="2480" height="1120" rx="14" fill="#F8F2E7" stroke="#a98c75" stroke-width="2"/><text class="cap" x="1260" y="90" text-anchor="middle">El viento en el desierto: formas de erosión y de acumulación</text><image href="geologia/viento.webp" x="500" y="150" width="1500" height="890"/><g class="viento-flecha" style="filter:drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff)"><line x1="880" y1="1000" x2="1100" y2="1000" stroke="#3a2a15" stroke-width="7" stroke-linecap="round"/><polygon points="1128,1000 1090,977 1090,1023" fill="#3a2a15"/><text x="880" y="972" font-family="Georgia,serif" font-style="italic" font-size="38" font-weight="bold" fill="#3a2a15">viento</text></g><text class="sub" x="1260" y="1120" text-anchor="middle">Vista en perspectiva de un desierto ideal: el relieve está exagerado.</text></g><g id="hitzones"><path class="organo" data-cat="ti-viento" data-name="Reg" d="M371 355 L372 358 L400 374 L414 381 L427 384 L426 392 L420 396 L404 398 L404 400 L392 398 L392 400 L374 397 L374 401 L386 405 L402 416 L441 453 L473 444 L506 436 L576 428 L612 426 L682 430 L722 436 L732 425 L752 413 L757 408 L751 398 L741 389 L734 386 L712 381 L696 382 L690 385 L682 393 L678 395 L662 394 L648 389 L630 388 L605 393 L592 392 L582 390 L559 378 L540 374 L504 372 L480 372 L472 370 L468 368 L468 357 L459 358 L458 354 L442 356 L442 351 L419 356 L418 350 L394 351 L394 356 L389 356 L380 353 L380 356 Z M0 280 L0 890 L414 890 L415 886 L418 886 L418 882 L424 880 L428 874 L430 874 L430 872 L433 870 L434 866 L439 864 L442 857 L445 856 L446 853 L449 850 L451 850 L452 847 L454 846 L454 844 L457 843 L462 836 L466 834 L470 827 L474 825 L475 822 L482 817 L484 814 L490 810 L492 806 L501 802 L504 796 L509 794 L509 792 L514 789 L514 786 L517 786 L517 782 L520 782 L523 776 L525 776 L526 771 L528 770 L528 766 L531 766 L532 758 L534 757 L536 745 L535 720 L537 705 L536 696 L530 689 L507 682 L501 672 L499 659 L499 641 L502 632 L509 626 L525 620 L548 620 L566 626 L580 629 L602 626 L605 624 L608 609 L610 608 L611 604 L613 602 L614 598 L618 595 L618 593 L632 580 L644 576 L644 574 L604 578 L580 579 L513 576 L467 568 L450 570 L431 570 L420 564 L420 554 L404 546 L388 536 L381 528 L381 523 L370 524 L370 520 L362 521 L362 519 L354 520 L354 518 L347 519 L346 517 L340 518 L314 514 L300 515 L294 514 L294 512 L280 514 L279 512 L272 512 L272 510 L262 512 L260 508 L241 514 L231 514 L208 507 L208 512 L204 512 L196 508 L194 508 L194 512 L181 508 L180 512 L176 512 L169 509 L168 513 L156 510 L155 514 L150 514 L140 510 L139 514 L126 512 L126 516 L111 512 L110 516 L97 513 L96 516 L84 514 L83 518 L72 515 L71 518 L59 516 L58 520 L47 518 L46 522 L34 522 L33 518 L37 510 L48 475 L56 464 L102 455 L155 439 L158 430 L158 424 L147 426 L146 422 L130 426 L120 426 L99 420 L98 425 L86 424 L86 428 L76 428 L87 378 L94 370 L134 373 L138 349 L140 345 L146 342 L200 346 L245 344 L252 310 L254 306 L264 303 L280 300 L304 298 L337 304 L360 304 L382 302 L414 295 L430 296 L440 300 L458 313 L480 332 L484 334 L488 332 L490 322 L492 319 L498 315 L518 309 L518 306 L505 303 L493 296 L493 292 L502 288 L514 287 L512 282 L504 276 L496 274 L479 276 L468 280 L463 280 L440 272 L394 272 L365 276 L340 285 L301 290 L272 289 L230 293 L214 296 L202 296 L196 290 L180 287 L165 282 L146 280 L132 274 L108 274 L104 272 L93 261 L82 258 L63 259 L30 265 L16 270 L6 278 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Seta rocosa" d="M272 586 L264 582 L252 580 L226 582 L202 591 L184 606 L178 617 L179 626 L187 635 L196 637 L197 639 L204 640 L204 644 L196 646 L192 654 L190 660 L192 670 L195 671 L195 673 L200 676 L216 681 L240 679 L242 677 L254 675 L261 670 L264 670 L266 668 L272 666 L282 658 L290 645 L290 638 L285 628 L280 624 L269 622 L269 618 L272 618 L274 613 L276 613 L280 606 L278 592 Z M469 522 L460 518 L448 516 L432 520 L422 526 L416 534 L418 542 L426 546 L425 552 L420 556 L422 564 L431 569 L450 570 L470 565 L477 560 L476 555 L466 550 L458 548 L459 544 L467 540 L470 536 L472 535 L473 528 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Yardang" d="M515 352 L489 340 L442 302 L434 298 L421 296 L401 298 L382 302 L360 304 L337 304 L304 299 L280 300 L264 304 L254 307 L252 310 L246 344 L244 346 L200 347 L146 342 L142 344 L139 349 L134 374 L98 370 L92 372 L86 381 L80 416 L76 426 L76 428 L86 428 L86 424 L98 425 L99 421 L104 421 L120 426 L130 426 L142 422 L146 422 L147 426 L158 424 L159 430 L156 439 L102 456 L60 462 L54 465 L48 475 L33 522 L46 522 L47 518 L58 520 L59 516 L63 516 L71 519 L72 516 L83 518 L84 514 L96 517 L97 514 L102 514 L110 516 L111 512 L126 516 L126 512 L140 514 L140 510 L144 510 L155 514 L155 510 L160 510 L169 514 L170 510 L180 512 L181 508 L185 508 L194 512 L194 508 L199 508 L208 512 L208 508 L214 508 L234 514 L244 514 L254 510 L261 509 L262 514 L268 510 L272 510 L272 514 L280 513 L280 514 L294 514 L307 516 L333 516 L339 518 L340 519 L346 518 L347 520 L354 518 L354 520 L370 521 L370 523 L380 522 L372 494 L340 470 L338 464 L348 465 L349 466 L351 466 L352 464 L384 466 L394 470 L392 436 L393 425 L396 412 L384 404 L383 400 L392 400 L392 398 L404 400 L404 398 L422 395 L423 393 L426 392 L428 387 L426 384 L414 382 L377 361 L377 357 L380 356 L380 354 L394 356 L394 350 L418 350 L419 357 L435 351 L442 351 L442 356 L458 353 L459 358 L472 356 L473 360 L486 358 L487 361 L509 358 L510 357 L514 356 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Hamada" d="M1500 70 L1493 71 L1474 60 L1468 60 L1466 64 L1462 66 L1437 68 L1430 72 L1426 72 L1420 70 L1406 68 L1394 64 L1387 62 L1374 67 L1368 67 L1357 64 L1346 64 L1340 60 L1326 61 L1319 59 L1315 62 L1309 62 L1304 60 L1295 61 L1286 60 L1278 64 L1258 68 L1244 68 L1240 64 L1228 64 L1226 66 L1216 68 L1202 74 L1188 72 L1178 68 L1160 68 L1154 64 L1148 62 L1140 65 L1126 74 L1116 74 L1108 70 L1078 72 L1070 76 L1054 77 L1047 74 L1035 74 L1026 72 L1009 74 L998 68 L992 70 L987 72 L980 72 L970 68 L964 69 L954 68 L946 64 L936 64 L926 57 L922 57 L912 66 L897 66 L888 68 L858 65 L847 68 L832 68 L816 65 L803 66 L793 58 L788 58 L781 61 L772 62 L756 67 L740 66 L719 72 L700 73 L694 68 L684 68 L676 73 L634 72 L618 77 L572 72 L567 70 L564 70 L548 76 L542 76 L534 70 L524 73 L516 73 L510 70 L496 71 L482 64 L447 72 L432 70 L419 72 L408 68 L382 72 L376 68 L362 68 L351 72 L312 72 L306 74 L300 74 L290 68 L280 67 L264 72 L252 72 L239 74 L231 78 L218 78 L214 80 L202 78 L197 74 L187 74 L177 68 L170 68 L158 76 L140 78 L100 80 L94 75 L82 73 L72 74 L60 78 L47 78 L42 74 L18 76 L14 74 L0 77 L0 280 L20 268 L30 264 L63 258 L82 258 L93 260 L104 272 L108 274 L132 274 L146 279 L165 281 L179 286 L196 290 L200 294 L204 296 L269 288 L288 290 L317 288 L340 284 L365 276 L386 272 L438 270 L463 280 L468 280 L485 274 L502 275 L512 282 L516 293 L519 296 L528 298 L534 298 L546 296 L566 282 L577 281 L584 285 L588 285 L608 277 L628 276 L652 270 L664 270 L710 282 L722 288 L742 290 L767 296 L811 298 L819 295 L822 291 L864 269 L870 269 L870 270 L882 270 L884 272 L899 270 L913 272 L928 268 L937 270 L942 268 L960 268 L972 264 L992 263 L994 265 L1002 265 L1004 267 L1026 266 L1033 268 L1056 262 L1064 262 L1082 256 L1094 254 L1097 251 L1102 251 L1104 248 L1118 246 L1130 246 L1131 248 L1141 247 L1142 250 L1156 248 L1156 252 L1170 252 L1172 252 L1173 256 L1184 255 L1186 258 L1208 258 L1226 256 L1243 248 L1254 246 L1289 246 L1290 248 L1296 248 L1298 249 L1304 249 L1305 251 L1312 251 L1313 253 L1326 253 L1336 251 L1338 252 L1352 252 L1357 254 L1370 250 L1380 250 L1391 246 L1402 244 L1440 244 L1484 248 L1500 252 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Cubeta de deflación" d="M374 497 L374 504 L380 518 L380 522 L382 523 L382 528 L386 530 L388 536 L414 552 L419 553 L424 552 L424 549 L416 540 L416 534 L422 525 L438 518 L458 516 L468 520 L474 526 L472 537 L470 538 L470 541 L462 546 L462 549 L470 551 L478 556 L476 562 L468 566 L468 568 L513 576 L584 578 L626 576 L686 568 L714 563 L746 554 L774 542 L798 528 L808 520 L816 508 L818 494 L815 482 L810 476 L810 474 L802 468 L800 465 L790 461 L790 459 L754 444 L714 434 L653 428 L612 426 L576 428 L506 436 L473 444 L446 453 L440 453 L407 420 L400 415 L396 415 L393 436 L396 478 L384 488 L379 497 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Oasis" d="M723 495 L718 488 L706 478 L696 472 L680 467 L645 461 L600 464 L582 468 L570 472 L564 472 L545 482 L532 490 L526 498 L523 513 L527 522 L534 526 L542 536 L551 540 L567 542 L570 545 L591 550 L637 550 L668 544 L695 535 L707 528 L718 518 L718 516 L723 510 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Duna longitudinal" d="M1500 252 L1472 247 L1430 243 L1412 244 L1405 244 L1400 246 L1391 246 L1380 251 L1370 250 L1359 254 L1350 252 L1342 253 L1336 252 L1313 253 L1312 252 L1305 252 L1304 249 L1298 249 L1296 248 L1262 246 L1250 247 L1232 256 L1220 258 L1186 258 L1184 256 L1173 256 L1172 252 L1169 252 L1156 252 L1156 250 L1142 250 L1141 247 L1131 248 L1130 246 L1120 246 L1112 246 L1100 252 L1096 252 L1094 254 L1082 256 L1066 262 L1057 262 L1038 268 L1023 266 L1004 268 L1002 266 L993 265 L992 264 L980 264 L962 268 L944 268 L939 270 L930 268 L913 272 L899 270 L884 273 L882 270 L870 271 L870 269 L866 269 L822 292 L819 296 L792 308 L780 313 L766 313 L738 318 L728 324 L726 330 L714 330 L708 334 L692 336 L679 342 L666 343 L642 350 L637 354 L636 358 L646 367 L665 372 L708 371 L756 380 L786 379 L804 382 L863 382 L864 384 L883 384 L888 386 L906 380 L936 383 L937 382 L984 380 L1000 378 L1026 380 L1026 382 L1064 380 L1087 384 L1106 384 L1106 382 L1118 382 L1118 380 L1125 380 L1130 377 L1154 373 L1184 370 L1204 371 L1218 368 L1250 365 L1254 363 L1274 360 L1274 358 L1314 360 L1340 355 L1363 358 L1390 356 L1404 358 L1428 358 L1444 362 L1468 362 L1468 360 L1475 360 L1476 359 L1481 359 L1482 358 L1500 355 L1500 324 L1486 321 L1481 318 L1482 312 L1500 311 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Barján" d="M1392 632 L1384 628 L1348 616 L1314 598 L1290 584 L1280 579 L1269 568 L1263 556 L1263 539 L1268 530 L1268 528 L1288 506 L1291 506 L1300 498 L1298 492 L1262 484 L1232 481 L1182 482 L1162 486 L1074 488 L1053 492 L1025 496 L1008 502 L996 509 L988 518 L986 530 L986 544 L990 552 L990 557 L979 561 L957 562 L906 556 L886 554 L840 558 L824 564 L733 566 L666 572 L646 576 L632 581 L622 588 L614 598 L611 608 L609 609 L608 615 L606 618 L604 649 L604 660 L601 688 L598 690 L596 708 L594 710 L592 722 L593 740 L594 741 L596 752 L598 752 L598 756 L600 756 L600 759 L602 760 L603 766 L612 774 L615 778 L618 778 L621 782 L636 786 L636 788 L644 788 L644 789 L652 789 L653 790 L665 790 L666 792 L678 792 L678 794 L714 794 L717 796 L772 792 L826 792 L826 789 L870 786 L896 786 L897 784 L946 784 L946 782 L980 782 L996 780 L997 782 L1012 781 L1032 782 L1102 780 L1103 778 L1112 776 L1110 771 L1106 770 L1104 766 L1086 758 L1078 752 L1074 752 L1065 746 L1059 744 L1048 736 L1042 736 L1028 727 L1012 720 L1010 717 L998 711 L990 702 L986 696 L984 694 L981 686 L979 686 L976 662 L980 624 L990 596 L1000 578 L1006 578 L1008 582 L1018 592 L1019 595 L1024 598 L1024 600 L1036 608 L1042 615 L1054 620 L1054 622 L1069 628 L1072 630 L1076 630 L1078 634 L1100 636 L1100 638 L1110 638 L1110 640 L1120 639 L1122 641 L1147 642 L1148 644 L1196 646 L1196 647 L1224 647 L1226 648 L1292 648 L1327 645 L1338 646 L1338 648 L1350 648 L1350 646 L1364 646 L1372 646 L1372 644 L1382 644 L1382 642 L1386 642 L1390 638 L1392 638 Z M812 406 L814 428 L818 438 L830 452 L845 460 L865 464 L898 466 L910 470 L932 471 L933 472 L947 472 L948 474 L967 472 L1002 472 L1002 471 L1028 472 L1040 468 L1038 464 L1010 455 L980 440 L970 433 L967 425 L968 418 L973 410 L1001 387 L1004 381 L996 381 L976 386 L929 384 L913 381 L906 381 L892 386 L881 384 L864 384 L863 383 L846 384 L832 386 L822 390 L817 394 Z M1180 384 L1183 398 L1199 416 L1206 420 L1208 423 L1246 453 L1266 463 L1284 465 L1370 464 L1387 466 L1444 466 L1456 463 L1476 462 L1474 458 L1462 454 L1424 446 L1408 440 L1387 430 L1374 420 L1370 414 L1370 405 L1376 388 L1380 380 L1378 374 L1360 373 L1340 376 L1322 372 L1316 368 L1309 368 L1264 378 L1216 377 L1188 380 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Rizaduras" d="M793 576 L762 586 L731 590 L682 601 L642 606 L640 618 L641 621 L640 654 L638 656 L636 676 L634 677 L631 698 L628 698 L626 719 L623 720 L622 732 L670 730 L693 726 L702 726 L733 718 L796 706 L797 703 L826 696 L826 693 L836 690 L836 688 L832 686 L830 682 L828 682 L820 674 L816 672 L816 668 L810 664 L810 660 L805 658 L805 655 L800 653 L800 650 L796 646 L794 640 L792 640 L790 634 L788 634 L787 631 L785 630 L785 626 L782 626 L782 622 L780 622 L780 617 L778 616 L778 612 L776 610 L775 600 L776 598 L776 594 L780 590 L793 578 Z" fill="transparent"/><path class="organo" data-cat="ti-viento" data-name="Erg" d="M494 292 L493 294 L496 298 L508 304 L516 304 L517 310 L498 316 L492 320 L489 332 L485 334 L485 336 L497 344 L515 351 L516 356 L509 359 L487 361 L486 358 L473 360 L472 356 L470 356 L469 368 L486 372 L540 373 L556 377 L584 390 L600 392 L630 388 L641 388 L670 395 L680 394 L690 384 L700 381 L712 380 L734 385 L744 390 L756 402 L756 410 L732 426 L729 430 L724 433 L724 437 L746 442 L772 450 L800 464 L816 482 L818 491 L818 506 L811 516 L798 529 L764 548 L722 562 L694 566 L694 568 L802 562 L824 563 L840 558 L886 554 L906 555 L957 562 L972 562 L990 557 L986 544 L984 532 L986 520 L990 514 L1004 503 L1025 495 L1053 492 L1074 488 L1162 486 L1188 480 L1232 480 L1260 483 L1298 492 L1300 494 L1300 500 L1279 516 L1270 526 L1270 530 L1264 538 L1264 557 L1271 570 L1286 582 L1290 583 L1299 590 L1348 616 L1352 616 L1361 620 L1367 621 L1389 630 L1393 632 L1393 638 L1387 642 L1382 642 L1382 644 L1372 644 L1372 646 L1364 646 L1351 646 L1350 648 L1338 648 L1338 646 L1327 646 L1292 648 L1208 648 L1208 646 L1196 648 L1196 646 L1148 644 L1147 642 L1122 642 L1120 640 L1100 638 L1100 637 L1078 634 L1076 631 L1072 631 L1070 628 L1066 628 L1058 624 L1054 623 L1054 620 L1048 618 L1032 608 L1012 588 L1012 586 L1007 582 L1006 578 L1002 578 L990 596 L980 627 L976 670 L978 683 L982 688 L984 694 L986 696 L987 698 L990 700 L990 702 L998 710 L1003 712 L1004 714 L1010 716 L1012 719 L1026 725 L1044 736 L1048 736 L1059 744 L1065 745 L1074 752 L1078 752 L1092 760 L1102 764 L1111 771 L1112 776 L1100 782 L1054 783 L1012 782 L997 783 L996 780 L974 784 L946 783 L946 785 L898 784 L897 786 L870 786 L826 790 L826 792 L812 792 L808 804 L804 806 L804 808 L798 808 L797 806 L789 805 L784 802 L784 800 L779 798 L779 796 L776 796 L772 792 L725 796 L696 795 L695 794 L678 794 L678 792 L668 793 L665 791 L652 791 L652 790 L644 790 L644 788 L636 788 L636 786 L626 784 L625 782 L621 782 L618 778 L615 778 L612 774 L602 766 L602 763 L600 762 L599 756 L597 756 L597 752 L596 752 L594 741 L592 740 L594 727 L592 726 L594 710 L596 708 L598 690 L600 688 L604 655 L604 626 L580 629 L566 627 L558 624 L545 621 L519 622 L509 626 L502 632 L499 643 L500 663 L502 672 L508 680 L512 682 L514 684 L521 684 L526 688 L530 688 L536 696 L538 705 L535 720 L536 730 L536 740 L537 741 L535 757 L532 758 L532 766 L529 766 L528 771 L526 771 L526 776 L523 776 L520 782 L518 782 L518 786 L515 786 L514 789 L510 792 L510 794 L507 794 L506 796 L502 798 L501 802 L492 807 L490 810 L484 814 L483 818 L476 822 L474 826 L470 827 L466 834 L462 836 L458 843 L455 844 L454 846 L452 847 L452 850 L446 853 L445 857 L443 857 L440 864 L434 867 L434 870 L431 871 L430 874 L425 877 L424 880 L418 882 L418 886 L416 886 L415 890 L1500 890 L1500 356 L1482 358 L1481 360 L1476 360 L1476 361 L1468 361 L1468 362 L1390 357 L1363 358 L1348 356 L1340 356 L1314 360 L1285 358 L1268 360 L1268 362 L1254 364 L1248 366 L1218 368 L1218 369 L1204 370 L1204 372 L1184 370 L1148 374 L1131 378 L1130 379 L1118 381 L1118 382 L1107 382 L1106 384 L1087 384 L1064 380 L1026 382 L1004 378 L1004 386 L988 398 L980 404 L972 412 L968 418 L968 425 L971 433 L978 438 L1010 454 L1038 464 L1039 468 L1028 472 L1002 472 L948 474 L947 472 L920 472 L920 470 L910 470 L898 466 L888 466 L886 465 L856 463 L836 456 L827 450 L820 442 L814 431 L811 414 L812 406 L814 398 L820 392 L829 387 L842 385 L842 383 L804 383 L787 380 L786 379 L756 381 L708 372 L665 372 L646 368 L637 360 L636 354 L642 349 L666 342 L679 342 L683 339 L708 333 L714 330 L726 330 L728 324 L736 318 L748 314 L780 312 L805 302 L806 299 L767 297 L742 290 L727 290 L710 283 L664 270 L649 270 L628 276 L608 278 L588 286 L584 286 L577 282 L566 282 L546 296 L534 299 L528 299 L518 296 L516 293 L514 288 L502 288 Z" fill="transparent"/></g><g id="nombres"><polyline class="leader" points="470,943 610,910" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="610" cy="910" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Reg" x="460" y="955" text-anchor="end">Reg</text><text class="sub" x="460" y="991" text-anchor="end" data-for="Reg">llanura de piedras</text><polyline class="leader" points="470,818 730,760" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="730" cy="760" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Seta rocosa" x="460" y="830" text-anchor="end">Seta rocosa</text><text class="sub" x="460" y="866" text-anchor="end" data-for="Seta rocosa">roca en forma de seta</text><polyline class="leader" points="470,568 750,580" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="750" cy="580" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Yardang" x="460" y="580" text-anchor="end">Yardang</text><text class="sub" x="460" y="616" text-anchor="end" data-for="Yardang">cresta de roca tallada</text><polyline class="leader" points="470,338 1060,350" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1060" cy="350" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Hamada" x="460" y="350" text-anchor="end">Hamada</text><text class="sub" x="460" y="386" text-anchor="end" data-for="Hamada">meseta de roca desnuda</text><polyline class="leader" points="2030,623 1235,680" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1235" cy="680" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Cubeta de deflación" x="2040" y="635" text-anchor="start">Cubeta de deflación</text><text class="sub" x="2040" y="671" text-anchor="start" data-for="Cubeta de deflación">hoyo excavado por el viento</text><polyline class="leader" points="470,693 1130,650" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1130" cy="650" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Oasis" x="460" y="705" text-anchor="end">Oasis</text><text class="sub" x="460" y="741" text-anchor="end" data-for="Oasis">agua y plantas en el desierto</text><polyline class="leader" points="2030,393 1600,450" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1600" cy="450" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Duna longitudinal" x="2040" y="405" text-anchor="start">Duna longitudinal</text><text class="sub" x="2040" y="441" text-anchor="start" data-for="Duna longitudinal">cresta larga paralela al viento</text><polyline class="leader" points="2030,748 1762,690" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1762" cy="690" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Barján" x="2040" y="760" text-anchor="start">Barján</text><text class="sub" x="2040" y="796" text-anchor="start" data-for="Barján">duna en media luna</text><polyline class="leader" points="2030,873 1202,811" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1202" cy="811" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Rizaduras" x="2040" y="885" text-anchor="start">Rizaduras</text><text class="sub" x="2040" y="921" text-anchor="start" data-for="Rizaduras">ondas pequeñas en la arena</text><polyline class="leader" points="2030,998 1550,960" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1550" cy="960" r="7"/><text class="olabel" data-cat="ti-viento" data-name="Erg" x="2040" y="1010" text-anchor="start">Erg</text><text class="sub" x="2040" y="1046" text-anchor="start" data-for="Erg">mar de arena</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">GEOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Dibujo original</span>
+      <span class="tag">Nivel: ESO · 1º y 4º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este dibujo</h2>
+      <p>El <strong>viento</strong> es un agente geológico que actúa sobre todo en los <strong>desiertos</strong>, donde casi no hay plantas que sujeten el suelo. Mueve la arena y la erosiona (<strong>deflación</strong> y <strong>abrasión</strong>) y la deposita en otro sitio (<strong>sedimentación</strong>). Esta lámina muestra un desierto ideal con <strong>10 partes</strong> señaladas: las que forma la erosión (el <strong>reg</strong>, la <strong>hamada</strong>, los <strong>yardangs</strong>, la <strong>seta rocosa</strong> y la <strong>cubeta de deflación</strong> con su <strong>oasis</strong>) y las que forma la acumulación de arena (el <strong>erg</strong>, los <strong>barjanes</strong>, la <strong>duna longitudinal</strong> y las <strong>rizaduras</strong>).</p>
+      <h2>Cómo leerlo</h2>
+      <ul>
+        <li><strong>El viento sopla de izquierda a derecha</strong>, como indica la flecha: los barjanes avanzan en esa dirección y sus «cuernos» apuntan hacia allí.</li>
+        <li><strong>A la izquierda, desierto de piedra:</strong> el viento se ha llevado la arena y ha dejado un reg de gravas, setas rocosas y crestas de roca (yardangs) talladas por la arena que arrastra.</li>
+        <li><strong>En el centro</strong>, el viento ha excavado una cubeta de deflación; donde llega el agua subterránea hay un oasis.</li>
+        <li><strong>A la derecha, desierto de arena:</strong> el erg, con barjanes y una duna longitudinal. En la cara de barlovento de las dunas se forman rizaduras.</li>
+        <li><strong>Al fondo</strong>, una hamada: meseta de roca desnuda.</li>
+        <li><strong>Es un desierto ideal</strong>: se ha generado por ordenador en perspectiva, con el relieve exagerado para que se vean bien todas las partes.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado escriba el nombre de las 10 partes.</li>
+        <li>Pulsar <strong>Jugar</strong> y localizar las 10 partes.</li>
+        <li>Clasificar las 10 partes en dos columnas: formadas por <strong>erosión</strong> y formadas por <strong>acumulación</strong>.</li>
+        <li>Distinguir los tres tipos de desierto: de arena (erg), de grava (reg) y de roca (hamada).</li>
+        <li>Relacionar con las láminas del <a href="geologia-rio.html" style="color:#8a5a22">río</a>, del <a href="geologia-glaciar.html" style="color:#8a5a22">glaciar</a> y de la <a href="geologia-costa.html" style="color:#8a5a22">costa</a>: son agentes geológicos que modelan el relieve.</li>
+      </ul>
+      <h2>Fuente y licencia</h2><p>Lámina original de Atlas Abierto: imagen generada por ordenador a partir de un terreno sintético (no representa un desierto real), con las formas del modelado eólico que se estudian en la ESO. Licencia CC BY 4.0: puede copiarse y adaptarse citando la fuente.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">GEOLOGÍA: EL RELIEVE Y LOS AGENTES GEOLÓGICOS</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">10 estructuras</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Dibujo original de Atlas Abierto</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Reg": {"grupo": "", "img": "ficha/geo-reg.webp?v=1", "txt": "Llanura del desierto cubierta de gravas y cantos. El viento se llevó la arena y los granos más finos (deflación) y dejó los trozos más pesados, que forman un suelo duro, como un empedrado.", "dato": "También se llama desierto de grava."}, "Seta rocosa": {"grupo": "", "img": "ficha/geo-seta-rocosa.webp?v=1", "txt": "Roca con forma de seta: tallo estrecho y sombrero ancho. El viento arrastra la arena cerca del suelo y desgasta más la base de la roca que la parte alta.", "dato": "También se llama roca en pedestal."}, "Yardang": {"grupo": "", "img": "ficha/geo-yardang.webp?v=1", "txt": "Cresta de roca alargada, con forma aerodinámica, tallada por el viento cargado de arena, que desgasta las partes más blandas. Quedan como crestas paralelas a la dirección del viento.", "dato": "Se parecen al casco de un barco puesto del revés."}, "Hamada": {"grupo": "", "img": "ficha/geo-hamada.webp?v=1", "txt": "Meseta rocosa y desnuda del desierto, donde la roca aflora sin apenas arena ni grava. El viento y los cambios bruscos de temperatura han barrido y fracturado la superficie.", "dato": "La palabra es de origen árabe y designa los desiertos de roca del Sáhara."}, "Cubeta de deflación": {"grupo": "", "img": "ficha/geo-cubeta-de-deflacion.webp?v=1", "txt": "Hondonada que el viento va excavando al llevarse los materiales sueltos (deflación). Si llega hasta el agua subterránea, puede aparecer una laguna.", "dato": "La depresión de Qattara, en Egipto, llega a 133 m bajo el nivel del mar."}, "Oasis": {"grupo": "", "img": "ficha/geo-oasis.webp?v=1", "txt": "Zona del desierto con agua y vegetación. Aparece donde el agua subterránea llega a la superficie, normalmente en una cubeta de deflación, y permite que crezcan palmeras y que viva gente.", "dato": "En los oasis se cultivan dátiles, cereales y hortalizas."}, "Duna longitudinal": {"grupo": "", "img": "ficha/geo-duna-longitudinal.webp?v=1", "txt": "Duna larga y estrecha, paralela a la dirección del viento dominante. Algunas miden decenas de kilómetros. También se llaman seif, que en árabe significa «espada».", "dato": "Se forman cuando el viento cambia algo de dirección a lo largo del año."}, "Barján": {"grupo": "", "img": "ficha/geo-barjan.webp?v=1", "txt": "Duna en forma de media luna, con los «cuernos» apuntando hacia donde sopla el viento. Tiene una cara suave por donde el viento empuja la arena (barlovento) y otra más empinada, a sotavento, por donde la arena se desliza.", "dato": "Se forman donde hay poca arena y el viento sopla casi siempre en la misma dirección. Pueden avanzar varios metros al año."}, "Rizaduras": {"grupo": "", "img": "ficha/geo-rizaduras.webp?v=1", "txt": "Pequeñas ondulaciones paralelas en la superficie de la arena, de pocos centímetros de altura. El viento las forma y quedan perpendiculares a su dirección.", "dato": "Se ven bien en la cara de barlovento de las dunas."}, "Erg": {"grupo": "", "img": "ficha/geo-erg.webp?v=1", "txt": "Gran extensión de desierto cubierta de arena y dunas: un auténtico «mar de arena». Es la imagen típica del desierto, aunque la mayoría de los desiertos son de roca o de piedras.", "dato": "Un ejemplo es el Gran Erg Oriental, en el Sáhara."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261213a" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
