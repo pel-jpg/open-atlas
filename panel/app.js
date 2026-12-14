@@ -21,6 +21,8 @@
   function iso(d) { return d.getUTCFullYear() + '-' + pad(d.getUTCMonth() + 1) + '-' + pad(d.getUTCDate()); }
   function parseDay(s) { var p = s.split('-'); return new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])); }
   function addDays(d, n) { return new Date(d.getTime() + n * 86400000); }
+  var DIA = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
+  function fmtDayW(s) { return DIA[parseDay(s).getUTCDay()] + ' ' + fmtDay(s); }
   function fmtDay(s) { var d = parseDay(s); return d.getUTCDate() + ' ' + MES[d.getUTCMonth()]; }
   function fmtN(n) { return Math.round(n).toLocaleString('es-ES'); }
   function mondayOf(s) { var d = parseDay(s); var w = (d.getUTCDay() + 6) % 7; return iso(addDays(d, -w)); }
@@ -202,7 +204,7 @@
     var best = D.days.reduce(function (a, b) { return b.n > a.n ? b : a; }, D.days[0]);
     box.appendChild(kpi(fmtN(total), 'Visitas en ' + n + ' días', delta(total, D.prevTotal)));
     box.appendChild(kpi(fmtN(total / n), 'Media por día', delta(total / n, D.prevTotal / n)));
-    box.appendChild(kpi(fmtN(best.n), 'Mejor día', el('div', 'd muted', fmtDay(best.day))));
+    box.appendChild(kpi(fmtN(best.n), 'Mejor día', el('div', 'd muted', fmtDayW(best.day))));
     var top = D.refs && D.refs.length ? D.refs.slice().sort(function (a, b) { return b.count - a.count; })[0] : null;
     var rt = D.refs ? sum(D.refs.map(function (x) { return x.count; })) : 0;
     box.appendChild(kpi(top ? (top.name || 'Directo / desconocido') : '—', 'Principal origen', top && rt ? el('div', 'd muted', Math.round(top.count / rt * 100) + ' % de las visitas con origen') : null));
@@ -237,7 +239,7 @@
     var isH = pts.length && pts[0].hour != null, every = isH ? Math.ceil(pts.length / 24 / 7) * 24 : Math.ceil(pts.length / 7);
     pts.forEach(function (p, i) {
       if (i % every) return;
-      var t = s('text', { x: L + i * step + step / 2, y: H - 8, 'text-anchor': 'middle', fill: ink, 'font-size': 11 }); t.textContent = fmtDay(p.label); svg.appendChild(t);
+      var t = s('text', { x: L + i * step + step / 2, y: H - 8, 'text-anchor': 'middle', fill: ink, 'font-size': 11 }); t.textContent = (S.view !== 'week' && pw / Math.ceil(pts.length / every) >= 64) ? fmtDayW(p.label) : fmtDay(p.label); svg.appendChild(t);
     });
     if (S.view === 'day' && !isH && pts.length >= 7) {
       var d = '';
@@ -262,7 +264,7 @@
       var r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width * W, i = Math.floor((x - L) / step);
       if (i < 0 || i >= pts.length) { tip.hidden = true; return; }
       var p = pts[i];
-      tip.textContent = (p.hour != null ? fmtDay(p.from) + ', ' + pad(p.hour) + ':00' : S.view === 'day' ? fmtDay(p.from) : fmtDay(p.from) + ' – ' + fmtDay(p.to)) + ': ' + fmtN(p.n) + ' visitas';
+      tip.textContent = (p.hour != null ? fmtDayW(p.from) + ', ' + pad(p.hour) + ':00' : S.view === 'day' ? fmtDayW(p.from) : fmtDay(p.from) + ' – ' + fmtDay(p.to)) + ': ' + fmtN(p.n) + ' visitas';
       tip.hidden = false; tip.style.left = Math.min(ev.clientX - r.left + 12, r.width - 180) + 'px'; tip.style.top = '4px';
     });
     svg.addEventListener('mouseleave', function () { tip.hidden = true; });
@@ -359,7 +361,7 @@
   function drawNotes() {
     var ul = $('note-list'); ul.textContent = '';
     getNotes().sort(function (a, b) { return a.d < b.d ? -1 : 1; }).forEach(function (n, i, arr) {
-      var li = el('li'); li.appendChild(el('span', null, fmtDay(n.d) + ' · ' + n.t));
+      var li = el('li'); li.appendChild(el('span', null, fmtDayW(n.d) + ' · ' + n.t));
       var x = el('button', 'ghost', '✕'); x.type = 'button'; x.setAttribute('aria-label', 'Borrar');
       x.addEventListener('click', function () { var all = getNotes().filter(function (q) { return !(q.d === n.d && q.t === n.t); }); lsSet('notes', JSON.stringify(all)); drawNotes(); if (S.data) renderChart(S.data); });
       li.appendChild(x); ul.appendChild(li);
