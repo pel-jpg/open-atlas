@@ -9,7 +9,7 @@
   var TIPO={river:'Río',lake:'Lago',country:'País',capital:'Capital',sea:'Mar',mountain:'Cordillera',peak:'Pico',plain:'Llanura',
     region:'Región',feature:'Accidente',cape:'Cabo',gulf:'Golfo',strait:'Estrecho',island:'Isla',peninsula:'Península',
     prov:'Provincia',ccaa:'Comunidad autónoma',capprov:'Capital de provincia',capccaa:'Capital de comunidad',
-    volcano:'Volcán',plate:'Placa',tect:'Tectónica',quake:'Terremoto'};
+    volcano:'Volcán',hill:'Colina',plate:'Placa',tect:'Tectónica',quake:'Terremoto'};
   function norm(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9ñ ]+/g,' ').replace(/\s+/g,' ').trim();}
   function visible(el){return el.getClientRects().length>0;}
 
@@ -156,6 +156,24 @@
     if(window.matchMedia('(max-width:760px)').matches)try{frame.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){}
     ir(e);
   }
+  /* llegada desde la home: ?b=Nombre&t=tipo → acerca el mapa y señala ese elemento */
+  (function(){
+    var m=/[?&]b=([^&]+)/.exec(location.search);if(!m)return;
+    var nom,tp='';try{nom=decodeURIComponent(m[1].replace(/\+/g,' '));var t2=/[?&]t=([^&]+)/.exec(location.search);if(t2)tp=decodeURIComponent(t2[1]);}catch(x){return;}
+    var intentos=0;
+    (function probar(){
+      intentos++;
+      if(!window.AtlasZoom&&intentos<20){setTimeout(probar,150);return;}
+      if(!idx)build();
+      var q=norm(nom),e=null;
+      idx.forEach(function(x){if(!e&&x.n===q&&(!tp||x.tipo===tp))e=x;});
+      if(!e)idx.forEach(function(x){if(!e&&x.n===q)e=x;});
+      if(!e)return;
+      inp.value=e.name;
+      try{frame.scrollIntoView({block:'start',behavior:'smooth'});}catch(x){}
+      ir(e);
+    })();
+  })();
   inp.addEventListener('input',function(){aviso('');buscar();});
   inp.addEventListener('focus',function(){if(inp.value)buscar();});
   inp.addEventListener('blur',function(){setTimeout(function(){ul.hidden=true;},120);});

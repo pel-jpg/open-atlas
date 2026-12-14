@@ -3,11 +3,18 @@
   var input=box.querySelector('input'),list=box.querySelector('.bus-res'),status=box.querySelector('.bus-status');
   var data=null,loading=false,active=-1,shown=[];
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+  var TIPO={river:'Río',lake:'Lago',country:'País',capital:'Capital',sea:'Mar',mountain:'Cordillera',peak:'Pico',plain:'Llanura',region:'Región',feature:'Accidente',cape:'Cabo',gulf:'Golfo',strait:'Estrecho',island:'Isla',peninsula:'Península',prov:'Provincia',ccaa:'Comunidad autónoma',capprov:'Capital de provincia',capccaa:'Capital de comunidad',hill:'Colina'};
+  var elems=[],titulos={},pend=[];
   function load(cb){
     if(data){cb();return;}
+    pend.push(cb);
     if(loading)return;loading=true;
-    fetch('buscador-home.json?v=20261210').then(function(r){return r.json();}).then(function(j){
-      data=j.map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);return e;});cb();
+    var pe=fetch('buscador-elementos.json?v=20261214').then(function(r){return r.json();}).catch(function(){return [];});
+    var pd=fetch('buscador-home.json?v=20261214').then(function(r){return r.json();});
+    Promise.all([pd,pe]).then(function(rs){
+      data=rs[0].map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);titulos[e.u]=e.t.split(' — ')[0];return e;});
+      elems=rs[1].map(function(x){return {n:x[0],tp:x[1],p:x[2],_n:norm(x[0]),_l:norm(TIPO[x[1]]||'')};});
+      var q=pend;pend=[];q.forEach(function(f){f();});
     }).catch(function(){loading=false;});
   }
   var SYN={rio:'hidrografia',lago:'hidrografia',cuenca:'hidrografia',cordillera:'relieve',sierra:'relieve',costa:'costeros',montana:'relieve',hueso:'esqueletico',musculo:'muscular',cerebro:'nervioso',ojo:'vista',oreja:'oido',lengua:'gusto',nariz:'olfato',piel:'tacto',digestion:'digestivo',respiracion:'respiratorio',pulmon:'respiratorio',riñon:'urinario',hormona:'endocrino',volcan:'geologico',terremoto:'geologico',sismo:'geologico',frontera:'politico',pais:'politico',capital:'politico'};
@@ -28,6 +35,21 @@
     }
     return sc;
   }
+  function elemRes(words){
+    var out=[];
+    elems.forEach(function(e){
+      var r=0,hn=' '+e._n,hl=' '+e._l,ok=true;
+      for(var i=0;i<words.length;i++){
+        var w=stem(words[i]);
+        if(w.length>3?hn.indexOf(' '+w)>-1:(hn+' ').indexOf(' '+w+' ')>-1){if(!(i===0&&e._n.indexOf(w)===0))r=Math.max(r,1);}
+        else if(hl.indexOf(' '+w)>-1)r=Math.max(r,2);
+        else{ok=false;break;}
+      }
+      if(ok)out.push([r,e]);
+    });
+    out.sort(function(a,b){return a[0]-b[0]||a[1]._n.length-b[1]._n.length||a[1].n.localeCompare(b[1].n,'es');});
+    return out.map(function(x){return x[1];});
+  }
   function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function render(){
     var q=norm(input.value).trim();
@@ -39,7 +61,12 @@
     var res=[];
     data.forEach(function(e){var s=score(e,words);if(s)res.push([s,e]);});
     res.sort(function(a,b){return b[0]-a[0]||a[1].t.localeCompare(b[1].t,'es');});
-    shown=res.slice(0,8).map(function(r){return r[1];});
+    var pg=res.map(function(r){return r[1];}),el=elemRes(words);
+    var nEl=Math.min(el.length,pg.length?4:8),nPg=Math.min(pg.length,8-nEl);
+    shown=pg.slice(0,nPg).map(function(e){return {u:e.u,t:e.t,c:e.c};}).concat(el.slice(0,nEl).map(function(e){
+      return {u:e.p+'.html?b='+encodeURIComponent(e.n)+'&t='+e.tp,t:e.n,c:(TIPO[e.tp]||'')+' · '+(titulos[e.p+'.html']||'')};
+    }));
+    var total=pg.length+el.length;
     if(!shown.length){list.innerHTML='<li class="bus-vacio">No encuentro nada con «'+esc(input.value.trim())+'». Prueba con otra palabra: un país, un órgano, una época…</li>';}
     else shown.forEach(function(e,i){
       var li=document.createElement('li');li.setAttribute('role','option');li.id='bus-o'+i;
@@ -47,7 +74,7 @@
       list.appendChild(li);
     });
     list.hidden=false;input.setAttribute('aria-expanded','true');
-    status.textContent=shown.length?(res.length+' resultado'+(res.length===1?'':'s')):'Sin resultados';
+    status.textContent=shown.length?(total+' resultado'+(total===1?'':'s')):'Sin resultados';
   }
   function setActive(n){
     var items=list.querySelectorAll('li[role=option]');if(!items.length)return;
