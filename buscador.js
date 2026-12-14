@@ -130,13 +130,24 @@
     if(!idx)build();
     var q=norm(inp.value);
     if(!q){lista=[];sel=-1;pintar();return;}
-    var a=[],b=[];
+    var a=[],b=[],c=[];
+    /* palabras sueltas: «río tajo» encuentra «Tajo» (el tipo cuenta como palabra) y se ignoran «de», «del», «la»… */
+    var toks=q.split(' ').filter(function(t){return !/^(de|del|la|las|el|los|y|en)$/.test(t);});
+    if(!toks.length)toks=q.split(' ');
     idx.forEach(function(e){
       var p=e.n.indexOf(q);
-      if(p===0||e.n.indexOf(' '+q)>-1)a.push(e);else if(p>-1)b.push(e);
+      if(p===0||e.n.indexOf(' '+q)>-1){a.push(e);return;}
+      if(p>-1){b.push(e);return;}
+      var tp=norm(TIPO[e.tipo]||''),hay=' '+e.n+' '+tp;
+      var ok=toks.every(function(t){
+        if(hay.indexOf(' '+t)>-1)return true;
+        return t.length>3&&/s$/.test(t)&&(' '+tp).indexOf(' '+t.slice(0,-1))>-1;
+      });
+      if(ok)c.push(e);
     });
     a.sort(function(x,y){return x.n.length-y.n.length;});
-    lista=a.concat(b).filter(function(e){return e.els.some(visible);}).slice(0,8);sel=lista.length?0:-1;pintar();
+    c.sort(function(x,y){return x.n.length-y.n.length;});
+    lista=a.concat(b,c).filter(function(e){return e.els.some(visible);}).slice(0,8);sel=lista.length?0:-1;pintar();
     if(!lista.length){ul.innerHTML='<li style="cursor:default">Sin resultados</li>';ul.hidden=false;}
   }
   function elegir(i){
