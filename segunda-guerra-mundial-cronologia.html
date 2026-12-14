@@ -184,6 +184,7 @@
       else if(k===' '){e.preventDefault();timer?stop():play();}
     });
     go(0);
+    if(location.hash==='#reproducir')play();
   }
   var T0,T1,TW=300,TH=96,PL=6,PR=6,PT=8,PB=22,YMAX=6;
   function tx(iso){var t=Date.parse(iso);return PL+(t-T0)/(T1-T0)*(TW-PL-PR);}
