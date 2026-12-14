@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Las aguas subterráneas — Acuífero, cueva, manantial y pozo · Atlas Abierto</title>
+<meta name="description" content="Las aguas subterráneas para ESO: acuífero, nivel freático, capa impermeable, manantial, sumidero, dolina, cueva, estalactita, estalagmita y pozo, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/geologia-aguas-subterraneas.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Las aguas subterráneas — Acuífero, cueva, manantial y pozo · Atlas Abierto">
+<meta property="og:description" content="Las aguas subterráneas para ESO: acuífero, nivel freático, capa impermeable, manantial, sumidero, dolina, cueva, estalactita, estalagmita y pozo, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/geologia-aguas-subterraneas.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:2520/1160;margin:0 auto;display:block}}
+  </style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"Las aguas subterráneas — Acuífero, cueva, manantial y pozo","description":"Las aguas subterráneas para ESO: acuífero, nivel freático, capa impermeable, manantial, sumidero, dolina, cueva, estalactita, estalagmita y pozo, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/geologia-aguas-subterraneas.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"Las aguas subterráneas — Acuífero, cueva, manantial y pozo","item":"https://atlasabierto.org/geologia-aguas-subterraneas.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Las aguas subterráneas</div>
+    <h1>Las aguas subterráneas</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres para que el alumnado los escriba. Pulsa cualquier estructura para ver su <strong>ficha</strong> con imagen ampliada y su función, o <strong>Jugar</strong> para localizar las partes señalándolas.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520 1160" width="2520" height="1160" role="img" aria-label="Lámina: las aguas subterráneas"><rect width="2520" height="1160" fill="#F5EFE4"/><g id="dibujo"><rect x="20" y="20" width="2480" height="1120" rx="14" fill="#F8F2E7" stroke="#a98c75" stroke-width="2"/><text class="cap" x="1260" y="90" text-anchor="middle">Las aguas subterráneas: de la lluvia al manantial</text><image href="geologia/aguas-subterraneas.webp" x="500" y="150" width="1500" height="890"/><text class="sub" x="1260" y="1120" text-anchor="middle">Bloque con corte de un terreno de caliza ideal: no está a escala.</text></g><g id="hitzones"><path class="organo" data-cat="ti-aguas" data-name="Sumidero" d="M414 388 L414 390 L410 394 L408 402 L409 406 L416 411 L416 414 L412 414 L404 410 L403 411 L426 429 L472 463 L574 551 L584 544 L584 542 L491 461 L460 427 L451 426 L434 422 L434 418 L442 418 L447 416 L452 410 L454 398 L452 393 L448 390 L447 388 L440 386 L436 389 L423 388 L422 386 L417 386 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Nivel freático" d="M990 609 L990 616 L1198 626 L1198 623 L1193 618 Z M756 603 L756 606 L958 616 L972 616 L972 608 L776 599 L765 599 Z M108 570 L108 578 L686 603 L686 600 L676 594 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Acuífero" d="M985 640 L1294 634 L1294 632 L1280 629 L1270 629 L1241 632 L1216 633 L1208 631 L1199 626 L990 616 L990 626 L986 626 Z M110 577 L133 661 L971 641 L972 626 L970 626 L970 616 L970 615 L754 606 L733 615 L717 616 L706 612 L688 602 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Dolina" d="M618 399 L620 410 L625 420 L634 427 L645 432 L668 441 L684 442 L716 454 L742 460 L766 461 L781 456 L794 454 L826 440 L838 434 L850 424 L854 422 L857 416 L862 412 L864 408 L863 398 L862 398 L854 389 L852 388 L852 386 L849 386 L847 382 L844 382 L843 378 L838 377 L836 376 L831 374 L830 373 L818 369 L806 360 L800 359 L791 354 L788 354 L785 352 L778 352 L777 352 L774 352 L774 350 L768 350 L767 348 L758 344 L750 346 L727 346 L726 347 L721 346 L720 348 L714 348 L714 348 L702 348 L692 344 L662 348 L656 351 L654 354 L650 356 L650 358 L646 358 L641 364 L636 367 L634 367 L633 368 L628 370 L628 372 L625 372 L621 375 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Cueva" d="M836 536 L836 542 L833 545 L831 564 L833 565 L833 569 L835 570 L836 579 L838 579 L849 576 L849 573 L852 570 L852 566 L854 564 L855 559 L853 549 L850 546 L850 544 Z M818 544 L816 542 L815 526 L802 521 L802 525 L800 528 L800 534 L796 544 L794 544 L790 534 L790 528 L789 525 L788 516 L772 510 L769 521 L770 527 L766 533 L766 537 L764 543 L760 544 L758 532 L755 527 L756 520 L752 504 L736 500 L732 518 L730 520 L728 520 L724 510 L722 499 L706 498 L705 502 L706 508 L702 518 L702 528 L698 541 L694 540 L690 528 L690 518 L686 508 L686 502 L682 502 L672 505 L667 524 L664 524 L659 510 L642 516 L640 522 L640 530 L638 532 L638 539 L635 549 L632 549 L630 546 L630 542 L628 538 L628 532 L625 530 L625 523 L611 530 L610 540 L608 546 L604 545 L600 535 L598 535 L578 548 L565 560 L561 564 L590 573 L594 560 L598 559 L602 567 L602 570 L606 578 L626 581 L626 576 L628 571 L629 560 L632 555 L636 554 L642 566 L642 570 L645 577 L645 581 L647 582 L647 586 L658 588 L672 594 L698 608 L711 614 L724 616 L738 613 L764 600 L778 595 L779 588 L783 584 L784 578 L788 570 L792 570 L794 578 L795 584 L800 588 L810 586 L810 584 L814 582 L814 570 L816 569 L816 566 L818 563 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Estalactita" d="M850 544 L855 563 L856 564 L859 564 L863 554 L863 550 L854 544 Z M611 528 L608 528 L600 533 L600 540 L604 548 L608 548 L611 541 Z M814 526 L814 542 L817 546 L818 562 L820 567 L820 572 L822 580 L826 580 L829 571 L829 567 L832 560 L834 546 L836 542 L836 534 L820 526 Z M642 516 L638 516 L624 522 L624 530 L627 532 L626 538 L632 552 L636 552 L640 538 L639 532 L641 530 L640 520 Z M787 515 L788 526 L790 528 L792 543 L794 546 L796 546 L800 536 L801 528 L803 526 L802 520 L790 515 Z M672 504 L670 504 L658 508 L658 513 L664 526 L667 526 L669 522 Z M752 504 L751 509 L753 512 L753 518 L754 520 L754 528 L757 533 L760 547 L764 547 L767 538 L767 534 L770 528 L772 509 L756 504 Z M722 498 L722 504 L725 517 L728 523 L730 523 L736 504 L736 499 Z M706 498 L697 498 L686 500 L684 508 L688 514 L689 528 L694 544 L698 544 L703 528 L702 518 L706 508 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Estalagmita" d="M791 568 L787 568 L782 578 L782 582 L778 588 L778 596 L781 596 L800 590 L800 587 L796 583 L795 577 Z M809 587 L835 581 L836 576 L836 570 L834 568 L834 564 L832 563 L828 564 L826 574 L824 576 L820 563 L816 564 L816 568 L813 570 L812 580 L809 583 Z M861 561 L854 562 L851 566 L851 569 L848 572 L849 576 L852 576 L864 572 L864 566 Z M594 557 L590 566 L589 574 L606 578 L606 575 L604 570 L604 566 L598 558 Z M632 552 L627 564 L627 570 L624 576 L625 582 L646 586 L648 582 L646 580 L646 576 L642 570 L642 565 L636 552 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Pozo" d="M1008 438 L992 438 L987 440 L984 442 L984 446 L986 446 L969 621 L969 627 L972 628 L970 646 L985 646 L987 628 L990 627 L1010 442 L1010 438 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Manantial" d="M1172 562 L1171 565 L1174 571 L1185 585 L1194 594 L1206 601 L1212 602 L1241 602 L1254 598 L1257 593 L1259 584 L1254 574 L1248 570 L1239 568 L1234 561 L1232 561 L1228 558 L1210 554 L1202 556 L1188 556 L1186 558 L1175 558 Z" fill="transparent"/><path class="organo" data-cat="ti-aguas" data-name="Capa impermeable" d="M1442 643 L1386 637 L1306 636 L1299 634 L985 641 L984 646 L971 646 L970 642 L134 662 L134 664 L142 692 L1424 703 Z" fill="transparent"/></g><g id="nombres"><polyline class="leader" points="470,498 1000,635" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1000" cy="635" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Sumidero" x="460" y="510" text-anchor="end">Sumidero</text><text class="sub" x="460" y="546" text-anchor="end" data-for="Sumidero">por donde se pierde un río</text><polyline class="leader" points="470,748 850,731" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="850" cy="731" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Nivel freático" x="460" y="760" text-anchor="end">Nivel freático</text><text class="sub" x="460" y="796" text-anchor="end" data-for="Nivel freático">techo del agua subterránea</text><polyline class="leader" points="470,873 800,775" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="800" cy="775" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Acuífero" x="460" y="885" text-anchor="end">Acuífero</text><text class="sub" x="460" y="921" text-anchor="end" data-for="Acuífero">roca que guarda agua</text><polyline class="leader" points="2030,498 1240,550" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1240" cy="550" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Dolina" x="2040" y="510" text-anchor="start">Dolina</text><text class="sub" x="2040" y="546" text-anchor="start" data-for="Dolina">hoyo en forma de embudo</text><polyline class="leader" points="470,623 1220,698" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1220" cy="698" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Cueva" x="460" y="635" text-anchor="end">Cueva</text><text class="sub" x="460" y="671" text-anchor="end" data-for="Cueva">hueco excavado por el agua</text><polyline class="leader" points="2030,873 1265,672" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1265" cy="672" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Estalactita" x="2040" y="885" text-anchor="start">Estalactita</text><text class="sub" x="2040" y="921" text-anchor="start" data-for="Estalactita">cono que cuelga del techo</text><polyline class="leader" points="470,998 1136,718" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1136" cy="718" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Estalagmita" x="460" y="1010" text-anchor="end">Estalagmita</text><text class="sub" x="460" y="1046" text-anchor="end" data-for="Estalagmita">columna que sube del suelo</text><polyline class="leader" points="2030,623 1485,670" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1485" cy="670" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Pozo" x="2040" y="635" text-anchor="start">Pozo</text><text class="sub" x="2040" y="671" text-anchor="start" data-for="Pozo">agujero hasta el agua</text><polyline class="leader" points="2030,748 1715,728" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1715" cy="728" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Manantial" x="2040" y="760" text-anchor="start">Manantial</text><text class="sub" x="2040" y="796" text-anchor="start" data-for="Manantial">agua que sale del subsuelo</text><polyline class="leader" points="2030,998 1250,818" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1250" cy="818" r="7"/><text class="olabel" data-cat="ti-aguas" data-name="Capa impermeable" x="2040" y="1010" text-anchor="start">Capa impermeable</text><text class="sub" x="2040" y="1046" text-anchor="start" data-for="Capa impermeable">arcilla que frena el agua</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">GEOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Dibujo original</span>
+      <span class="tag">Nivel: ESO · 1º y 4º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este dibujo</h2>
+      <p>Una parte del agua de lluvia no corre por la superficie: se <strong>infiltra</strong> en el terreno y baja hasta que encuentra una capa que no la deja pasar. Allí se acumula y forma las <strong>aguas subterráneas</strong>. Este bloque con corte muestra un terreno de caliza con <strong>10 partes</strong> señaladas: las que guardan y mueven el agua (el <strong>acuífero</strong>, el <strong>nivel freático</strong>, la <strong>capa impermeable</strong>, el <strong>manantial</strong> y el <strong>pozo</strong>) y las formas que el agua ha excavado en la roca (el <strong>sumidero</strong>, la <strong>dolina</strong>, la <strong>cueva</strong> y sus <strong>estalactitas</strong> y <strong>estalagmitas</strong>).</p>
+      <h2>Cómo leerlo</h2>
+      <ul>
+        <li><strong>A la izquierda</strong>, un río desaparece por un sumidero y baja hasta la cueva por una galería.</li>
+        <li><strong>En el centro</strong>, la dolina es un hundimiento de la superficie. Debajo, la cueva tiene estalactitas colgando del techo y estalagmitas que suben desde el suelo.</li>
+        <li><strong>Abajo</strong>, la caliza está llena de agua por debajo de la línea azul, el nivel freático: es el acuífero. Se apoya en una capa de arcilla impermeable.</li>
+        <li><strong>A la derecha</strong>, el agua sale a la superficie en un manantial, donde el nivel freático corta el terreno. El pozo llega al acuífero y se llena hasta el nivel freático.</li>
+        <li><strong>Es un terreno ideal</strong>: se ha generado por ordenador y no está a escala; la cueva y las formaciones se han exagerado para que se vean.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado escriba el nombre de las 10 partes.</li>
+        <li>Pulsar <strong>Jugar</strong> y localizar las 10 partes.</li>
+        <li>Seguir el camino del agua desde que cae la lluvia hasta que sale por el manantial.</li>
+        <li>Distinguir <strong>estalactita</strong> y <strong>estalagmita</strong> y explicar cómo se forman.</li>
+        <li>Explicar por qué un pozo se seca si el nivel freático baja.</li>
+        <li>Relacionar con las láminas del <a href="geologia-rio.html" style="color:#8a5a22">río</a> y de la <a href="geologia-costa.html" style="color:#8a5a22">costa</a>: el agua es el principal agente que modela el relieve.</li>
+      </ul>
+      <h2>Fuente y licencia</h2><p>Lámina original de Atlas Abierto: imagen generada por ordenador a partir de un terreno sintético (no representa un lugar real), con las partes del ciclo del agua subterránea y del modelado kárstico que se estudian en la ESO. Licencia CC BY 4.0: puede copiarse y adaptarse citando la fuente.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">GEOLOGÍA: EL RELIEVE Y LOS AGENTES GEOLÓGICOS</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">10 estructuras</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Dibujo original de Atlas Abierto</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Sumidero": {"grupo": "", "img": "ficha/geo-sumidero.webp?v=1", "txt": "Agujero por donde un río o el agua de lluvia desaparece bajo tierra. Se forma en rocas solubles, como la caliza, donde el agua va ensanchando una grieta.", "dato": "El agua puede reaparecer kilómetros más allá, en un manantial."}, "Nivel freático": {"grupo": "", "img": "ficha/geo-nivel-freatico.webp?v=1", "txt": "Límite superior de la zona saturada de agua del subsuelo: por encima, la roca solo está húmeda; por debajo, todos sus huecos están llenos de agua. Sube con las lluvias y baja en las sequías.", "dato": "Un pozo da agua cuando llega por debajo del nivel freático."}, "Acuífero": {"grupo": "", "img": "ficha/geo-acuifero.webp?v=1", "txt": "Capa de roca o de sedimentos con huecos, llena de agua, de la que se puede extraer agua. En el dibujo es la caliza fisurada que guarda el agua de lluvia que se ha infiltrado.", "dato": "Los acuíferos son una de las mayores reservas de agua dulce del planeta."}, "Dolina": {"grupo": "", "img": "ficha/geo-dolina.webp?v=1", "txt": "Hundimiento cerrado, con forma de embudo o de cuenco, típico de las zonas de caliza. Se forma por disolución de la roca o por el hundimiento del techo de una cueva.", "dato": "En el fondo suele acumularse una arcilla rojiza, la terra rossa."}, "Cueva": {"grupo": "", "img": "ficha/geo-cueva.webp?v=1", "txt": "Cavidad natural bajo tierra. En la caliza la forma el agua de lluvia, que lleva dióxido de carbono disuelto y va disolviendo la roca durante miles de años.", "dato": "Esta disolución de la roca se llama karstificación."}, "Estalactita": {"grupo": "", "img": "ficha/geo-estalactita.webp?v=1", "txt": "Formación que cuelga del techo de una cueva. Cada gota que cae deposita un poco de carbonato de calcio, y con los siglos se forma un cono alargado.", "dato": "Crecen muy despacio: del orden de un centímetro cada siglo."}, "Estalagmita": {"grupo": "", "img": "ficha/geo-estalagmita.webp?v=1", "txt": "Formación que crece desde el suelo hacia arriba, justo donde caen las gotas del techo. Suele ser más gruesa y redondeada que la estalactita.", "dato": "Truco: la estalactita se «cuelga» del techo (con c); la estalagmita «gana» altura desde el suelo (con g)."}, "Pozo": {"grupo": "", "img": "ficha/geo-pozo.webp?v=1", "txt": "Perforación vertical que llega hasta el acuífero para sacar agua. El agua sube hasta el nivel freático y se extrae con una bomba o un cubo.", "dato": "Si se saca más agua de la que entra con la lluvia, el nivel freático baja y el pozo puede secarse."}, "Manantial": {"grupo": "", "img": "ficha/geo-manantial.webp?v=1", "txt": "Lugar donde el agua subterránea sale a la superficie de forma natural. Aparece donde el nivel freático corta el terreno, por ejemplo al pie de una ladera.", "dato": "También se llama fuente."}, "Capa impermeable": {"grupo": "", "img": "ficha/geo-capa-impermeable.webp?v=1", "txt": "Capa de arcilla u otra roca que no deja pasar el agua. Detiene el agua que baja y la obliga a acumularse encima, formando el acuífero.", "dato": "Una roca es impermeable cuando sus poros son muy pequeños o están cerrados, como en la arcilla."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261213b" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
