@@ -147,7 +147,7 @@
     });
     a.sort(function(x,y){return x.n.length-y.n.length;});
     c.sort(function(x,y){return x.n.length-y.n.length;});
-    lista=a.concat(b,c).filter(function(e){return e.els.some(visible);}).slice(0,8);sel=lista.length?0:-1;pintar();
+    lista=a.concat(c,b).filter(function(e){return e.els.some(visible);}).slice(0,8);sel=lista.length?0:-1;pintar();
     if(!lista.length){ul.innerHTML='<li style="cursor:default">Sin resultados</li>';ul.hidden=false;}
   }
   function elegir(i){
