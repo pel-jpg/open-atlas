@@ -53,6 +53,13 @@
   .ring .r2{animation:pulse 1.8s ease-out infinite;}
   .ring .r1{fill:rgba(232,162,58,.22);}
   @keyframes pulse{0%{r:8;opacity:.9}100%{r:34;opacity:0}}
+  .ring.key .r1{fill:rgba(232,162,58,.3)}
+  .ring.key .r2{animation:pulsek 1.6s ease-out infinite;stroke-width:4}
+  .ring.key .r3{stroke:#2B2118;stroke-width:3.5;fill:rgba(232,162,58,.35)}
+  @keyframes pulsek{0%{r:16;opacity:1}100%{r:78;opacity:0}}
+  .ring text{font:800 17px 'IBM Plex Sans',sans-serif;letter-spacing:1.5px;fill:#2B2118;paint-order:stroke;stroke:#fff;stroke-width:5px;stroke-linejoin:round}
+  .datebox.key{border-top:6px solid #E8A23A;background:linear-gradient(180deg,rgba(232,162,58,.18),rgba(232,162,58,0) 70%);padding-left:12px;padding-right:12px;border-radius:0 0 6px 6px}
+  .datebox.key .cat{color:#8A5A12;font-weight:600}
   .panel{display:flex;flex-direction:column;gap:14px;}
   .datebox{border-top:3px solid var(--ink);padding-top:10px;}
   .date{font-family:'Fraunces',serif;font-weight:700;font-size:40px;line-height:1.05;letter-spacing:-.5px;}
@@ -89,7 +96,7 @@
     .p-info{order:1}.mapcard{order:2}.p-ctrl{order:3}.p-count{order:4}.legend{order:5}
     .city text{font-size:15px;}
   }
-  @media (prefers-reduced-motion:reduce){.mapcard .chg{animation:none;opacity:.6}.ring .r2{animation:none;opacity:.5}}
+  @media (prefers-reduced-motion:reduce){.mapcard .chg{animation:none;opacity:.6}.ring .r2,.ring.key .r2{animation:none;opacity:.5}}
   @media print{
     @page{size:A4 landscape;margin:9mm}
     header,.breadcrumb,.ctrl,#tl,.aviso,.plate-head .meta-row,.proto{display:none!important}
@@ -202,7 +209,7 @@
     el('line',{x1:PL,x2:TW-PR,y1:TH-PB,y2:TH-PB,stroke:'rgba(34,48,31,.45)','stroke-width':1,'vector-effect':'non-scaling-stroke'},tl);
     for(var y=1940;y<=1945;y++){var x=tx(y+'-01-01');el('line',{x1:x,x2:x,y1:TH-PB,y2:TH-PB+4,stroke:'rgba(34,48,31,.6)','stroke-width':1,'vector-effect':'non-scaling-stroke'},tl);}
     tl._ticks=el('g',{},tl);
-    data.ev.forEach(function(e){var x=tx(e.d);el('line',{x1:x,x2:x,y1:TH-PB-3,y2:TH-PB+3,stroke:'#22301F','stroke-width':1.4,'vector-effect':'non-scaling-stroke'},tl._ticks);});
+    data.ev.forEach(function(e){var x=tx(e.d);if(e.k)el('line',{x1:x,x2:x,y1:TH-PB-16,y2:TH-PB+3,stroke:'#E8A23A','stroke-width':3.4,'vector-effect':'non-scaling-stroke'},tl._ticks);else el('line',{x1:x,x2:x,y1:TH-PB-3,y2:TH-PB+3,stroke:'#22301F','stroke-width':1.4,'vector-effect':'non-scaling-stroke'},tl._ticks);});
     tl._cur=el('g',{},tl);
     tl._lab=[];
     // etiquetas de años en HTML aparte para que no se deformen
@@ -251,10 +258,12 @@ function fa(v){return nf(v)+'<small>millones de km²</small>';}
     var tr=!!(animate&&old&&i!==prev&&chi.length&&!REDUCE);
     paintArr(tr?old:s);
     var nc=chg.cloneNode(false);nc.setAttribute('d',(!tr&&prev!=null&&i>prev&&i-prev<=2)?ch.join(''):'');svg.replaceChild(nc,chg);chg=nc;
-    ring.textContent='';
-    if(e.p){el('circle',{'class':'r1',cx:e.p[0],cy:e.p[1],r:9},ring);el('circle',{'class':'r2',cx:e.p[0],cy:e.p[1],r:9},ring);el('circle',{cx:e.p[0],cy:e.p[1],r:4.5,fill:'#E8A23A',stroke:'#fff','stroke-width':1.5},ring);}
+    ring.textContent='';ring.setAttribute('class',e.k?'ring key':'ring');
+    if(e.p&&e.k){var kx=e.p[0],ky=e.p[1];el('circle',{'class':'r1',cx:kx,cy:ky,r:22},ring);el('circle',{'class':'r2',cx:kx,cy:ky,r:16},ring);el('circle',{'class':'r3',cx:kx,cy:ky,r:9},ring);var tt=el('text',{x:kx-30,y:ky-26,'text-anchor':'end'},ring);tt.textContent='DÍA D';}
+    else if(e.p){el('circle',{'class':'r1',cx:e.p[0],cy:e.p[1],r:9},ring);el('circle',{'class':'r2',cx:e.p[0],cy:e.p[1],r:9},ring);el('circle',{cx:e.p[0],cy:e.p[1],r:4.5,fill:'#E8A23A',stroke:'#fff','stroke-width':1.5},ring);}
     document.getElementById('date').textContent=fmt(e.d);
-    document.getElementById('cat').textContent=e.cat;
+    document.getElementById('cat').textContent=e.k?'★ Hito clave · '+e.cat:e.cat;
+    document.getElementById('date').parentNode.classList.toggle('key',!!e.k);
     document.getElementById('etitle').textContent=e.t;
     document.getElementById('etext').textContent=e.x;
     document.getElementById('area').innerHTML=fa(e.a);
