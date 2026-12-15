@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Primera Guerra Mundial, frente a frente · Atlas Abierto</title>
+<meta name="description" content="Mapa animado de Europa y Oriente Próximo de 1914 a 1918: reproduce la línea de tiempo y mira cómo se mueven los frentes y cambian los bandos de la Primera Guerra Mundial. Gratuito, sin publicidad y con licencia CC BY 4.0.">
+<link rel="canonical" href="https://atlasabierto.org/primera-guerra-mundial-cronologia.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="La Primera Guerra Mundial, frente a frente · Atlas Abierto">
+<meta property="og:description" content="Mapa animado de Europa y Oriente Próximo de 1914 a 1918: mira cómo se mueven los frentes y cambian los bandos de la Primera Guerra Mundial.">
+<meta property="og:url" content="https://atlasabierto.org/primera-guerra-mundial-cronologia.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<link rel="stylesheet" href="fonts/fonts.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"La Primera Guerra Mundial, frente a frente","description":"Mapa animado de Europa y Oriente Próximo (1914-1918) con línea de tiempo: Potencias Centrales, Entente, frentes y ocupaciones en cada fecha clave.","url":"https://atlasabierto.org/primera-guerra-mundial-cronologia.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa interactivo","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Historia","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Historia","item":"https://atlasabierto.org/historia.html"},{"@type":"ListItem","position":3,"name":"La Primera Guerra Mundial, frente a frente","item":"https://atlasabierto.org/primera-guerra-mundial-cronologia.html"}]}]</script>
+<style>
+  :root{--paper:#ECE4D2;--paper-2:#E2D8C0;--ink:#22301F;--ink-soft:#4B5A45;--gold:#B8862B;--line:rgba(34,48,31,0.18);--line-strong:rgba(34,48,31,0.35);--sea:#CFDFE8;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1500px;margin:0 auto;padding:0 32px 40px;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:30px 0 16px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:12px;}
+  .breadcrumb a{color:inherit;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:36px;line-height:1.15;}
+  .proto{display:inline-block;margin-top:10px;font-family:'IBM Plex Mono',monospace;font-size:11px;background:var(--gold);color:#fff;padding:3px 9px;border-radius:2px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);border-bottom:2px solid var(--line-strong);margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .cron{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:26px;align-items:start;margin-top:10px;}
+  .mapcard{background:#F4EEDF;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;}
+  .mapcard svg{display:block;width:100%;height:auto;background:var(--sea);}
+  .mapcard .dots path{fill:none;stroke-linecap:round;stroke-width:6.6;}
+  .mapcard .chg{fill:none;stroke:#2B2118;stroke-linecap:round;stroke-width:9.6;opacity:.9;animation:chg 2.2s ease-out forwards;}
+  @keyframes chg{0%{opacity:.95}70%{opacity:.7}100%{opacity:0}}
+  .city circle{fill:#1b1409;}
+  .city text{font:600 12px 'IBM Plex Sans',sans-serif;fill:#1b1409;paint-order:stroke;stroke:rgba(255,255,255,.85);stroke-width:3px;stroke-linejoin:round;}
+  .sea text{font:italic 500 13px 'IBM Plex Sans',sans-serif;fill:#5E7E93;letter-spacing:.6px;}
+  .ring circle{fill:none;stroke:#2B2118;stroke-width:3;}
+  .ring .r2{animation:pulse 1.8s ease-out infinite;}
+  .ring .r1{fill:rgba(43,33,24,.18);}
+  @keyframes pulse{0%{r:8;opacity:.9}100%{r:34;opacity:0}}
+  .panel{display:flex;flex-direction:column;gap:14px;}
+  .datebox{border-top:3px solid var(--ink);padding-top:10px;}
+  .date{font-family:'Fraunces',serif;font-weight:700;font-size:40px;line-height:1.05;letter-spacing:-.5px;}
+  .cat{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);margin-top:8px;}
+  .etitle{font-family:'Fraunces',serif;font-weight:600;font-size:22px;line-height:1.25;margin-top:6px;}
+  .etext{font-size:15px;line-height:1.6;color:var(--ink-soft);margin-top:8px;}
+  .counter{border:1px solid var(--line-strong);border-radius:8px;background:#F4EEDF;padding:12px 14px 8px;}
+  .counter .lbl{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--ink-soft);}
+  .counter .val{font-family:'Fraunces',serif;font-size:30px;font-weight:700;margin-top:2px;}
+  .counter .val small{font:500 13px 'IBM Plex Sans',sans-serif;color:var(--ink-soft);margin-left:4px;}
+  .counter .note{font-size:11.5px;color:var(--ink-soft);margin-top:2px;}
+  #tl{display:block;width:100%;height:96px;margin-top:6px;cursor:pointer;touch-action:none;outline:none;}
+  #tl:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px;}
+  .ctrl{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+  .ctrl button{font-family:'IBM Plex Mono',monospace;font-size:13px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:9px 16px;border-radius:999px;cursor:pointer;min-height:40px;}
+  .ctrl button:hover{background:var(--paper-2);}
+  .ctrl button.main{background:var(--ink);color:var(--paper);border-color:var(--ink);min-width:116px;}
+  .ctrl .pos{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-soft);margin-left:auto;}
+  .legend{border:1px solid var(--line-strong);border-radius:8px;background:#F4EEDF;padding:12px 14px;}
+  .legend h2{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--ink-soft);font-weight:500;margin-bottom:8px;}
+  .legend ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:5px 14px;}
+  .legend li{display:flex;align-items:center;gap:8px;font-size:12.5px;line-height:1.25;}
+  .legend i{flex:0 0 14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.25);}
+  .legend i.halo{background:#fff;border:3px solid #2B2118;}
+  .aviso{font-size:12.5px;color:var(--ink-soft);line-height:1.5;max-width:900px;margin-top:20px;}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+  @media (max-width:980px){
+    .cron{grid-template-columns:1fr;}
+    .wrap{padding:0 16px 32px;}
+    header{padding:14px 16px;}
+    h1{font-size:28px;}
+    .date{font-size:34px;}
+    .panel{display:contents;}
+    .p-info{order:1}.mapcard{order:2}.p-ctrl{order:3}.p-count{order:4}.legend{order:5}
+    .city text{font-size:15px;}
+  }
+  @media (prefers-reduced-motion:reduce){.mapcard .chg{animation:none;opacity:.6}.ring .r2{animation:none;opacity:.5}}
+  @media print{
+    @page{size:A4 landscape;margin:9mm}
+    header,.breadcrumb,.ctrl,#tl,.aviso,.plate-head .meta-row,.proto{display:none!important}
+    body{background:#fff}
+    .wrap{padding:0;max-width:none}
+    .plate-head{padding:0 0 6px}h1{font-size:20px}
+    .cron{grid-template-columns:1fr 78mm;gap:12px}
+    .date{font-size:24px}.etitle{font-size:14px}.etext{font-size:10.5px;min-height:0}
+    .counter{padding:6px 10px}.counter .val{font-size:18px}
+    .legend{padding:6px 10px}.legend li{font-size:10px}
+    .mapcard,.counter,.legend{border-color:#999;break-inside:avoid}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="historia.html">Historia</a> / Edad Contemporánea</div>
+    <h1>La Primera Guerra Mundial, frente a frente</h1>
+    <span class="proto">Fronteras aproximadas</span>
+    <div class="meta-row"><span class="tag category">HISTORIA</span><span class="tag license">CC BY 4.0</span></div>
+  </div>
+  <div class="cron">
+    <div class="mapcard">
+      <svg id="mapsvg" viewBox="0 0 1200 972" role="img" aria-label="Mapa de Europa y Oriente Próximo con los bandos de la Primera Guerra Mundial en la fecha elegida"></svg>
+    </div>
+    <div class="panel">
+      <div class="p-info datebox">
+        <div class="date" id="date" aria-live="polite"></div>
+        <div class="cat" id="cat"></div>
+        <h2 class="etitle" id="etitle"></h2>
+        <p class="etext" id="etext"></p>
+      </div>
+      <div class="p-ctrl ctrl">
+        <button type="button" id="prev" aria-label="Fecha anterior">◀ Anterior</button>
+        <button type="button" id="play" class="main" aria-label="Reproducir">▶ Reproducir</button>
+        <button type="button" id="next" aria-label="Fecha siguiente">Siguiente ▶</button>
+        <span class="pos" id="pos"></span>
+      </div>
+      <div class="p-count counter">
+        <div class="lbl">Territorio ocupado por las Potencias Centrales</div>
+        <div class="val" id="area"></div>
+        <svg id="tl" role="slider" tabindex="0" aria-label="Línea de tiempo: elige una fecha" aria-valuemin="0"></svg>
+        <div class="note">Superficie aproximada de otros países ocupada por Alemania, Austria-Hungría, Bulgaria y el Imperio otomano. Un territorio ocupado por un aliado se pinta con el color de ese aliado.</div>
+      </div>
+      <div class="legend">
+        <h2>Leyenda</h2>
+        <ul id="legend"></ul>
+      </div>
+    </div>
+  </div>
+  <p class="aviso">Mapa elaborado con puntos de unos 23 km de lado y a partir de los límites actuales de los países, por lo que las fronteras de 1914-1918 y la posición de los frentes son <strong>aproximadas</strong>. Cada punto se colorea según quién controlaba ese territorio en la fecha elegida: pulsa «Reproducir», arrastra la línea de tiempo o usa las flechas del teclado. Licencia CC BY 4.0.</p>
+</div>
+<script>
+(function(){
+  var NS='http://www.w3.org/2000/svg',svg=document.getElementById('mapsvg');
+  var MES=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    var data=null,cur=0,prev=null,timer=null,cache={};
+  function el(n,a,p){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
+  function fmt(iso){var p=iso.split('-');return (+p[2])+' de '+MES[+p[1]-1]+' de '+p[0];}
+  function dec(s,n){var out=new Array(n),i=0,k=0,re=/([A-Z])(\d*)/g,m;while((m=re.exec(s))){var c=+m[2]||1;while(c--)out[k++]=m[1];}return out;}
+  function st(i){return cache[i]||(cache[i]=dec(data.ev[i].s,data.dots.length));}
+  function nf(v){return v.toLocaleString('es-ES',{minimumFractionDigits:1,maximumFractionDigits:1});}
+  var gBg,gDots,pathsByOwner={},chg,ring,tl;
+  function init(){
+    var legend=document.getElementById('legend');
+    data.legend.forEach(function(c){var li=document.createElement('li');li.innerHTML='<i style="background:'+c[2]+'"></i><span>'+c[1]+'</span>';legend.appendChild(li);});
+    var lh=document.createElement('li');lh.innerHTML='<i class="halo"></i><span>Acaba de cambiar de manos</span>';legend.appendChild(lh);
+    chg=el('path',{'class':'chg'},svg);
+    gDots=el('g',{'class':'dots'},svg);
+    data.legend.forEach(function(c){pathsByOwner[c[0]]=el('path',{stroke:c[2]},gDots);});
+    data.seas.forEach(function(s){var g=el('g',{'class':'sea'},svg);var t=el('text',{x:s[1],y:s[2],'text-anchor':'middle'},g);t.textContent=s[0];});
+    data.cities.forEach(function(c){var g=el('g',{'class':'city'},svg);el('circle',{cx:c[1],cy:c[2],r:2.6},g);var t=el('text',{x:c[1]+5,y:c[2]-4},g);t.textContent=c[0];});
+    ring=el('g',{'class':'ring'},svg);
+    buildTimeline();
+    document.getElementById('prev').onclick=function(){stop();go(cur-1);};
+    document.getElementById('next').onclick=function(){stop();go(cur+1);};
+    document.getElementById('play').onclick=function(){timer?stop():play();};
+    tl.addEventListener('keydown',function(e){
+      var k=e.key;if(k==='ArrowRight'||k==='ArrowUp'){e.preventDefault();stop();go(cur+1);}
+      else if(k==='ArrowLeft'||k==='ArrowDown'){e.preventDefault();stop();go(cur-1);}
+      else if(k==='Home'){e.preventDefault();stop();go(0);}
+      else if(k==='End'){e.preventDefault();stop();go(data.ev.length-1);}
+      else if(k===' '){e.preventDefault();timer?stop():play();}
+    });
+    go(0);
+    fit();
+    var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150);});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+    if(location.hash==='#reproducir')play();
+  }
+  var T0,T1,TW=300,TH=96,PL=6,PR=6,PT=8,PB=22,YMAX=2;
+  function tx(iso){var t=Date.parse(iso);return PL+(t-T0)/(T1-T0)*(TW-PL-PR);}
+  function buildTimeline(){
+    tl=document.getElementById('tl');tl.setAttribute('viewBox','0 0 '+TW+' '+TH);tl.setAttribute('preserveAspectRatio','none');
+    YMAX=data.yMax;T0=Date.parse(data.curve[0][0]);T1=Date.parse(data.ev[data.ev.length-1].d);
+    var ys=function(v){return PT+(TH-PT-PB)*(1-v/YMAX);};
+    var d='M'+tx(data.curve[0][0])+','+(TH-PB);
+    data.curve.forEach(function(p){d+=' L'+tx(p[0]).toFixed(1)+','+ys(p[1]).toFixed(1);});
+    d+=' L'+tx(data.ev[data.ev.length-1].d).toFixed(1)+','+ys(data.ev[data.ev.length-1].a).toFixed(1)+' L'+tx(data.ev[data.ev.length-1].d).toFixed(1)+','+(TH-PB)+' Z';
+    el('path',{d:d,fill:'rgba(154,160,168,.4)',stroke:"#5E646C","stroke-width":1.2,'vector-effect':'non-scaling-stroke'},tl);
+    el('line',{x1:PL,x2:TW-PR,y1:TH-PB,y2:TH-PB,stroke:'rgba(34,48,31,.45)','stroke-width':1,'vector-effect':'non-scaling-stroke'},tl);
+    data.ticks.forEach(function(tk){var x=tx(tk[0]);el('line',{x1:x,x2:x,y1:TH-PB,y2:TH-PB+4,stroke:'rgba(34,48,31,.6)','stroke-width':1,'vector-effect':'non-scaling-stroke'},tl);});
+    tl._ticks=el('g',{},tl);
+    data.ev.forEach(function(e){var x=tx(e.d);el('line',{x1:x,x2:x,y1:TH-PB-3,y2:TH-PB+3,stroke:'#22301F','stroke-width':1.4,'vector-effect':'non-scaling-stroke'},tl._ticks);});
+    tl._cur=el('g',{},tl);
+    tl._lab=[];
+    // etiquetas de años en HTML aparte para que no se deformen
+    var yl=document.createElement('div');yl.style.cssText='display:flex;position:relative;height:14px;margin-top:-2px;font:11px "IBM Plex Mono",monospace;color:#4B5A45';
+    data.ticks.forEach(function(tk){var s=document.createElement('span');var x2=(tx(tk[0])/TW*100);s.textContent=tk[1];s.style.cssText="position:absolute;left:"+x2+"%;transform:translateX(-50%)";yl.appendChild(s);});
+    tl.parentNode.insertBefore(yl,tl.nextSibling);
+    tl.addEventListener('pointerdown',function(e){stop();tl.setPointerCapture(e.pointerId);tl._drag=true;pick(e);tl.focus();});
+    tl.addEventListener('pointermove',function(e){if(tl._drag)pick(e);});
+    tl.addEventListener('pointerup',function(){tl._drag=false;});
+    tl.addEventListener('pointercancel',function(){tl._drag=false;});
+    tl.setAttribute('aria-valuemax',data.ev.length-1);
+  }
+  function pick(e){
+    var r=tl.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*TW,best=0,bd=1e9;
+    data.ev.forEach(function(ev,i){var d=Math.abs(tx(ev.d)-x);if(d<bd){bd=d;best=i;}});
+    if(best!==cur)go(best);
+  }
+  function go(i){
+    if(i<0||i>=data.ev.length)return;
+    var e=data.ev[i],s=st(i),old=(prev!=null&&prev!==i)?st(prev):null,b={};
+    for(var k in pathsByOwner)b[k]=[];
+    var ch=[];
+    for(var j=0;j<s.length;j++){var d=data.dots[j];b[s[j]].push('M'+d[0]+' '+d[1]+'h0');if(old&&old[j]!==s[j])ch.push('M'+d[0]+' '+d[1]+'h0');}
+    for(var k2 in pathsByOwner)pathsByOwner[k2].setAttribute('d',b[k2].join(''));
+    // el halo de «acaba de cambiar» solo si avanzamos de una fecha a la siguiente
+    var nc=chg.cloneNode(false);nc.setAttribute('d',(prev!=null&&i>prev&&i-prev<=2)?ch.join(''):'');svg.replaceChild(nc,chg);chg=nc;
+    ring.textContent='';
+    if(e.p){el('circle',{'class':'r1',cx:e.p[0],cy:e.p[1],r:9},ring);el('circle',{'class':'r2',cx:e.p[0],cy:e.p[1],r:9},ring);el('circle',{cx:e.p[0],cy:e.p[1],r:4.5,fill:'#2B2118',stroke:'#fff','stroke-width':1.5},ring);}
+    document.getElementById('date').textContent=e.f;
+    document.getElementById('cat').textContent=e.cat;
+    document.getElementById('etitle').textContent=e.t;
+    document.getElementById('etext').textContent=e.x;
+    document.getElementById('area').innerHTML=nf(e.a)+' <small>millones de km²</small>';
+    document.getElementById('pos').textContent=(i+1)+' / '+data.ev.length;
+    tl._cur.textContent='';
+    var x=tx(e.d);
+    el('line',{x1:x,x2:x,y1:2,y2:TH-PB,stroke:'#E8A23A','stroke-width':2.2,'vector-effect':'non-scaling-stroke'},tl._cur);
+    tl.setAttribute('aria-valuenow',i);tl.setAttribute('aria-valuetext',e.f+': '+e.t);
+    prev=i;cur=i;
+    if(i===data.ev.length-1&&timer)stop();
+  }
+  function fit(){
+    var box=document.querySelector('.p-info');if(!box||!data)return;
+    var els=['date','cat','etitle','etext'].map(function(i){return document.getElementById(i);});
+    box.style.minHeight='';var c=cur,mx=0;
+    data.ev.forEach(function(e){els[0].textContent=e.f||fmt(e.d);els[1].textContent=e.cat;els[2].textContent=e.t;els[3].textContent=e.x;mx=Math.max(mx,box.offsetHeight);});
+    var e=data.ev[c];els[0].textContent=e.f||fmt(e.d);els[1].textContent=e.cat;els[2].textContent=e.t;els[3].textContent=e.x;
+    box.style.minHeight=mx+'px';
+  }
+  function play(){
+    var b=document.getElementById('play');b.textContent='❚❚ Pausa';b.setAttribute('aria-label','Pausa');
+    if(cur>=data.ev.length-1)go(0);
+    timer=setInterval(function(){go(cur+1);},2800);
+  }
+  function stop(){
+    if(timer){clearInterval(timer);timer=null;}
+    var b=document.getElementById('play');b.textContent='▶ Reproducir';b.setAttribute('aria-label','Reproducir');
+  }
+  fetch('cronologia-primera-guerra-mundial.json?v=1').then(function(r){return r.json();}).then(function(j){data=j;init();});
+})();
+</script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
