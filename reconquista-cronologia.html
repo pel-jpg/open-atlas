@@ -57,7 +57,7 @@
   .date{font-family:'Fraunces',serif;font-weight:700;font-size:40px;line-height:1.05;letter-spacing:-.5px;}
   .cat{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--ink-soft);margin-top:8px;}
   .etitle{font-family:'Fraunces',serif;font-weight:600;font-size:22px;line-height:1.25;margin-top:6px;}
-  .etext{font-size:15px;line-height:1.6;color:var(--ink-soft);margin-top:8px;min-height:4.8em;}
+  .etext{font-size:15px;line-height:1.6;color:var(--ink-soft);margin-top:8px;}
   .counter{border:1px solid var(--line-strong);border-radius:8px;background:#F4EEDF;padding:12px 14px 8px;}
   .counter .lbl{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--ink-soft);}
   .counter .val{font-family:'Fraunces',serif;font-size:30px;font-weight:700;margin-top:2px;}
@@ -180,6 +180,9 @@
       else if(k===' '){e.preventDefault();timer?stop():play();}
     });
     go(0);
+    fit();
+    var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(fit,150);});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
     if(location.hash==='#reproducir')play();
   }
   var T0,T1,TW=300,TH=96,PL=6,PR=6,PT=8,PB=22,YMAX=100;
@@ -236,6 +239,14 @@
     tl.setAttribute('aria-valuenow',i);tl.setAttribute('aria-valuetext',e.f+': '+e.t);
     prev=i;cur=i;
     if(i===data.ev.length-1&&timer)stop();
+  }
+  function fit(){
+    var box=document.querySelector('.p-info');if(!box||!data)return;
+    var els=['date','cat','etitle','etext'].map(function(i){return document.getElementById(i);});
+    box.style.minHeight='';var c=cur,mx=0;
+    data.ev.forEach(function(e){els[0].textContent=e.f||fmt(e.d);els[1].textContent=e.cat;els[2].textContent=e.t;els[3].textContent=e.x;mx=Math.max(mx,box.offsetHeight);});
+    var e=data.ev[c];els[0].textContent=e.f||fmt(e.d);els[1].textContent=e.cat;els[2].textContent=e.t;els[3].textContent=e.x;
+    box.style.minHeight=mx+'px';
   }
   function play(){
     var b=document.getElementById('play');b.textContent='❚❚ Pausa';b.setAttribute('aria-label','Pausa');
