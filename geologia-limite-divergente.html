@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El límite divergente — Dorsal oceánica, rift y corteza nueva · Atlas Abierto</title>
+<meta name="description" content="El límite divergente para ESO: dorsal oceánica, valle de rift, cámara magmática, lavas almohadilladas, fumarolas negras, bandas magnéticas, sedimentos, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/geologia-limite-divergente.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="El límite divergente — Dorsal oceánica, rift y corteza nueva · Atlas Abierto">
+<meta property="og:description" content="El límite divergente para ESO: dorsal oceánica, valle de rift, cámara magmática, lavas almohadilladas, fumarolas negras, bandas magnéticas, sedimentos, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/geologia-limite-divergente.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:2520/1160;margin:0 auto;display:block}}
+  </style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"El límite divergente — Dorsal oceánica, rift y corteza nueva","description":"El límite divergente para ESO: dorsal oceánica, valle de rift, cámara magmática, lavas almohadilladas, fumarolas negras, bandas magnéticas, sedimentos, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/geologia-limite-divergente.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"El límite divergente — Dorsal oceánica, rift y corteza nueva","item":"https://atlasabierto.org/geologia-limite-divergente.html"}]}]</script>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Los límites de las placas</div>
+    <h1>Los límites de las placas tectónicas</h1>
+  </div>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres para que el alumnado los escriba. Pulsa cualquier estructura para ver su <strong>ficha</strong> con imagen ampliada y su función, o <strong>Jugar</strong> para localizar las partes señalándolas.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520 1160" width="2520" height="1160" role="img" aria-label="Lámina: el límite divergente"><rect width="2520" height="1160" fill="#F5EFE4"/><defs><marker id="pf-placa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#1d1208"/></marker><marker id="pf-conv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#c3170a"/></marker></defs><style>.flecha{stroke-width:5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.flecha.placa{stroke:#1d1208;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)}.flecha.conv{stroke:#c3170a;stroke-width:6;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff)}</style><g id="dibujo"><rect x="20" y="20" width="2480" height="1120" rx="14" fill="#F8F2E7" stroke="#a98c75" stroke-width="2"/><text class="cap" x="1260" y="90" text-anchor="middle">El límite divergente: donde las placas se separan y nace corteza nueva</text><image href="geologia/limite-divergente.webp" x="500" y="150" width="1500" height="890"/><path class="flecha placa" d="M1218 397 L1013 397" fill="none" marker-end="url(#pf-placa)"/><path class="flecha placa" d="M1282 397 L1487 397" fill="none" marker-end="url(#pf-placa)"/><path class="flecha placa" d="M1224 321 L1052 321" fill="none" marker-end="url(#pf-placa)"/><path class="flecha placa" d="M1276 321 L1448 321" fill="none" marker-end="url(#pf-placa)"/><path class="flecha conv" d="M1213 991 L1213 982 L1212 973 L1210 964 L1208 956 L1205 949 L1201 941 L1197 935 L1191 928 L1185 922 L1178 917 L1171 912 L1163 907 L1154 903 L1144 899 L1133 896 L1122 893 L1110 891 L1098 889 L1084 887 L1070 886 L1055 886 L1040 886 L1023 886 L1008 886 L992 886 L978 886 L964 887 L951 888 L938 890 L926 892 L915 894 L904 897 L894 900 L884 904 L875 908 L867 912 L859 917 L852 922 L846 928 L840 934 L835 940 L831 947 L827 954 L824 961 L821 969 L819 977" fill="none" marker-end="url(#pf-conv)"/><path class="flecha conv" d="M1287 991 L1287 982 L1288 973 L1290 964 L1292 956 L1295 949 L1299 941 L1303 935 L1309 928 L1315 922 L1322 917 L1329 912 L1337 907 L1346 903 L1356 899 L1367 896 L1378 893 L1390 891 L1402 889 L1416 887 L1430 886 L1445 886 L1460 886 L1477 886 L1492 886 L1508 886 L1522 886 L1536 887 L1549 888 L1562 890 L1574 892 L1585 894 L1596 897 L1606 900 L1616 904 L1625 908 L1633 912 L1641 917 L1648 922 L1654 928 L1660 934 L1665 940 L1669 947 L1673 954 L1676 961 L1679 969 L1681 977" fill="none" marker-end="url(#pf-conv)"/><g id="leyenda" pointer-events="none"><rect x="610" y="160" width="540" height="100" rx="10" fill="#fff" fill-opacity=".85" stroke="#a98c75" stroke-width="1.5"/><path class="flecha placa" d="M635 192 L725 192" marker-end="url(#pf-placa)"/><text class="sub" x="743" y="200" font-size="26">Movimiento de las placas</text><path class="flecha conv" style="stroke-width:5" d="M635 233 L725 233" marker-end="url(#pf-conv)"/><text class="sub" x="743" y="241" font-size="26">Corriente de convección</text></g><text class="sub" x="1260" y="1120" text-anchor="middle" font-size="22">Bloque con corte de un modelo ideal: no está a escala; el relieve y el grosor de la corteza están exagerados.</text></g><g id="hitzones" transform="translate(500,150)"><path class="organo" data-cat="ti-divergente" data-name="Astenosfera" d="M220 790 L232 860 L1268 860 L1280 793 L1280 790 L1224 773 L1160 750 L1114 731 L1071 710 L1026 683 L984 656 L878 580 L834 550 L818 556 L792 556 L785 560 L778 568 L762 593 L765 612 L775 643 L775 646 L758 672 L752 677 L747 677 L740 670 L725 647 L725 643 L734 616 L737 592 L720 567 L712 558 L706 556 L692 554 L672 548 L666 550 L632 572 L540 638 L490 672 L455 694 L421 714 L380 734 L333 753 L276 773 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Dorsal oceánica" d="M1144 352 L1142 339 L1138 328 L1124 308 L1122 308 L1112 297 L1111 297 L1108 292 L1106 292 L1102 288 L1101 288 L1097 282 L1095 282 L1092 277 L1088 275 L1079 261 L1078 258 L1076 254 L1075 250 L1068 238 L1066 232 L1064 232 L1060 226 L1058 225 L1052 219 L1050 219 L1049 216 L1048 216 L1026 202 L1022 200 L1013 192 L1012 192 L1004 185 L1000 180 L1000 176 L1000 158 L999 152 L994 142 L986 136 L982 128 L980 124 L980 118 L768 118 L765 122 L763 127 L763 136 L764 136 L764 142 L766 142 L766 152 L764 154 L764 156 L762 157 L762 161 L759 163 L758 166 L755 168 L754 172 L752 172 L752 178 L750 179 L750 186 L752 186 L752 190 L753 190 L756 196 L772 212 L772 214 L775 216 L775 218 L776 219 L776 221 L778 222 L778 224 L780 225 L780 232 L782 232 L782 236 L780 236 L781 245 L780 246 L780 251 L778 252 L779 259 L778 260 L778 274 L780 276 L780 282 L782 282 L784 292 L786 292 L786 296 L788 298 L788 302 L790 302 L790 307 L792 308 L794 330 L792 330 L792 336 L791 336 L791 340 L790 340 L790 344 L788 344 L786 350 L784 350 L783 356 L781 356 L780 359 L779 359 L778 364 L1142 364 L1143 362 Z M360 364 L726 364 L726 362 L728 362 L728 359 L730 358 L730 356 L732 356 L732 354 L734 353 L734 350 L736 350 L736 348 L738 347 L738 344 L740 344 L740 340 L742 340 L742 336 L744 336 L744 330 L746 330 L746 308 L744 307 L744 302 L742 302 L741 292 L739 292 L740 288 L738 287 L738 282 L736 282 L736 276 L734 275 L735 260 L736 259 L737 252 L738 251 L738 246 L740 245 L740 236 L742 236 L742 232 L740 232 L740 225 L739 224 L739 222 L738 221 L736 216 L732 212 L732 211 L730 210 L726 203 L722 201 L719 194 L718 194 L714 186 L714 179 L716 178 L716 176 L720 169 L729 159 L729 157 L732 154 L732 150 L734 150 L734 142 L732 136 L732 127 L734 122 L737 120 L737 118 L528 118 L524 119 L514 127 L502 149 L491 160 L490 160 L468 175 L460 184 L460 186 L459 188 L458 196 L462 212 L461 226 L458 231 L457 234 L454 237 L449 244 L446 246 L444 250 L441 252 L437 258 L434 260 L424 274 L420 288 L418 291 L414 308 L401 330 L398 330 L396 335 L393 336 L390 340 L388 340 L386 344 L384 344 L382 348 L377 350 L374 354 L372 354 L370 356 L368 356 L367 359 L365 359 L363 362 L361 362 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Bandas magnéticas" d="M981 118 L982 128 L987 136 L994 142 L1000 154 L1001 159 L1000 174 L1002 182 L1012 192 L1013 192 L1022 200 L1026 201 L1048 216 L1049 216 L1050 218 L1052 218 L1058 224 L1060 226 L1064 232 L1066 232 L1068 238 L1072 244 L1076 252 L1080 258 L1080 261 L1089 275 L1090 275 L1096 282 L1097 282 L1101 287 L1102 287 L1106 292 L1108 292 L1111 296 L1112 296 L1122 307 L1124 308 L1138 328 L1139 332 L1142 335 L1142 345 L1144 346 L1144 364 L1356 364 L1344 352 L1102 118 Z M525 118 L398 118 L155 352 L143 364 L359 364 L361 362 L363 362 L365 358 L367 358 L368 356 L370 356 L372 353 L374 353 L377 350 L382 347 L388 340 L390 340 L392 337 L396 335 L398 330 L400 330 L414 308 L422 280 L424 276 L425 272 L434 260 L436 258 L440 252 L443 250 L446 246 L448 244 L453 237 L456 234 L457 231 L460 226 L462 218 L458 198 L458 192 L460 184 L468 174 L490 159 L491 159 L502 149 L514 127 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Litosfera" d="M806 512 L826 528 L832 534 L836 542 L836 545 L833 550 L874 576 L984 655 L1044 694 L1106 727 L1145 744 L1178 757 L1224 772 L1280 789 L1306 650 L1306 645 L1272 644 L1248 645 L1232 642 L1202 642 L1180 642 L1158 648 L1140 647 L1120 636 L1104 632 L1072 618 L1054 616 L1040 607 L1026 606 L1012 603 L993 602 L986 598 L961 574 L949 566 L928 560 L912 560 L908 558 L896 550 L890 547 L878 544 L861 534 L840 522 Z M695 510 L677 512 L658 519 L640 528 L625 532 L620 534 L606 551 L598 558 L582 565 L565 569 L553 576 L535 580 L528 584 L504 602 L496 603 L485 602 L461 610 L444 612 L426 624 L408 628 L396 632 L380 636 L362 645 L340 650 L302 649 L288 647 L269 642 L257 641 L216 654 L194 651 L219 789 L276 772 L321 757 L354 744 L393 727 L455 694 L516 655 L626 576 L669 548 L664 542 L664 536 L668 528 L680 518 L694 512 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Diques y gabros" d="M741 494 L734 487 L718 462 L712 456 L707 454 L702 454 L674 458 L656 464 L638 474 L620 480 L613 486 L606 495 L596 504 L580 512 L563 516 L549 524 L531 528 L521 534 L505 548 L499 551 L491 552 L481 550 L456 560 L438 560 L418 574 L404 577 L390 582 L374 585 L353 598 L332 605 L297 610 L280 610 L258 607 L245 610 L214 626 L202 626 L189 624 L194 650 L216 654 L257 640 L269 641 L288 646 L302 648 L340 649 L362 644 L380 635 L396 632 L408 628 L426 623 L444 611 L461 610 L485 601 L496 602 L504 602 L528 584 L535 580 L553 576 L565 568 L582 564 L598 557 L604 553 L614 540 L623 532 L640 527 L658 518 L679 511 L700 509 L705 507 L712 508 L720 514 L733 533 L738 538 L738 534 L741 533 Z M758 494 L758 532 L761 533 L761 538 L764 536 L775 518 L782 510 L789 506 L794 506 L815 514 L840 522 L861 533 L878 544 L890 546 L896 549 L908 558 L912 559 L928 559 L949 565 L961 573 L986 598 L993 602 L1012 602 L1026 606 L1040 606 L1054 615 L1072 618 L1104 632 L1120 636 L1140 646 L1158 648 L1180 642 L1202 641 L1232 642 L1248 644 L1262 644 L1307 644 L1312 618 L1272 614 L1256 614 L1233 607 L1188 600 L1171 602 L1155 602 L1142 596 L1125 586 L1111 582 L1077 568 L1061 565 L1045 556 L1029 555 L1016 552 L998 552 L990 547 L969 525 L960 518 L952 512 L931 506 L914 506 L911 506 L898 496 L878 490 L859 478 L838 466 L822 462 L802 454 L792 454 L786 456 L778 465 L764 488 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Valle de rift" d="M764 592 L759 592 L751 599 L746 598 L741 593 L736 593 L731 620 L723 642 L723 648 L730 657 L738 672 L745 678 L754 678 L756 678 L761 672 L770 657 L777 648 L777 642 L766 610 Z M740 473 L740 531 L737 532 L737 542 L746 548 L754 548 L759 546 L762 542 L762 531 L760 530 L760 473 L755 473 L750 476 L744 473 Z M736 116 L730 125 L730 138 L731 138 L732 148 L730 148 L730 152 L729 152 L728 157 L715 173 L712 182 L712 188 L716 196 L718 196 L721 203 L724 205 L729 212 L734 213 L734 218 L735 218 L736 223 L738 224 L738 226 L739 227 L738 243 L737 244 L737 249 L736 250 L735 257 L734 258 L733 277 L734 278 L734 284 L736 284 L738 294 L740 294 L741 304 L742 304 L742 309 L744 310 L744 328 L742 328 L742 334 L740 334 L740 338 L738 338 L738 342 L736 342 L736 345 L734 346 L734 348 L732 348 L732 351 L730 352 L730 354 L728 354 L728 356 L726 357 L726 360 L724 360 L724 366 L777 366 L780 364 L780 361 L782 360 L782 358 L784 358 L786 352 L788 352 L790 346 L791 346 L791 342 L793 342 L793 338 L794 338 L794 332 L796 332 L794 306 L792 305 L792 300 L790 300 L790 296 L788 294 L786 286 L784 285 L784 280 L782 280 L782 274 L780 272 L779 262 L780 261 L780 254 L782 253 L782 238 L784 238 L784 230 L782 230 L782 223 L780 222 L780 220 L778 219 L778 217 L776 216 L776 214 L775 214 L774 210 L757 194 L754 188 L753 188 L753 184 L752 184 L754 174 L756 174 L756 170 L760 168 L760 165 L763 163 L764 159 L766 158 L766 152 L768 152 L768 140 L766 140 L764 129 L768 122 L768 116 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Sedimentos" d="M702 434 L676 436 L658 443 L635 454 L624 456 L616 460 L606 474 L594 484 L579 492 L562 496 L548 504 L530 508 L521 513 L498 531 L490 532 L478 530 L455 540 L436 541 L416 554 L400 558 L387 563 L374 565 L352 576 L330 580 L292 580 L278 578 L257 572 L247 572 L229 576 L206 586 L198 586 L182 582 L189 624 L202 626 L214 626 L245 610 L258 606 L290 610 L329 605 L343 601 L359 594 L378 581 L389 578 L404 570 L420 563 L436 549 L455 546 L480 534 L498 534 L505 529 L518 517 L528 510 L548 506 L560 498 L578 494 L592 488 L604 478 L614 464 L622 459 L638 454 L656 446 L674 439 L702 436 Z M798 433 L798 435 L816 442 L839 448 L862 460 L880 472 L892 475 L898 478 L912 488 L916 488 L933 488 L953 494 L968 506 L993 530 L998 534 L1003 535 L1016 535 L1032 540 L1046 542 L1062 554 L1078 558 L1109 576 L1126 584 L1140 595 L1150 600 L1160 602 L1171 602 L1188 600 L1233 606 L1256 613 L1312 618 L1319 576 L1287 575 L1261 576 L1245 573 L1214 572 L1206 573 L1191 572 L1168 579 L1156 579 L1148 578 L1128 566 L1112 562 L1079 548 L1063 546 L1048 536 L1032 536 L1015 532 L999 532 L993 528 L967 502 L952 492 L930 486 L916 486 L912 486 L898 475 L880 470 L860 457 L838 446 L822 442 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Lava almohadillada" d="M741 474 L734 466 L720 444 L712 436 L706 433 L702 433 L702 436 L674 440 L656 446 L638 455 L620 461 L614 465 L604 478 L595 486 L578 495 L560 499 L548 506 L528 511 L518 518 L505 530 L498 534 L480 534 L455 546 L436 550 L420 564 L404 570 L389 578 L378 582 L372 584 L372 586 L390 582 L404 576 L418 573 L438 560 L456 559 L481 550 L491 551 L499 550 L505 547 L521 534 L531 528 L549 524 L563 516 L580 512 L596 504 L606 495 L612 486 L620 479 L638 473 L656 464 L674 458 L702 454 L707 454 L712 456 L722 466 L740 493 L741 493 Z M758 474 L758 492 L760 492 L778 465 L786 456 L792 453 L802 454 L822 462 L838 466 L859 477 L878 490 L898 496 L911 505 L914 506 L931 506 L952 512 L966 522 L990 546 L997 550 L1002 552 L1016 551 L1029 554 L1045 556 L1061 564 L1077 567 L1111 582 L1128 586 L1126 584 L1109 576 L1078 558 L1062 554 L1046 542 L1032 540 L1016 536 L1003 536 L998 534 L993 531 L968 506 L953 495 L933 489 L916 489 L912 488 L898 478 L892 476 L880 473 L862 460 L839 448 L822 444 L798 436 L798 432 L791 433 L782 440 L764 468 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Cámara magmática" d="M837 540 L834 532 L828 526 L808 511 L796 505 L787 505 L780 509 L774 516 L760 537 L755 542 L750 544 L746 543 L740 538 L722 512 L718 508 L712 506 L701 506 L680 514 L669 524 L662 536 L662 544 L666 548 L690 556 L706 558 L712 562 L719 569 L736 595 L741 600 L747 603 L755 602 L762 596 L779 570 L789 560 L796 556 L820 558 L826 556 L836 550 Z" fill="transparent"/><path class="organo" data-cat="ti-divergente" data-name="Fumarola negra" d="M748 292 L748 298 L758 302 L778 302 L786 299 L786 292 L777 288 L758 288 Z M730 209 L730 214 L736 217 L758 217 L763 215 L763 208 L758 206 L736 206 Z M740 148 L740 154 L743 156 L762 156 L768 154 L768 148 L762 147 L744 147 Z" fill="transparent"/></g><g id="nombres"><polyline class="leader" points="560,388 830,400" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="830" cy="400" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Bandas magnéticas" x="550" y="400" text-anchor="end">Bandas magnéticas</text><text class="sub" x="550" y="436" text-anchor="end" data-for="Bandas magnéticas">huella del campo magnético</text><polyline class="leader" points="560,496 1140,400" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1140" cy="400" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Dorsal oceánica" x="550" y="508" text-anchor="end">Dorsal oceánica</text><text class="sub" x="550" y="544" text-anchor="end" data-for="Dorsal oceánica">cordillera submarina</text><polyline class="leader" points="2030,542 1270,474" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1270" cy="474" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Valle de rift" x="2040" y="554" text-anchor="start">Valle de rift</text><text class="sub" x="2040" y="590" text-anchor="start" data-for="Valle de rift">grieta del eje</text><polyline class="leader" points="2030,434 1262,446" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1262" cy="446" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Fumarola negra" x="2040" y="446" text-anchor="start">Fumarola negra</text><text class="sub" x="2040" y="482" text-anchor="start" data-for="Fumarola negra">agua caliente con minerales</text><polyline class="leader" points="560,751 1250,715" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1250" cy="715" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Cámara magmática" x="550" y="763" text-anchor="end">Cámara magmática</text><text class="sub" x="550" y="799" text-anchor="end" data-for="Cámara magmática">depósito de magma</text><polyline class="leader" points="2030,650 1292,593" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1292" cy="593" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Lava almohadillada" x="2040" y="662" text-anchor="start">Lava almohadillada</text><text class="sub" x="2040" y="698" text-anchor="start" data-for="Lava almohadillada">lava que se enfría en el agua</text><polyline class="leader" points="560,643 1140,655" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1140" cy="655" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Diques y gabros" x="550" y="655" text-anchor="end">Diques y gabros</text><text class="sub" x="550" y="691" text-anchor="end" data-for="Diques y gabros">conductos de magma enfriado</text><polyline class="leader" points="2030,758 1794,746" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1794" cy="746" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Sedimentos" x="2040" y="770" text-anchor="start">Sedimentos</text><text class="sub" x="2040" y="806" text-anchor="start" data-for="Sedimentos">cada vez más gruesos</text><polyline class="leader" points="2030,866 1731,856" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1731" cy="856" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Litosfera" x="2040" y="878" text-anchor="start">Litosfera</text><text class="sub" x="2040" y="914" text-anchor="start" data-for="Litosfera">capa rígida que se engrosa</text><polyline class="leader" points="560,898 1128,910" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1128" cy="910" r="7"/><text class="olabel" data-cat="ti-divergente" data-name="Astenosfera" x="550" y="910" text-anchor="end">Astenosfera</text><text class="sub" x="550" y="946" text-anchor="end" data-for="Astenosfera">manto que asciende</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">GEOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Dibujo original</span>
+      <span class="tag">Nivel: ESO · 1º y 4º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este dibujo</h2>
+      <p>En un <strong>límite divergente</strong> dos placas se separan. Bajo el océano ocurre en las <strong>dorsales oceánicas</strong>: el material caliente del manto asciende, se funde en parte y llena el hueco con magma. Al enfriarse se forma <strong>corteza oceánica nueva</strong>, que se aleja hacia los lados. Este bloque con corte muestra una dorsal con <strong>10 partes</strong> señaladas.</p>
+      <h2>Cómo leerlo</h2>
+      <ul>
+        <li><strong>En el centro</strong>, el <strong>valle de rift</strong> recorre la cumbre de la dorsal. Por debajo, el magma sube desde la astenosfera a una <strong>cámara magmática</strong> y alimenta las erupciones.</li>
+        <li><strong>En el fondo</strong>, las <strong>fumarolas negras</strong> expulsan agua caliente cargada de minerales.</li>
+        <li><strong>La corteza</strong> tiene tres capas: <strong>lava almohadillada</strong> arriba, <strong>diques</strong> verticales en medio y <strong>gabros</strong> abajo. A los lados se acumulan <strong>sedimentos</strong>, cada vez más gruesos cuanto más lejos del eje.</li>
+        <li><strong>Las franjas</strong> del fondo son las <strong>bandas magnéticas</strong>, simétricas a ambos lados de la dorsal.</li>
+        <li><strong>La litosfera</strong> es fina junto al eje y se engrosa al alejarse. Bajo ella, la <strong>astenosfera</strong> fluye despacio.</li>
+        <li><strong>Las flechas negras</strong> indican hacia dónde se mueven las placas; las rojas, las corrientes de convección del manto.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado escriba el nombre de las 10 partes.</li>
+        <li>Pulsar <strong>Jugar</strong> y localizar las 10 partes.</li>
+        <li>Explicar por qué la corteza es más joven junto a la dorsal y más antigua hacia los lados.</li>
+        <li>Explicar por qué los sedimentos son más finos junto al eje de la dorsal.</li>
+        <li>Relacionar con la lámina de <a href="geologia-limites-placas.html" style="color:#8a5a22">los límites de las placas</a> y con el <a href="mundo-placas.html" style="color:#8a5a22">mapa de las placas del mundo</a>.</li>
+      </ul>
+      <h2>Fuente y licencia</h2><p>Lámina original de Atlas Abierto: imagen generada por ordenador a partir de un modelo sintético (no representa un lugar real). Licencia CC BY 4.0: puede copiarse y adaptarse citando la fuente.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">GEOLOGÍA: EL RELIEVE Y LOS AGENTES GEOLÓGICOS</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">10 estructuras</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Dibujo original de Atlas Abierto</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Bandas magnéticas": {"grupo": "Corteza oceánica nueva", "img": "ficha/geo-dv-bandas-magneticas.webp?v=1", "txt": "Franjas del fondo oceánico simétricas a ambos lados de la dorsal. La roca recién formada se magnetiza según el campo magnético terrestre, que se ha invertido muchas veces, y por eso se alternan las bandas.", "dato": "Estas bandas fueron la prueba que permitió demostrar la expansión del fondo oceánico."}, "Dorsal oceánica": {"grupo": "Relieve", "img": "ficha/geo-dv-dorsal-oceanica.webp?v=1", "txt": "Cordillera submarina que recorre el fondo de los océanos. Se levanta porque el material caliente del manto sube bajo ella, y es el lugar donde las placas se separan.", "dato": "La dorsal del Atlántico mide más de 15 000 km. Es la cordillera más larga del planeta."}, "Valle de rift": {"grupo": "Relieve", "img": "ficha/geo-dv-valle-de-rift.webp?v=1", "txt": "Hendidura que recorre el eje de la dorsal. Las placas se separan, el suelo se hunde y el magma sube por la grieta. Allí se producen muchos terremotos y erupciones submarinas.", "dato": "En Islandia, que está sobre la dorsal atlántica, el rift se puede ver en tierra firme."}, "Fumarola negra": {"grupo": "Relieve", "img": "ficha/geo-dv-fumarola-negra.webp?v=1", "txt": "Chimenea submarina por la que sale agua muy caliente, cargada de minerales, que se calentó al filtrarse cerca del magma. Al enfriarse en el agua del mar, los minerales forman el humo negro y construyen la chimenea.", "dato": "Alrededor de estas chimeneas viven seres que no necesitan la luz del sol."}, "Cámara magmática": {"grupo": "Interior", "img": "ficha/geo-dv-camara-magmatica.webp?v=1", "txt": "Depósito de magma bajo el rift. El magma sube desde la astenosfera, se acumula aquí y alimenta las erupciones que forman la corteza nueva.", "dato": "Se encuentra a pocos kilómetros bajo el fondo del mar."}, "Lava almohadillada": {"grupo": "Corteza oceánica nueva", "img": "ficha/geo-dv-lava-almohadillada.webp?v=1", "txt": "Capa superior de la corteza oceánica, formada por lava que se enfría de golpe en el agua y toma forma de almohadas redondeadas.", "dato": "Es la roca más común de la superficie de la Tierra, aunque casi nadie la ve."}, "Diques y gabros": {"grupo": "Corteza oceánica nueva", "img": "ficha/geo-dv-diques-y-gabros.webp?v=1", "txt": "Capas más profundas de la corteza oceánica. Los diques son láminas verticales de magma enfriado, por donde subió el magma; debajo, los gabros son una roca de grano grueso que se enfrió despacio.", "dato": "Los gabros son el equivalente, bajo el mar, de los basaltos de la superficie, pero con cristales mayores."}, "Sedimentos": {"grupo": "Corteza oceánica nueva", "img": "ficha/geo-dv-sedimentos.webp?v=1", "txt": "Capa de barro y restos de organismos marinos que se va depositando sobre la corteza. Es muy fina junto a la dorsal, porque la corteza es nueva, y más gruesa lejos de ella, donde la corteza es más antigua.", "dato": "El grosor de los sedimentos sirve para calcular la edad del fondo oceánico."}, "Litosfera": {"grupo": "Interior", "img": "ficha/geo-dv-litosfera.webp?v=1", "txt": "Capa rígida y fría de la Tierra, formada por la corteza y la parte superior del manto. Junto a la dorsal es muy fina y se hace más gruesa al enfriarse, conforme se aleja del eje.", "dato": "Bajo los océanos tiene entre unos pocos kilómetros, junto a la dorsal, y unos 100 km."}, "Astenosfera": {"grupo": "Interior", "img": "ficha/geo-dv-astenosfera.webp?v=1", "txt": "Capa del manto superior, caliente y plástica, que fluye muy despacio. Bajo la dorsal asciende y se funde en parte, lo que da el magma.", "dato": "Fluye a unos pocos centímetros al año, más o menos como crecen las uñas."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261213b" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
