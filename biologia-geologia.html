@@ -47,6 +47,8 @@
   .continent-card{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:4px;padding:28px 32px;}
   .continent-card h2{font-family:'Fraunces',serif;font-size:26px;margin-bottom:4px;}
   .continent-desc{font-size:14px;color:var(--ink-soft);margin-bottom:20px;}
+  .sub-label{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);margin:22px 0 10px;font-weight:600;}
+  .sub-label:first-of-type{margin-top:0;}
   .cat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
   .cat-link{display:block;background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:14px 16px;text-decoration:none;color:var(--ink);transition:background 0.15s;}
   .cat-link:hover{background:var(--land);color:var(--paper);}
@@ -121,7 +123,7 @@
   <div class="pagehead">
     <h1>Láminas escolares de biología y geología</h1>
     <p>Láminas del <strong>cuerpo humano</strong> (digestivo, respiratorio, circulatorio, urinario, nervioso, endocrino, reproductor, muscular y esquelético) hechas sobre modelos 3D reales, con una ficha de cada estructura y modo juego. Láminas de <strong>geología</strong> (capas de la Tierra, corteza y litosfera, ciclo de las rocas, río, glaciar, costa, viento y aguas subterráneas), del <strong>Sistema Solar</strong> y <strong>mapas geológicos</strong> con placas tectónicas, volcanes y terremotos sobre relieve real.</p>
-    <div class="chips" aria-label="Secciones"><a href="#cuerpo-humano">Cuerpo humano</a><a href="#celula">La célula</a><a href="#estructura-tierra">Láminas de Geología</a><a href="#tierra-universo">La Tierra y el universo</a><a href="#geologia">Mapas geológicos</a></div>
+    <div class="chips" aria-label="Secciones"><a href="#cuerpo-humano">Cuerpo humano</a><a href="#celula">Los seres vivos</a><a href="#estructura-tierra">Láminas de Geología</a><a href="#tierra-universo">La Tierra y el universo</a><a href="#geologia">Mapas geológicos</a></div>
   </div>
   <div class="continents">
     <div class="continent-card" id="cuerpo-humano">
@@ -132,9 +134,16 @@
   </div>
   <div class="continents">
     <div class="continent-card" id="celula">
-      <h2>La célula</h2>
-      <p class="continent-desc">La célula, la mitosis y la meiosis, el ADN y la herencia, la sangre y la inmunidad, los ecosistemas, la clasificación de los seres vivos y la fotosíntesis, con fichas y modo juego</p>
-      <div class="cat-grid"><a href="celula-animal.html" class="cat-link"><span class="cat-name">La célula animal</span><span class="cat-desc">Membrana, núcleo, mitocondrias, retículos, aparato de Golgi, lisosomas y más: 13 partes</span></a><a href="celula-vegetal.html" class="cat-link"><span class="cat-name">La célula vegetal</span><span class="cat-desc">Pared celular, vacuola, cloroplastos, núcleo, mitocondrias y más: 13 partes</span></a><a href="clasificacion-seres-vivos.html" class="cat-link"><span class="cat-name">Clasificación de los seres vivos</span><span class="cat-desc">Los cinco reinos y los virus, con fotos reales y rasgos de cada grupo: 6 grupos</span></a><a href="clasificacion-animales.html" class="cat-link"><span class="cat-name">Clasificación de los animales</span><span class="cat-desc">Vertebrados e invertebrados, con fotos reales y rasgos de cada grupo: 11 grupos</span></a><a href="clasificacion-plantas.html" class="cat-link"><span class="cat-name">Clasificación de las plantas</span><span class="cat-desc">Musgos, helechos, gimnospermas y angiospermas, con fotos reales y rasgos de cada grupo: 4 grupos</span></a><a href="fotosintesis.html" class="cat-link"><span class="cat-name">La fotosíntesis</span><span class="cat-desc">Qué entra, qué sale y dónde ocurre: luz, CO₂, agua, oxígeno, glucosa, savias, estomas y cloroplastos: 11 elementos</span></a><a href="mitosis.html" class="cat-link"><span class="cat-name">La mitosis</span><span class="cat-desc">Interfase, profase, metafase, anafase, telofase y citocinesis; cromosomas, huso y células hijas: 13 elementos</span></a><a href="meiosis.html" class="cat-link"><span class="cat-name">La meiosis</span><span class="cat-desc">Meiosis I y II, cromosomas homólogos, entrecruzamiento y células haploides: 12 elementos</span></a><a href="adn.html" class="cat-link"><span class="cat-name">El ADN y la herencia</span><span class="cat-desc">Núcleo, cromosoma, doble hélice, genes, replicación y cuadro de Punnett: 12 elementos</span></a><a href="sangre-inmunidad.html" class="cat-link"><span class="cat-name">La sangre y la inmunidad</span><span class="cat-desc">Plasma, células de la sangre, coagulación, anticuerpos y vacunas: 12 elementos</span></a><a href="ecosistemas.html" class="cat-link"><span class="cat-name">Los ecosistemas</span><span class="cat-desc">Biotopo y biocenosis, cadena y red trófica, pirámide de energía y relaciones: 13 elementos</span></a></div>
+      <h2>Los seres vivos</h2>
+      <p class="continent-desc">La célula, la herencia, la clasificación de los seres vivos, la fotosíntesis, la sangre y los ecosistemas, con fichas y modo juego</p>
+      <h3 class="sub-label">La célula</h3>
+      <div class="cat-grid"><a href="celula-animal.html" class="cat-link"><span class="cat-name">La célula animal</span><span class="cat-desc">Membrana, núcleo, mitocondrias, Golgi y más: 13 partes</span></a><a href="celula-vegetal.html" class="cat-link"><span class="cat-name">La célula vegetal</span><span class="cat-desc">Pared celular, vacuola, cloroplastos y más: 13 partes</span></a></div>
+      <h3 class="sub-label">División celular y herencia</h3>
+      <div class="cat-grid"><a href="mitosis.html" class="cat-link"><span class="cat-name">La mitosis</span><span class="cat-desc">Fases, cromosomas, huso y células hijas: 13 partes</span></a><a href="meiosis.html" class="cat-link"><span class="cat-name">La meiosis</span><span class="cat-desc">Meiosis I y II, homólogos y haploides: 12 partes</span></a><a href="adn.html" class="cat-link"><span class="cat-name">El ADN y la herencia</span><span class="cat-desc">Doble hélice, genes, replicación y Punnett: 12 partes</span></a></div>
+      <h3 class="sub-label">Clasificación</h3>
+      <div class="cat-grid"><a href="clasificacion-seres-vivos.html" class="cat-link"><span class="cat-name">Clasificación de los seres vivos</span><span class="cat-desc">Los cinco reinos y los virus: 6 grupos</span></a><a href="clasificacion-animales.html" class="cat-link"><span class="cat-name">Clasificación de los animales</span><span class="cat-desc">Vertebrados e invertebrados: 11 grupos</span></a><a href="clasificacion-plantas.html" class="cat-link"><span class="cat-name">Clasificación de las plantas</span><span class="cat-desc">Musgos, helechos, gimnospermas y angiospermas: 4 grupos</span></a></div>
+      <h3 class="sub-label">Funciones y ecología</h3>
+      <div class="cat-grid"><a href="fotosintesis.html" class="cat-link"><span class="cat-name">La fotosíntesis</span><span class="cat-desc">Luz, CO₂, agua, oxígeno, glucosa y cloroplastos: 11 partes</span></a><a href="sangre-inmunidad.html" class="cat-link"><span class="cat-name">La sangre y la inmunidad</span><span class="cat-desc">Plasma, células, coagulación y vacunas: 12 partes</span></a><a href="ecosistemas.html" class="cat-link"><span class="cat-name">Los ecosistemas</span><span class="cat-desc">Cadenas, redes, pirámide de energía y relaciones: 13 partes</span></a></div>
     </div>
     <div class="continent-card" id="estructura-tierra">
       <h2>Láminas de Geología</h2>
