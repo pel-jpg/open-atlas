@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El margen pasivo — Plataforma, talud y llanura abisal · Atlas Abierto</title>
+<meta name="description" content="El margen continental pasivo para ESO: tierra firme, plataforma continental, talud, glacis, llanura abisal, cuña de sedimentos, corteza continental y oceánica, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/geologia-margen-pasivo.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="El margen pasivo — Plataforma, talud y llanura abisal · Atlas Abierto">
+<meta property="og:description" content="El margen continental pasivo para ESO: tierra firme, plataforma continental, talud, glacis, llanura abisal, cuña de sedimentos, corteza continental y oceánica, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/geologia-margen-pasivo.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:2520/1160;margin:0 auto;display:block}}
+  </style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"El margen pasivo — Plataforma, talud y llanura abisal","description":"El margen continental pasivo para ESO: tierra firme, plataforma continental, talud, glacis, llanura abisal, cuña de sedimentos, corteza continental y oceánica, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/geologia-margen-pasivo.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"El margen pasivo — Plataforma, talud y llanura abisal","item":"https://atlasabierto.org/geologia-margen-pasivo.html"}]}]</script>
+<style id="vistas-css">.vistas{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}.vistas a{padding:8px 14px;border:1.5px solid #a98c75;border-radius:999px;color:#5a4a38;text-decoration:none;font-size:15px;background:#fff}.vistas a:hover{background:#f3e8d6}.vistas a[aria-current="page"]{background:#3a2a15;color:#fff;border-color:#3a2a15}</style></head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Los límites de las placas · Margen pasivo</div>
+    <h1>Los límites de las placas tectónicas</h1>
+  </div>
+  <nav class="vistas" aria-label="Vistas de la lámina"><a href="geologia-limites-placas.html">Los tres a la vez</a><a href="geologia-limite-divergente.html">Límite divergente</a><a href="geologia-limite-convergente.html">Límite convergente</a><a href="geologia-limite-transformante.html">Límite transformante</a><a href="geologia-margen-pasivo.html" aria-current="page">Margen pasivo</a></nav>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres para que el alumnado los escriba. Pulsa cualquier estructura para ver su <strong>ficha</strong> con imagen ampliada y su función, o <strong>Jugar</strong> para localizar las partes señalándolas.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520 1160" width="2520" height="1160" role="img" aria-label="Lámina: el margen pasivo"><rect width="2520" height="1160" fill="#F5EFE4"/><defs><marker id="pf-placa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#1d1208"/></marker><marker id="pf-conv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#c3170a"/></marker></defs><style>.flecha{stroke-width:5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.flecha.placa{stroke:#1d1208;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)}.flecha.conv{stroke:#c3170a;stroke-width:6;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff)}</style><g id="dibujo"><rect x="20" y="20" width="2480" height="1120" rx="14" fill="#F8F2E7" stroke="#a98c75" stroke-width="2"/><text class="cap" x="1260" y="90" text-anchor="middle">El margen pasivo: donde el continente se une al océano sin límite de placas</text><image href="geologia/margen-pasivo.webp" x="500" y="150" width="1500" height="890"/><path class="flecha placa" d="M955 412 L1100 472" fill="none" marker-end="url(#pf-placa)"/><g id="leyenda" pointer-events="none"><rect x="610" y="160" width="680" height="56" rx="10" fill="#fff" fill-opacity=".85" stroke="#a98c75" stroke-width="1.5"/><path class="flecha placa" d="M635 192 L725 192" marker-end="url(#pf-placa)"/><text class="sub" x="743" y="200" font-size="26">Los ríos llevan sedimentos al mar</text></g><text class="sub" x="1260" y="1120" text-anchor="middle" font-size="22">Bloque con corte de un modelo ideal: no está a escala; el relieve y el grosor de la corteza están exagerados.</text></g><g id="hitzones" transform="translate(500,150)"><path class="organo" data-cat="ti-margen-pasivo" data-name="Astenosfera" d="M220 742 L256 854 L1244 854 L1274 761 L1012 759 L909 750 L604 740 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Tierra firme" d="M329 64 L322 81 L315 86 L310 101 L305 108 L296 118 L293 128 L286 142 L280 147 L274 157 L269 160 L264 168 L260 177 L257 182 L254 192 L252 202 L250 204 L240 202 L238 204 L234 218 L232 220 L226 234 L218 246 L214 262 L205 270 L194 277 L192 280 L183 289 L181 294 L179 296 L170 320 L169 321 L166 332 L159 344 L157 354 L153 362 L152 363 L148 375 L138 390 L132 394 L127 412 L126 412 L126 414 L124 414 L124 417 L122 418 L120 430 L128 430 L142 428 L159 428 L177 430 L189 434 L220 450 L259 462 L282 471 L312 478 L332 480 L348 487 L360 488 L386 495 L390 495 L388 491 L389 484 L392 483 L396 483 L397 486 L394 495 L406 494 L414 496 L416 492 L415 485 L414 484 L415 478 L414 477 L413 474 L414 467 L424 466 L426 464 L432 462 L432 460 L434 458 L436 455 L438 454 L439 449 L444 446 L444 444 L446 443 L447 440 L450 440 L450 436 L452 436 L454 432 L456 432 L456 428 L456 422 L458 416 L457 414 L458 406 L459 405 L461 396 L464 394 L464 391 L467 389 L468 384 L468 376 L470 372 L469 360 L474 343 L476 342 L478 332 L478 328 L479 324 L478 318 L480 314 L478 314 L478 308 L480 302 L478 298 L478 292 L476 291 L476 278 L477 275 L476 271 L473 269 L473 266 L475 266 L476 262 L478 261 L478 259 L480 258 L482 254 L482 248 L484 242 L483 238 L486 228 L486 223 L486 222 L484 218 L484 212 L488 194 L489 184 L490 180 L492 180 L496 169 L498 168 L504 146 L506 145 L506 142 L508 142 L508 140 L511 138 L512 132 L514 130 L516 122 L518 122 L520 114 L490 94 L485 92 L463 88 L442 82 L432 82 L412 76 L402 76 L387 74 L381 74 L376 72 L362 73 L346 69 L340 65 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Llanura abisal" d="M949 115 L948 118 L949 120 L949 133 L951 140 L950 145 L963 196 L966 199 L968 208 L970 211 L972 220 L974 221 L976 228 L978 230 L983 246 L985 246 L986 253 L988 254 L990 260 L992 262 L994 268 L996 270 L997 275 L1000 277 L1001 284 L1003 284 L1004 291 L1007 292 L1008 300 L1010 300 L1012 308 L1015 310 L1016 317 L1019 318 L1021 328 L1024 329 L1026 340 L1028 340 L1032 352 L1034 353 L1038 370 L1040 372 L1064 458 L1064 463 L1068 478 L1068 485 L1071 497 L1358 497 L1349 478 L1344 469 L1341 462 L1340 462 L1336 452 L1334 450 L1330 440 L1328 439 L1324 428 L1316 416 L1312 406 L1310 406 L1306 394 L1304 394 L1294 372 L1293 372 L1278 342 L1272 330 L1257 300 L1256 299 L1242 272 L1241 271 L1161 116 L1146 114 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Plataforma continental" d="M521 115 L519 122 L517 122 L515 130 L512 132 L511 139 L509 140 L509 142 L507 142 L506 145 L504 146 L498 168 L496 169 L493 180 L491 180 L484 213 L485 218 L486 218 L486 230 L483 239 L484 244 L482 250 L482 255 L481 258 L478 260 L478 261 L476 262 L476 266 L474 266 L473 269 L476 271 L477 274 L476 287 L477 288 L478 298 L480 302 L478 309 L480 318 L478 320 L479 326 L478 330 L478 336 L476 342 L474 343 L469 362 L470 374 L468 378 L468 385 L466 391 L464 391 L464 394 L462 396 L460 405 L457 406 L458 418 L456 424 L456 432 L454 433 L453 436 L450 436 L450 440 L448 440 L444 446 L440 449 L438 455 L436 456 L435 460 L432 460 L427 482 L424 484 L421 497 L705 497 L706 482 L708 482 L708 462 L710 461 L713 371 L712 370 L712 353 L710 352 L710 340 L709 340 L710 328 L708 328 L708 318 L706 318 L707 309 L706 308 L706 300 L704 300 L704 292 L702 292 L703 284 L702 284 L702 276 L700 276 L700 269 L699 268 L699 262 L698 261 L698 254 L696 253 L694 230 L693 229 L694 220 L692 220 L692 198 L690 197 L694 144 L696 143 L696 132 L698 130 L698 124 L700 124 L700 117 L702 116 L702 115 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Glacis" d="M798 115 L797 124 L796 124 L796 132 L795 132 L796 143 L794 144 L797 197 L798 198 L799 210 L801 212 L801 220 L803 220 L803 228 L805 230 L806 238 L807 238 L810 253 L812 254 L812 261 L814 262 L814 267 L816 269 L816 276 L818 278 L818 284 L820 284 L820 292 L822 292 L822 300 L824 300 L825 308 L827 309 L828 318 L830 318 L830 328 L832 328 L832 340 L834 340 L836 352 L838 353 L838 370 L841 372 L848 453 L848 461 L846 462 L848 482 L846 482 L848 497 L1070 497 L1068 486 L1068 480 L1064 465 L1064 460 L1040 372 L1038 370 L1033 353 L1031 352 L1028 340 L1026 340 L1024 330 L1020 328 L1018 318 L1016 317 L1014 310 L1012 308 L1010 300 L1008 300 L1006 292 L1004 291 L1002 284 L1000 284 L999 277 L996 275 L996 270 L993 268 L992 262 L990 260 L988 254 L986 253 L984 246 L982 246 L978 230 L975 228 L974 221 L972 220 L970 211 L967 208 L965 199 L962 196 L950 147 L951 142 L949 135 L948 115 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Litosfera" d="M181 622 L220 742 L604 740 L889 750 L889 748 L738 700 L600 663 L449 630 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Cuña de sedimentos" d="M118 430 L124 446 L136 447 L146 445 L163 445 L184 448 L229 470 L259 480 L282 490 L313 500 L337 506 L354 515 L368 520 L394 532 L414 538 L462 565 L486 583 L550 626 L574 640 L602 654 L644 665 L658 666 L694 667 L710 668 L750 680 L802 704 L823 712 L842 716 L868 718 L946 718 L967 722 L986 728 L1016 732 L1084 732 L1114 734 L1134 738 L1157 737 L1172 734 L1196 734 L1282 736 L1286 724 L1265 723 L1242 724 L1234 722 L1175 723 L1160 726 L1138 726 L1117 723 L1090 721 L1050 721 L1040 720 L1018 720 L989 716 L968 709 L948 704 L906 700 L873 693 L848 684 L824 670 L808 658 L744 594 L722 574 L706 562 L682 550 L612 533 L592 532 L564 527 L550 524 L534 522 L512 516 L476 510 L455 504 L419 498 L406 494 L386 496 L360 489 L348 488 L332 480 L312 479 L278 470 L259 463 L226 453 L214 448 L189 435 L177 430 L159 428 L142 428 L128 431 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Corteza continental" d="M124 447 L180 622 L449 630 L604 664 L749 702 L838 731 L840 715 L823 712 L810 708 L744 678 L710 669 L686 667 L658 667 L642 665 L600 653 L574 640 L550 626 L486 584 L468 570 L444 554 L414 538 L394 533 L368 520 L354 516 L337 506 L318 502 L229 470 L184 448 L163 446 L146 446 L136 448 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Talud continental" d="M702 115 L702 116 L700 117 L700 124 L698 124 L698 130 L696 132 L696 143 L694 144 L691 197 L692 198 L692 210 L693 210 L692 220 L694 220 L694 238 L696 238 L697 253 L698 254 L698 261 L700 262 L700 276 L702 276 L702 284 L704 284 L703 292 L704 292 L704 300 L706 300 L706 308 L707 309 L707 318 L708 318 L708 328 L710 328 L710 340 L711 340 L711 352 L712 353 L712 370 L714 371 L710 461 L708 462 L708 482 L706 482 L706 497 L847 497 L846 482 L848 482 L846 462 L848 461 L840 372 L838 370 L837 353 L835 352 L834 340 L832 340 L832 328 L830 328 L829 318 L827 318 L826 309 L824 308 L824 300 L822 300 L822 292 L820 292 L820 284 L818 284 L818 278 L816 276 L815 269 L813 267 L813 262 L811 261 L811 254 L809 253 L808 246 L807 246 L804 230 L802 228 L802 220 L800 220 L800 212 L798 210 L798 198 L796 197 L794 144 L795 143 L794 132 L796 132 L796 124 L796 124 L798 115 Z" fill="transparent"/><path class="organo" data-cat="ti-margen-pasivo" data-name="Corteza oceánica" d="M838 730 L839 732 L892 749 L1012 758 L1274 760 L1282 736 L1275 736 L1238 736 L1230 734 L1172 735 L1157 738 L1134 738 L1114 735 L1084 733 L1045 733 L992 730 L982 728 L967 723 L946 719 L868 718 L842 716 L840 716 Z" fill="transparent"/></g><g id="nombres"><polyline class="leader" points="560,938 1200,950" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1200" cy="950" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Astenosfera" x="550" y="950" text-anchor="end">Astenosfera</text><text class="sub" x="550" y="986" text-anchor="end" data-for="Astenosfera">manto que fluye</text><polyline class="leader" points="560,818 900,830" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="900" cy="830" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Litosfera" x="550" y="830" text-anchor="end">Litosfera</text><text class="sub" x="550" y="866" text-anchor="end" data-for="Litosfera">capa rígida de la placa</text><polyline class="leader" points="560,686 750,690" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="750" cy="690" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Corteza continental" x="550" y="698" text-anchor="end">Corteza continental</text><text class="sub" x="550" y="734" text-anchor="end" data-for="Corteza continental">corteza gruesa y ligera</text><polyline class="leader" points="2030,988 1500,894" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1500" cy="894" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Corteza oceánica" x="2040" y="1000" text-anchor="start">Corteza oceánica</text><text class="sub" x="2040" y="1036" text-anchor="start" data-for="Corteza oceánica">corteza fina y oscura</text><polyline class="leader" points="2030,880 1200,740" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1200" cy="740" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Cuña de sedimentos" x="2040" y="892" text-anchor="start">Cuña de sedimentos</text><text class="sub" x="2040" y="928" text-anchor="start" data-for="Cuña de sedimentos">capas de sedimento apiladas</text><polyline class="leader" points="560,438 800,450" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="800" cy="450" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Tierra firme" x="550" y="450" text-anchor="end">Tierra firme</text><text class="sub" x="550" y="486" text-anchor="end" data-for="Tierra firme">continente emergido</text><polyline class="leader" points="560,578 1040,590" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1040" cy="590" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Plataforma continental" x="550" y="590" text-anchor="end">Plataforma continental</text><text class="sub" x="550" y="626" text-anchor="end" data-for="Plataforma continental">fondo marino poco profundo</text><polyline class="leader" points="2030,772 1275,620" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1275" cy="620" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Talud continental" x="2040" y="784" text-anchor="start">Talud continental</text><text class="sub" x="2040" y="820" text-anchor="start" data-for="Talud continental">pendiente hacia el fondo</text><polyline class="leader" points="2030,664 1460,620" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1460" cy="620" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Glacis" x="2040" y="676" text-anchor="start">Glacis</text><text class="sub" x="2040" y="712" text-anchor="start" data-for="Glacis">pie del talud</text><polyline class="leader" points="2030,556 1730,620" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1730" cy="620" r="7"/><text class="olabel" data-cat="ti-margen-pasivo" data-name="Llanura abisal" x="2040" y="568" text-anchor="start">Llanura abisal</text><text class="sub" x="2040" y="604" text-anchor="start" data-for="Llanura abisal">fondo oceánico profundo</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">GEOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Dibujo original</span>
+      <span class="tag">Nivel: ESO · 1º y 4º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este dibujo</h2>
+      <p>Un <strong>margen continental pasivo</strong> es el borde de un continente que no coincide con un límite de placas: el continente y el océano que tiene delante forman parte de la <strong>misma placa</strong>. Por eso aquí no hay volcanes ni terremotos fuertes. Este bloque con corte muestra el paso del continente al fondo oceánico con <strong>10 partes</strong> señaladas.</p>
+      <h2>Cómo leerlo</h2>
+      <ul>
+        <li><strong>En el fondo marino</strong>, de la costa hacia el océano: la <strong>plataforma continental</strong> (poco profunda), el <strong>talud</strong> (pendiente), el <strong>glacis</strong> (rampa suave) y la <strong>llanura abisal</strong> (fondo profundo).</li>
+        <li><strong>En el corte</strong>, la <strong>cuña de sedimentos</strong> es más gruesa bajo la plataforma y el talud, y se afina hacia el océano.</li>
+        <li><strong>La corteza continental</strong> (rosada y gruesa) se adelgaza y pasa a <strong>corteza oceánica</strong> (oscura y fina).</li>
+        <li><strong>La litosfera</strong> es continua de un lado a otro, y debajo está la <strong>astenosfera</strong>.</li>
+        <li><strong>La flecha</strong> muestra cómo los ríos llevan sedimentos del continente al mar.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado escriba el nombre de las 10 partes.</li>
+        <li>Pulsar <strong>Jugar</strong> y localizar las 10 partes.</li>
+        <li>Ordenar de la costa al océano: plataforma, talud, glacis y llanura abisal.</li>
+        <li>Explicar por qué un margen pasivo apenas tiene terremotos ni volcanes.</li>
+        <li>Comparar con el <a href="geologia-limite-convergente.html" style="color:#8a5a22">límite convergente</a>, donde sí hay una fosa y volcanes.</li>
+      </ul>
+      <h2>Fuente y licencia</h2><p>Lámina original de Atlas Abierto: imagen generada por ordenador a partir de un modelo sintético (no representa un lugar real). Licencia CC BY 4.0: puede copiarse y adaptarse citando la fuente.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">GEOLOGÍA: EL RELIEVE Y LOS AGENTES GEOLÓGICOS</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">10 estructuras</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Dibujo original de Atlas Abierto</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Astenosfera": {"grupo": "Estructura de la Tierra", "img": "ficha/geo-mp-astenosfera.webp?v=1", "txt": "Capa del manto superior, caliente y plástica, que fluye muy despacio. Sobre ella se desplazan las placas.", "dato": "Fluye a unos pocos centímetros al año, más o menos como crecen las uñas."}, "Litosfera": {"grupo": "Estructura de la Tierra", "img": "ficha/geo-mp-litosfera.webp?v=1", "txt": "Capa rígida de la Tierra, formada por la corteza y la parte superior del manto. En un margen pasivo, el continente y el océano forman parte de la misma placa: no hay límite activo entre ellos.", "dato": "Tiene unos 100 km de espesor medio."}, "Corteza continental": {"grupo": "Estructura de la Tierra", "img": "ficha/geo-mp-corteza-continental.webp?v=1", "txt": "Corteza gruesa y de roca ligera, como el granito. En un margen pasivo se va adelgazando hacia el océano hasta convertirse en corteza oceánica.", "dato": "Tiene entre 30 y 70 km de grosor en los continentes."}, "Corteza oceánica": {"grupo": "Estructura de la Tierra", "img": "ficha/geo-mp-corteza-oceanica.webp?v=1", "txt": "Corteza fina y densa, de roca oscura como el basalto. Se formó en una dorsal y se ha ido alejando de ella.", "dato": "Tiene unos 7 km de grosor, mucho menos que la continental."}, "Cuña de sedimentos": {"grupo": "Margen pasivo", "img": "ficha/geo-mp-cuna-de-sedimentos.webp?v=1", "txt": "Gran cuerpo de capas de sedimentos que se apilan bajo la plataforma y el talud, más gruesas cerca del continente y más finas hacia el océano. Con los millones de años, estas capas se convierten en roca sedimentaria.", "dato": "En algunos márgenes esta cuña alcanza más de 10 km de espesor. Ahí se forman petróleo y gas."}, "Tierra firme": {"grupo": "Margen pasivo", "img": "ficha/geo-mp-tierra-firme.webp?v=1", "txt": "Parte emergida del continente. Los ríos la recorren y arrastran hasta el mar arena, limo y arcilla procedentes de la erosión de las rocas.", "dato": "Un río grande como el Amazonas lleva al mar cientos de millones de toneladas de sedimentos al año."}, "Plataforma continental": {"grupo": "Fondo marino", "img": "ficha/geo-mp-plataforma-continental.webp?v=1", "txt": "Franja de fondo marino poco profunda y casi plana que prolonga el continente bajo el mar. Recibe mucha luz y muchos sedimentos, por eso es la zona más rica en vida y en pesca.", "dato": "Su profundidad llega hasta unos 200 m, y su anchura varía de pocos km a más de 1 000 km."}, "Talud continental": {"grupo": "Fondo marino", "img": "ficha/geo-mp-talud-continental.webp?v=1", "txt": "Pendiente pronunciada que baja desde el borde de la plataforma hasta el fondo profundo. Es el verdadero borde del continente, donde se pasa de la corteza continental a la oceánica.", "dato": "Puede tener cañones submarinos por los que bajan avalanchas de sedimentos."}, "Glacis": {"grupo": "Fondo marino", "img": "ficha/geo-mp-glacis.webp?v=1", "txt": "Rampa suave al pie del talud, formada por los sedimentos que se han ido acumulando al bajar por la pendiente. Va enlazando poco a poco con la llanura abisal.", "dato": "También se le llama «pie del talud» o «elevación continental»."}, "Llanura abisal": {"grupo": "Fondo marino", "img": "ficha/geo-mp-llanura-abisal.webp?v=1", "txt": "Fondo oceánico profundo, casi plano, cubierto por una capa fina de barro y restos de organismos. Ocupa gran parte del suelo del océano.", "dato": "Se encuentra a entre 3 000 y 6 000 m de profundidad."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261213b" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
