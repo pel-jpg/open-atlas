@@ -10,7 +10,7 @@
     pend.push(cb);
     if(loading)return;loading=true;
     var pe=fetch('buscador-elementos.json?v=20261214').then(function(r){return r.json();}).catch(function(){return [];});
-    var pd=fetch('buscador-home.json?v=20261214').then(function(r){return r.json();});
+    var pd=fetch('buscador-home.json?v=20261216').then(function(r){return r.json();});
     Promise.all([pd,pe]).then(function(rs){
       data=rs[0].map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);titulos[e.u]=e.t.split(' — ')[0];return e;});
       elems=rs[1].map(function(x){return {n:x[0],tp:x[1],p:x[2],_n:norm(x[0]),_l:norm(TIPO[x[1]]||'')};});

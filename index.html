@@ -85,7 +85,7 @@
 .others{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 40px}
 .others a{font-family:'IBM Plex Mono',monospace;font-size:13px;text-decoration:none;color:var(--ink);background:var(--paper-2);border:1px solid var(--line-strong);padding:10px 16px;border-radius:999px}
 .others a:hover{border-color:var(--gold)}
-.subj{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:34px 0 8px}
+.subj{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;padding:34px 0 8px}
 .subj a{display:block;text-decoration:none;color:var(--ink);background:var(--paper-2);border:1px solid var(--line-strong);border-radius:4px;overflow:hidden;transition:.15s}
 .subj a:hover{border-color:var(--gold);transform:translateY(-2px)}
 .subj .im{height:190px;background-size:cover;background-position:center;border-bottom:1px solid var(--line-strong);background-color:#F5EFE4}
@@ -118,7 +118,7 @@
 <body data-new-home>
 <header>
   <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
-  <nav><a href="geografia.html">Geografía</a><a href="historia.html">Historia</a><a href="biologia-geologia.html">Biología y Geología</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+  <nav><a href="geografia.html">Geografía</a><a href="historia.html">Historia</a><a href="biologia.html">Biología</a><a href="geologia.html">Geología</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
 </header>
 <div class="wrap">
   <div class="hero">
@@ -134,7 +134,8 @@
   <div class="subj">
     <a href="geografia.html"><div class="im" style="background-image:url(espana-fisico-relieve.jpg)"></div><div class="tx"><h2>Geografía</h2><p>Mapas físicos, políticos y de relieve de España y los cinco continentes.</p><div class="meta">España · Europa · América · África · Asia · Oceanía</div><span class="go">Ver los mapas →</span></div></a>
     <a href="historia.html"><div class="im" style="background-image:url(home-historia.webp)"></div><div class="tx"><h2>Historia</h2><p>Mapas con líneas de tiempo, de la Prehistoria a la Edad Contemporánea.</p><div class="meta">Prehistoria · Antigua · Media · Moderna · Contemporánea</div><span class="go">Ver los mapas →</span></div></a>
-    <a href="biologia-geologia.html"><div class="im" style="background-image:url(home-biologia.webp)"></div><div class="tx"><h2>Biología y Geología</h2><p>Cuerpo humano en 3D con fichas y juego, geología (Tierra y rocas) y mapas de placas y volcanes.</p><div class="meta">Cuerpo humano · Geología</div><span class="go">Ver los mapas →</span></div></a>
+    <a href="biologia.html"><div class="im" style="background-image:url(home-biologia.webp)"></div><div class="tx"><h2>Biología</h2><p>Cuerpo humano en 3D con fichas y juego, célula, ADN, seres vivos y ecosistemas.</p><div class="meta">Cuerpo humano · Seres vivos</div><span class="go">Ver las láminas →</span></div></a>
+    <a href="geologia.html"><div class="im" style="background-image:url(home-geologia.webp)"></div><div class="tx"><h2>Geología</h2><p>La Tierra y sus rocas, las placas tectónicas, los volcanes y el Sistema Solar.</p><div class="meta">Tierra · Placas · Volcanes · Espacio</div><span class="go">Ver las láminas →</span></div></a>
   </div>
   <h3 class="section-label">Cómo funciona</h3>
   <div class="how">
@@ -150,7 +151,7 @@
     <a href="licencias.html">Licencias</a>
   </div>
 </div>
-<footer><div class="wrap"><p>Atlas Abierto — mapas educativos libres, para usar sin fricción en el aula. Licencia CC BY 4.0.<br>Datos de costas y fronteras: © EuroGeographics / GISCO (Eurostat, Comisión Europea), CC BY 4.0.<br><a href="geografia.html">Geografía</a> · <a href="historia.html">Historia</a> · <a href="biologia-geologia.html">Biología y Geología</a> · <a href="ayuda.html">Ayuda</a> · <a href="licencias.html">Licencias</a><br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos libres, para usar sin fricción en el aula. Licencia CC BY 4.0.<br>Datos de costas y fronteras: © EuroGeographics / GISCO (Eurostat, Comisión Europea), CC BY 4.0.<br><a href="geografia.html">Geografía</a> · <a href="historia.html">Historia</a> · <a href="biologia.html">Biología</a> · <a href="geologia.html">Geología</a> · <a href="ayuda.html">Ayuda</a> · <a href="licencias.html">Licencias</a><br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
 <!-- goatcounter -->
 <script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
@@ -158,7 +159,7 @@ document.addEventListener('click',function(e){var b=e.target.closest('.print-btn
 if(b&&window.goatcounter&&goatcounter.count){goatcounter.count({path:'imprimir/'+location.pathname.split('/').pop().replace('.html',''),title:'Imprimir '+document.title,event:true});}});
 </script>
 <!-- /goatcounter -->
-<script src="buscador-home.js?v=20261214" defer></script>
+<script src="buscador-home.js?v=20261216" defer></script>
 </body>
 </html>
 </body></html>
