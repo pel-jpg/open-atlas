@@ -21,7 +21,7 @@
 <style>
   :root{
     --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
-    --gold:#B8862B; --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35); --water:#3E6180;
+    --gold:#B8862B; --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35); --water:#DCE9EF;
   }
   *{box-sizing:border-box;margin:0;padding:0;}
   body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
@@ -75,7 +75,7 @@
   /* impresión: conservar el azul del mar y rotular los mares en negro */
   @media print{
     *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
-    .map-frame{background:var(--water,#3E6180) !important;}
+    .map-frame{background:var(--water,#DCE9EF) !important;}
     .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
   }
   .map-frame svg{display:block;}
@@ -460,76 +460,59 @@
 <path class="country-zone" data-cat="country" data-name="Zimbabue" fill="#B7CC9E" stroke="#5a4a2f" stroke-width="0.6" d="M 929.7,481.2 L 929.8,481.2 L 929.9,481.2 L 930.1,481.1 L 930.1,482.9 L 932.1,482.9 L 932.4,483.2 L 933.0,482.9 L 933.7,483.0 L 934.3,483.7 L 935.6,484.0 L 936.2,484.6 L 936.3,484.9 L 936.8,485.1 L 937.9,485.1 L 938.6,485.3 L 939.6,485.8 L 939.6,486.2 L 939.8,486.4 L 940.8,486.4 L 940.5,487.2 L 940.1,487.5 L 940.5,488.2 L 940.7,489.0 L 940.7,489.3 L 940.9,489.5 L 940.6,490.2 L 940.6,490.5 L 940.8,490.8 L 940.3,492.7 L 940.7,494.5 L 940.5,495.0 L 940.0,495.3 L 940.2,496.1 L 940.1,496.4 L 939.2,496.8 L 939.1,497.4 L 939.2,497.7 L 939.6,497.7 L 939.8,498.1 L 939.6,499.0 L 939.3,499.5 L 939.3,499.8 L 939.6,500.2 L 939.5,500.9 L 940.1,500.8 L 940.0,501.1 L 940.4,501.4 L 940.4,501.6 L 940.2,502.6 L 939.8,502.7 L 939.8,503.0 L 939.5,503.1 L 939.4,503.9 L 938.6,505.1 L 938.1,505.2 L 937.8,505.6 L 937.8,507.0 L 937.2,508.0 L 937.6,509.0 L 937.3,508.9 L 935.1,511.4 L 933.1,513.6 L 932.7,514.1 L 932.3,514.3 L 932.2,514.1 L 931.6,513.9 L 930.4,513.7 L 928.1,514.0 L 927.8,513.7 L 927.3,513.7 L 926.6,513.2 L 925.5,512.9 L 924.2,513.2 L 923.7,512.6 L 923.2,512.6 L 922.9,512.3 L 922.8,511.9 L 923.0,511.4 L 922.9,511.3 L 922.0,511.0 L 921.1,510.5 L 920.6,510.6 L 920.0,510.3 L 918.6,510.2 L 918.2,508.9 L 917.4,507.8 L 917.4,506.9 L 917.6,506.3 L 917.5,505.6 L 917.6,505.0 L 916.6,504.8 L 915.8,504.9 L 915.8,503.8 L 915.5,502.9 L 914.8,502.6 L 913.5,502.2 L 913.4,502.0 L 913.0,501.9 L 912.8,501.4 L 912.3,501.2 L 911.9,500.8 L 911.8,500.5 L 911.2,500.2 L 910.7,498.6 L 910.4,498.2 L 910.5,497.6 L 910.3,497.2 L 909.9,496.7 L 909.7,495.8 L 908.7,494.7 L 908.2,493.5 L 907.8,493.0 L 907.7,492.7 L 907.5,492.2 L 907.6,491.7 L 908.0,491.9 L 908.5,492.0 L 909.4,491.9 L 910.0,492.2 L 910.2,492.6 L 910.4,492.7 L 911.0,492.6 L 911.3,492.3 L 911.7,492.2 L 913.1,492.6 L 913.6,493.0 L 915.1,492.5 L 916.3,490.9 L 917.7,489.6 L 917.9,488.9 L 918.7,487.8 L 919.7,487.2 L 920.7,486.4 L 922.7,485.6 L 923.0,485.3 L 923.2,484.7 L 923.3,483.2 L 923.6,482.7 L 924.0,482.6 L 924.9,481.8 L 926.4,481.2 L 926.7,481.2 L 927.5,481.0 L 929.5,481.2 L 929.7,481.2 Z"/>
 <path class="country-zone" data-cat="country" data-name="Belice" fill="#E7ADA0" stroke="#5a4a2f" stroke-width="0.6" d="M 423.7,314.8 L 424.0,314.9 L 424.3,314.8 L 424.9,314.8 L 424.9,315.4 L 424.8,316.0 L 424.4,316.7 L 423.7,318.5 L 423.7,318.7 L 424.0,319.0 L 423.7,319.4 L 423.5,319.3 L 422.6,319.8 L 421.8,321.0 L 421.5,321.7 L 421.6,321.9 L 421.5,322.3 L 420.8,323.3 L 420.1,323.8 L 419.4,324.1 L 419.1,324.4 L 419.1,324.4 L 419.8,319.9 L 420.1,317.5 L 420.2,317.3 L 420.2,316.9 L 420.7,316.6 L 421.4,317.0 L 422.1,316.3 L 422.4,315.7 L 422.7,315.4 L 423.3,314.3 L 423.4,314.2 L 424.1,314.2 L 424.1,314.4 L 423.7,314.8 Z M 425.6,320.0 L 425.6,320.0 L 425.4,320.0 L 425.5,319.7 L 425.6,319.7 L 425.6,320.0 Z M 425.7,319.2 L 425.5,319.3 L 425.3,319.2 L 425.6,319.1 L 425.7,319.2 Z M 424.6,319.0 L 424.4,319.1 L 424.3,318.9 L 424.4,318.8 L 424.6,319.0 Z M 425.7,316.3 L 425.6,316.3 L 425.8,315.8 L 425.9,315.7 L 425.8,316.1 L 425.7,316.3 Z"/>
 <path class="country-zone" data-cat="country" data-name="Guyana" fill="#E7ADA0" stroke="#5a4a2f" stroke-width="0.6" d="M 545.8,398.9 L 545.9,398.3 L 546.1,397.4 L 546.6,396.8 L 546.7,396.3 L 547.0,395.9 L 547.0,395.4 L 547.6,394.4 L 547.9,394.3 L 548.1,394.1 L 548.3,393.7 L 548.1,393.5 L 548.3,393.1 L 548.3,392.7 L 548.6,391.7 L 548.8,391.2 L 548.8,390.9 L 548.9,390.2 L 548.8,389.9 L 548.3,389.4 L 548.7,388.5 L 548.5,387.4 L 547.9,386.5 L 547.9,385.9 L 547.7,385.1 L 547.1,384.8 L 547.5,384.3 L 547.4,383.8 L 547.6,382.9 L 546.9,382.2 L 546.5,381.4 L 546.1,381.2 L 545.9,380.4 L 546.1,379.8 L 545.9,378.5 L 546.0,378.2 L 546.8,378.0 L 547.1,377.2 L 547.3,374.5 L 547.2,373.2 L 547.3,372.0 L 547.8,371.2 L 548.5,370.7 L 548.5,370.9 L 549.2,371.3 L 549.7,371.3 L 550.2,371.8 L 551.6,373.3 L 551.8,374.3 L 552.0,373.7 L 552.6,373.9 L 553.3,374.7 L 553.5,375.7 L 553.3,376.4 L 553.3,377.2 L 552.6,378.5 L 552.8,379.0 L 552.9,378.9 L 553.1,378.9 L 553.2,379.3 L 553.0,379.4 L 552.9,379.3 L 552.7,379.3 L 552.6,379.8 L 552.7,380.0 L 552.1,380.2 L 551.1,380.1 L 550.1,380.8 L 550.0,381.1 L 550.3,381.9 L 549.8,383.1 L 549.8,383.6 L 549.4,384.0 L 549.3,384.3 L 549.4,385.1 L 550.0,385.9 L 550.3,386.7 L 551.0,387.4 L 551.0,388.1 L 551.2,388.3 L 552.5,388.1 L 552.6,389.1 L 552.9,389.7 L 552.9,390.7 L 553.3,391.1 L 554.2,393.3 L 555.0,394.6 L 555.6,394.8 L 556.0,395.1 L 555.6,395.2 L 555.0,395.2 L 554.6,395.4 L 553.7,395.2 L 553.3,394.8 L 552.7,395.1 L 552.3,394.9 L 551.9,395.3 L 551.7,395.8 L 551.3,396.3 L 550.9,396.3 L 550.4,396.2 L 549.6,396.5 L 549.2,397.2 L 548.8,397.2 L 548.5,397.0 L 548.0,396.9 L 547.8,397.1 L 547.6,397.4 L 547.1,397.5 L 547.3,398.0 L 547.2,398.4 L 546.3,398.4 L 546.1,398.7 L 545.8,398.9 Z"/>
-<text class="country-name-label" data-cat="country" data-name="Bolivia" x="526.8" y="488.2" text-anchor="middle" style="font-size:12.9px">Bolivia</text>
-<text class="country-name-label" data-cat="country" data-name="Brasil" x="587.1" y="479.2" text-anchor="middle" style="font-size:14.0px">Brasil</text>
-<text class="country-name-label" data-cat="country" data-name="Afganistán" x="1067.0" y="241.6" text-anchor="middle" style="font-size:9.1px">Afganistán</text>
-<text class="country-name-label" data-cat="country" data-name="Angola" x="881.1" y="466.9" text-anchor="middle" style="font-size:14.0px">Angola</text>
-<text class="country-name-label" data-cat="country" data-name="Argentina" x="541.6" y="589.2" text-anchor="middle" style="font-size:12.3px">Argentina</text>
-<text class="country-name-label" data-cat="country" data-name="Australia" x="1359.7" y="530.7" text-anchor="middle" style="font-size:14.0px">Australia</text>
-<text class="country-name-label" data-cat="country" data-name="España" x="786.2" y="213.6" text-anchor="middle" style="font-size:13.7px">España</text>
-<text class="country-name-label" data-cat="country" data-name="Etiopía" x="967.8" y="363.9" text-anchor="middle" style="font-size:14.0px">Etiopía</text>
-<text class="country-name-label" data-cat="country" data-name="Finlandia" x="889.4" y="95.8" text-anchor="middle" style="font-size:7.7px">Finlandia</text>
-<text class="country-name-label" data-cat="country" data-name="Botsuana" x="903.5" y="516.4" text-anchor="middle" style="font-size:8.3px">Botsuana</text>
-<text class="country-name-label" data-cat="country" data-name="Canadá" x="401.5" y="132.2" text-anchor="middle" style="font-size:14.0px">Canadá</text>
-<text class="country-name-label" data-cat="country" data-name="R.D. Congo" x="897.2" y="428.3" text-anchor="middle" style="font-size:13.8px">R.D. Congo</text>
-<text class="country-name-label" data-cat="country" data-name="Chile" x="509.4" y="582.7" text-anchor="middle" style="font-size:14.0px">Chile</text>
-<text class="country-name-label" data-cat="country" data-name="Camerún" x="858.8" y="370.9" text-anchor="middle" style="font-size:7.9px">Camerún</text>
-<text class="country-name-label" data-cat="country" data-name="China" x="1198.6" y="229.1" text-anchor="middle" style="font-size:14.0px">China</text>
-<text class="country-name-label" data-cat="country" data-name="Colombia" x="486.5" y="387.8" text-anchor="middle" style="font-size:10.9px">Colombia</text>
-<text class="country-name-label" data-cat="country" data-name="Cuba" x="470.4" y="303.6" text-anchor="middle" style="font-size:14.0px">Cuba</text>
-<text class="country-name-label" data-cat="country" data-name="Argelia" x="802.6" y="271.3" text-anchor="middle" style="font-size:14.0px">Argelia</text>
-<text class="country-name-label" data-cat="country" data-name="Egipto" x="923.4" y="277.3" text-anchor="middle" style="font-size:13.4px">Egipto</text>
-<text class="country-name-label" data-cat="country" data-name="Kenia" x="961.9" y="408.1" text-anchor="middle" style="font-size:11.5px">Kenia</text>
-<text class="country-name-label" data-cat="country" data-name="Francia" x="808.3" y="180.1" text-anchor="middle" style="font-size:11.7px">Francia</text>
-<text class="country-name-label" data-cat="country" data-name="Gabón" x="850.3" y="411.2" text-anchor="middle" style="font-size:8.4px">Gabón</text>
-<text class="country-name-label" data-cat="country" data-name="Guinea" x="758.4" y="358.7" text-anchor="middle" style="font-size:8.8px">Guinea</text>
-<text class="country-name-label" data-cat="country" data-name="Indonesia" x="1289.8" y="406.3" text-anchor="middle" style="font-size:8.1px">Indonesia</text>
-<text class="country-name-label" data-cat="country" data-name="India" x="1138.9" y="307.7" text-anchor="middle" style="font-size:14.0px">India</text>
-<text class="country-name-label" data-cat="country" data-name="Irak" x="974.4" y="246.3" text-anchor="middle" style="font-size:14.0px">Irak</text>
-<text class="country-name-label" data-cat="country" data-name="Irán" x="1022.7" y="250.2" text-anchor="middle" style="font-size:14.0px">Irán</text>
-<text class="country-name-label" data-cat="country" data-name="Islandia" x="738.8" y="95.2" text-anchor="middle" style="font-size:7.2px">Islandia</text>
-<text class="country-name-label" data-cat="country" data-name="Italia" x="849.8" y="200.9" text-anchor="middle" style="font-size:13.3px">Italia</text>
-<text class="country-name-label" data-cat="country" data-name="México" x="368.8" y="293.4" text-anchor="middle" style="font-size:14.0px">México</text>
-<text class="country-name-label" data-cat="country" data-name="Malasia" x="1295.0" y="388.3" text-anchor="middle" style="font-size:9.8px">Malasia</text>
-<text class="country-name-label" data-cat="country" data-name="Mozambique" x="947.5" y="498.3" text-anchor="middle" style="font-size:7.6px">Mozambique</text>
-<text class="country-name-label" data-cat="country" data-name="Kazajistán" x="1052.3" y="175.0" text-anchor="middle" style="font-size:14.0px">Kazajistán</text>
-<text class="country-name-label" data-cat="country" data-name="Laos" x="1245.8" y="319.7" text-anchor="middle" style="font-size:14.0px">Laos</text>
-<text class="country-name-label" data-cat="country" data-name="Libia" x="872.3" y="280.1" text-anchor="middle" style="font-size:14.0px">Libia</text>
-<text class="country-name-label" data-cat="country" data-name="Marruecos" x="774.2" y="252.0" text-anchor="middle" style="font-size:9.4px">Marruecos</text>
-<text class="country-name-label" data-cat="country" data-name="Malí" x="796.9" y="323.1" text-anchor="middle" style="font-size:14.0px">Malí</text>
-<text class="country-name-label" data-cat="country" data-name="Birmania" x="1207.5" y="312.9" text-anchor="middle" style="font-size:7.9px">Birmania</text>
-<text class="country-name-label" data-cat="country" data-name="Mongolia" x="1203.8" y="180.1" text-anchor="middle" style="font-size:14.0px">Mongolia</text>
-<text class="country-name-label" data-cat="country" data-name="Mauritania" x="751.3" y="304.3" text-anchor="middle" style="font-size:8.7px">Mauritania</text>
 <text class="country-name-label" data-cat="country" data-name="Rusia" x="1095.1" y="126.8" text-anchor="middle" style="font-size:14.0px">Rusia</text>
-<text class="country-name-label" data-cat="country" data-name="Arabia Saudí" x="988.0" y="289.7" text-anchor="middle" style="font-size:12.7px">Arabia Saudí</text>
-<text class="country-name-label" data-cat="country" data-name="Sudán" x="927.4" y="333.3" text-anchor="middle" style="font-size:14.0px">Sudán</text>
-<text class="country-name-label" data-cat="country" data-name="Suecia" x="850.2" y="109.1" text-anchor="middle" style="font-size:11.1px">Suecia</text>
-<text class="country-name-label" data-cat="country" data-name="Namibia" x="872.7" y="521.2" text-anchor="middle" style="font-size:13.7px">Namibia</text>
-<text class="country-name-label" data-cat="country" data-name="Níger" x="842.2" y="322.4" text-anchor="middle" style="font-size:14.0px">Níger</text>
-<text class="country-name-label" data-cat="country" data-name="Nigeria" x="833.9" y="363.9" text-anchor="middle" style="font-size:12.2px">Nigeria</text>
-<text class="country-name-label" data-cat="country" data-name="Noruega" x="840.8" y="99.6" text-anchor="middle" style="font-size:14.0px">Noruega</text>
-<text class="country-name-label" data-cat="country" data-name="Nepal" x="1146.3" y="269.2" text-anchor="middle" style="font-size:12.0px">Nepal</text>
-<text class="country-name-label" data-cat="country" data-name="Omán" x="1041.7" y="306.5" text-anchor="middle" style="font-size:13.3px">Omán</text>
-<text class="country-name-label" data-cat="country" data-name="Perú" x="473.8" y="454.0" text-anchor="middle" style="font-size:14.0px">Perú</text>
-<text class="country-name-label" data-cat="country" data-name="Pakistán" x="1090.7" y="258.9" text-anchor="middle" style="font-size:12.0px">Pakistán</text>
-<text class="country-name-label" data-cat="country" data-name="Polonia" x="870.8" y="154.8" text-anchor="middle" style="font-size:9.1px">Polonia</text>
-<text class="country-name-label" data-cat="country" data-name="Paraguay" x="553.3" y="521.6" text-anchor="middle" style="font-size:7.6px">Paraguay</text>
-<text class="country-name-label" data-cat="country" data-name="Rumanía" x="893.5" y="182.9" text-anchor="middle" style="font-size:8.8px">Rumanía</text>
-<text class="country-name-label" data-cat="country" data-name="Uzbekistán" x="1050.8" y="206.0" text-anchor="middle" style="font-size:12.2px">Uzbekistán</text>
-<text class="country-name-label" data-cat="country" data-name="Venezuela" x="517.9" y="376.6" text-anchor="middle" style="font-size:10.8px">Venezuela</text>
-<text class="country-name-label" data-cat="country" data-name="Vietnam" x="1260.9" y="329.1" text-anchor="middle" style="font-size:9.0px">Vietnam</text>
-<text class="country-name-label" data-cat="country" data-name="Somalia" x="1001.8" y="382.5" text-anchor="middle" style="font-size:10.3px">Somalia</text>
-<text class="country-name-label" data-cat="country" data-name="Siria" x="957.2" y="236.7" text-anchor="middle" style="font-size:8.6px">Siria</text>
-<text class="country-name-label" data-cat="country" data-name="Chad" x="879.4" y="333.3" text-anchor="middle" style="font-size:14.0px">Chad</text>
-<text class="country-name-label" data-cat="country" data-name="Turkmenistán" x="1037.0" y="216.7" text-anchor="middle" style="font-size:8.5px">Turkmenistán</text>
-<text class="country-name-label" data-cat="country" data-name="Turquía" x="942.4" y="218.4" text-anchor="middle" style="font-size:14.0px">Turquía</text>
-<text class="country-name-label" data-cat="country" data-name="Tanzania" x="947.6" y="438.6" text-anchor="middle" style="font-size:9.9px">Tanzania</text>
-<text class="country-name-label" data-cat="country" data-name="Ucrania" x="928.6" y="172.9" text-anchor="middle" style="font-size:14.0px">Ucrania</text>
+<text class="country-name-label" data-cat="country" data-name="Canadá" x="401.5" y="132.2" text-anchor="middle" style="font-size:14.0px">Canadá</text>
+<text class="country-name-label" data-cat="country" data-name="China" x="1198.6" y="229.1" text-anchor="middle" style="font-size:14.0px">China</text>
 <text class="country-name-label" data-cat="country" data-name="Estados Unidos" x="398.1" y="226.9" text-anchor="middle" style="font-size:14.0px">Estados Unidos</text>
-<text class="country-name-label" data-cat="country" data-name="Japón" x="1363.8" y="225.0" text-anchor="middle" style="font-size:12.5px">Japón</text>
-<text class="country-name-label" data-cat="country" data-name="Yemen" x="1002.9" y="331.6" text-anchor="middle" style="font-size:14.0px">Yemen</text>
-<text class="country-name-label" data-cat="country" data-name="Sudáfrica" x="908.9" y="547.8" text-anchor="middle" style="font-size:12.8px">Sudáfrica</text>
-<text class="country-name-label" data-cat="country" data-name="Zambia" x="909.1" y="473.2" text-anchor="middle" style="font-size:14.0px">Zambia</text>
+<text class="country-name-label" data-cat="country" data-name="Brasil" x="589.1" y="467.1" text-anchor="middle" style="font-size:14.0px">Brasil</text>
+<text class="country-name-label" data-cat="country" data-name="Australia" x="1359.7" y="530.7" text-anchor="middle" style="font-size:14.0px">Australia</text>
+<text class="country-name-label" data-cat="country" data-name="Kazajistán" x="1052.3" y="175.0" text-anchor="middle" style="font-size:14.0px">Kazajistán</text>
+<text class="country-name-label" data-cat="country" data-name="Argentina" x="541.6" y="588.2" text-anchor="middle" style="font-size:9.0px">Argentina</text>
+<text class="country-name-label" data-cat="country" data-name="India" x="1138.9" y="307.7" text-anchor="middle" style="font-size:14.0px">India</text>
+<text class="country-name-label" data-cat="country" data-name="Argelia" x="811.8" y="274.5" text-anchor="middle" style="font-size:11.0px">Argelia</text>
+<text class="country-name-label" data-cat="country" data-name="R.D. Congo" x="909.6" y="395.6" text-anchor="middle" style="font-size:7.4px">R.D. Congo</text>
+<text class="country-name-label" data-cat="country" data-name="México" x="366.1" y="283.2" text-anchor="middle" style="font-size:9.0px">México</text>
+<text class="country-name-label" data-cat="country" data-name="Arabia Saudí" x="998.3" y="300.8" text-anchor="middle" style="font-size:8.2px">Arabia Saudí</text>
+<text class="country-name-label" data-cat="country" data-name="Mongolia" x="1200.3" y="184.1" text-anchor="middle" style="font-size:11.0px">Mongolia</text>
+<text class="country-name-label" data-cat="country" data-name="Sudán" x="929.6" y="321.1" text-anchor="middle" style="font-size:14.0px">Sudán</text>
+<text class="country-name-label" data-cat="country" data-name="Irán" x="1027.0" y="255.4" text-anchor="middle" style="font-size:11.0px">Irán</text>
+<text class="country-name-label" data-cat="country" data-name="Libia" x="872.3" y="280.1" text-anchor="middle" style="font-size:14.0px">Libia</text>
+<text class="country-name-label" data-cat="country" data-name="Sudáfrica" x="895.6" y="560.0" text-anchor="middle" style="font-size:6.8px">Sudáfrica</text>
+<text class="country-name-label" data-cat="country" data-name="Chad" x="878.7" y="338.6" text-anchor="middle" style="font-size:12.5px">Chad</text>
+<text class="country-name-label" data-cat="country" data-name="Perú" x="491.0" y="476.7" text-anchor="middle" style="font-size:9.0px">Perú</text>
+<text class="country-name-label" data-cat="country" data-name="Malí" x="795.6" y="322.5" text-anchor="middle" style="font-size:14.0px">Malí</text>
+<text class="country-name-label" data-cat="country" data-name="Angola" x="874.1" y="478.2" text-anchor="middle" style="font-size:10.0px">Angola</text>
+<text class="country-name-label" data-cat="country" data-name="Níger" x="842.2" y="322.4" text-anchor="middle" style="font-size:14.0px">Níger</text>
+<text class="country-name-label" data-cat="country" data-name="Colombia" x="485.6" y="393.9" text-anchor="middle" style="font-size:7.4px">Colombia</text>
+<text class="country-name-label" data-cat="country" data-name="Etiopía" x="975.2" y="373.8" text-anchor="middle" style="font-size:10.0px">Etiopía</text>
+<text class="country-name-label" data-cat="country" data-name="Bolivia" x="521.9" y="475.5" text-anchor="middle" style="font-size:8.2px">Bolivia</text>
+<text class="country-name-label" data-cat="country" data-name="Mauritania" x="754.7" y="306.2" text-anchor="middle" style="font-size:7.4px">Mauritania</text>
+<text class="country-name-label" data-cat="country" data-name="Egipto" x="923.3" y="279.4" text-anchor="middle" style="font-size:9.0px">Egipto</text>
+<text class="country-name-label" data-cat="country" data-name="Tanzania" x="953.6" y="444.7" text-anchor="middle" style="font-size:7.4px">Tanzania</text>
+<text class="country-name-label" data-cat="country" data-name="Turquía" x="949.2" y="219.1" text-anchor="middle" style="font-size:7.4px">Turquía</text>
+<text class="country-name-label" data-cat="country" data-name="Namibia" x="874.0" y="507.8" text-anchor="middle" style="font-size:6.8px">Namibia</text>
+<text class="country-name-label" data-cat="country" data-name="Pakistán" x="1090.7" y="257.4" text-anchor="middle" style="font-size:6.8px">Pakistán</text>
+<text class="country-name-label" data-cat="country" data-name="Ucrania" x="932.0" y="169.8" text-anchor="middle" style="font-size:6.8px">Ucrania</text>
+<text class="country-name-label" data-cat="country" data-name="Zambia" x="921.0" y="472.4" text-anchor="middle" style="font-size:11.0px">Zambia</text>
+<text class="country-name-label" data-cat="country" data-name="Afganistán" x="1065.5" y="248.6" text-anchor="middle" style="font-size:7.4px">Afganistán</text>
+<text class="country-name-label" data-cat="country" data-name="Birmania" x="1205.6" y="303.0" text-anchor="middle" style="font-size:6.8px">Birmania</text>
+<text class="country-name-label" data-cat="country" data-name="Suecia" x="859.8" y="92.9" text-anchor="middle" style="font-size:7.4px">Suecia</text>
+<text class="country-name-label" data-cat="country" data-name="Sudán del Sur" x="919.0" y="364.8" text-anchor="middle" style="font-size:6.8px">Sudán del Sur</text>
+<text class="country-name-label" data-cat="country" data-name="Kenia" x="964.6" y="396.2" text-anchor="middle" style="font-size:7.4px">Kenia</text>
+<text class="country-name-label" data-cat="country" data-name="Uzbekistán" x="1043.9" y="199.2" text-anchor="middle" style="font-size:7.4px">Uzbekistán</text>
+<text class="country-name-label" data-cat="country" data-name="Indonesia" x="1291.5" y="409.2" text-anchor="middle" style="font-size:6.8px">Indonesia</text>
+<text class="country-name-label" data-cat="country" data-name="Tailandia" x="1232.3" y="330.6" text-anchor="middle" style="font-size:6.8px">Tailandia</text>
+<text class="country-name-label" data-cat="country" data-name="Finlandia" x="888.5" y="103.7" text-anchor="middle" style="font-size:7.4px">Finlandia</text>
+<text class="country-name-label" data-cat="country" data-name="Irak" x="983.1" y="250.8" text-anchor="middle" style="font-size:6.8px">Irak</text>
+<text class="country-name-label" data-cat="country" data-name="Marruecos" x="774.2" y="251.2" text-anchor="middle" style="font-size:6.8px">Marruecos</text>
+<text class="country-name-label" data-cat="country" data-name="Yemen" x="1012.3" y="323.1" text-anchor="middle" style="font-size:8.2px">Yemen</text>
+<text class="country-name-label" data-cat="country" data-name="Paraguay" x="553.3" y="521.3" text-anchor="middle" style="font-size:6.8px">Paraguay</text>
+<text class="country-name-label" data-cat="country" data-name="Polonia" x="875.8" y="161.5" text-anchor="middle" style="font-size:7.4px">Polonia</text>
+<text class="country-name-label" data-cat="country" data-name="Zimbabue" x="928.5" y="501.1" text-anchor="middle" style="font-size:6.8px">Zimbabue</text>
+<text class="country-name-label" data-cat="country" data-name="Omán" x="1042.1" y="299.5" text-anchor="middle" style="font-size:7.4px">Omán</text>
+<text class="country-name-label" data-cat="country" data-name="Japón" x="1352.9" y="236.8" text-anchor="middle" style="font-size:7.4px">Japón</text>
+<text class="country-name-label" data-cat="country" data-name="Gabón" x="846.7" y="414.0" text-anchor="middle" style="font-size:9.0px">Gabón</text>
+<text class="country-name-label" data-cat="country" data-name="Ecuador" x="461.7" y="415.6" text-anchor="middle" style="font-size:6.8px">Ecuador</text>
 <text class="country-name-label" data-name="Groenlandia" x="679.8" y="53.9" text-anchor="middle" style="font-size:11px;opacity:.7">Groenlandia</text>
 <circle class="capital-dot" data-cat="capital" data-name="Porto Novo" cx="811.3" cy="372.8" r="1.7"/>
 <circle class="capital-dot" data-cat="capital" data-name="Bandar Seri Begawan" cx="1296.1" cy="380.7" r="1.7"/>
@@ -736,144 +719,144 @@
 <text class="sea-label" data-cat="sea" data-name="OCÉANO ATLÁNTICO" x="716.3" y="536.7" text-anchor="middle" style="font-size:14px;fill:#4a6f8f">OCÉANO ATLÁNTICO</text>
 <text class="sea-label" data-cat="sea" data-name="OCÉANO ÍNDICO" x="1134.2" y="473.1" text-anchor="middle" style="font-size:18px;fill:#4a6f8f">OCÉANO ÍNDICO</text>
 <text class="sea-label" data-cat="sea" data-name="OCÉANO GLACIAL ÁRTICO" x="380.1" y="42.7" text-anchor="middle" style="font-size:11px;fill:#4a6f8f">OCÉANO GLACIAL ÁRTICO</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Porto Novo" x="814.3" y="375.2">Porto Novo</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Bandar Seri Begawan" x="1299.1" y="383.1">Bandar Seri Begawan</text>
+<text class="capital-label" data-cat="capital" data-name="Porto Novo" x="814.3" y="375.2">Porto Novo</text>
+<text class="capital-label" data-cat="capital" data-name="Bandar Seri Begawan" x="1299.1" y="383.1">Bandar Seri Begawan</text>
 <text class="capital-label" data-cat="capital" data-name="Sucre" x="525.5" y="500.2">Sucre</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="La Paz" x="512.0" y="487.8">La Paz</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Brasilia" x="598.2" y="484.2">Brasilia</text>
+<text class="capital-label" data-cat="capital" data-name="La Paz" x="512.0" y="487.8">La Paz</text>
+<text class="capital-label" data-cat="capital" data-name="Brasilia" x="598.2" y="484.2">Brasilia</text>
 <text class="capital-label" data-cat="capital" data-name="Nassau" x="477.8" y="284.3">Nassau</text>
 <text class="capital-label" data-cat="capital" data-name="Timbu" x="1177.7" y="272.6">Timbu</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Andorra la Vieja" x="809.0" y="199.3">Andorra la Vieja</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Abu Dabi" x="1031.9" y="287.3">Abu Dabi</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Kabul" x="1085.4" y="238.1">Kabul</text>
+<text class="capital-label" data-cat="capital" data-name="Andorra la Vieja" x="803.0" y="199.3" text-anchor="end">Andorra la Vieja</text>
+<text class="capital-label" data-cat="capital" data-name="Abu Dabi" x="1031.9" y="281.4">Abu Dabi</text>
+<text class="capital-label" data-cat="capital" data-name="Kabul" x="1079.4" y="238.1" text-anchor="end">Kabul</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Saint John" x="539.2" y="323.3">Saint John</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Tirana" x="881.4" y="204.9">Tirana</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Ereván" x="980.1" y="210.5">Ereván</text>
+<text class="capital-label" data-cat="capital" data-name="Tirana" x="881.4" y="210.9">Tirana</text>
+<text class="capital-label" data-cat="capital" data-name="Ereván" x="980.1" y="216.4">Ereván</text>
 <text class="capital-label" data-cat="capital" data-name="Luanda" x="860.0" y="450.3">Luanda</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Buenos Aires" x="564.7" y="576.3">Buenos Aires</text>
+<text class="capital-label" data-cat="capital" data-name="Buenos Aires" x="564.7" y="570.4">Buenos Aires</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Viena" x="865.1" y="171.9">Viena</text>
 <text class="capital-label" data-cat="capital" data-name="Canberra" x="1409.9" y="579.7">Canberra</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Bakú" x="1001.2" y="209.5">Bakú</text>
+<text class="capital-label" data-cat="capital" data-name="Bakú" x="1001.2" y="209.5">Bakú</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Sarajevo" x="874.7" y="192.7">Sarajevo</text>
 <text class="capital-label" data-cat="capital" data-name="Bridgetown" x="547.3" y="342.9">Bridgetown</text>
 <text class="capital-label" data-cat="capital" data-name="Daca" x="1184.2" y="290.9">Daca</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Bruselas" x="819.2" y="159.4">Bruselas</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Uagadugú" x="796.4" y="346.5">Uagadugú</text>
+<text class="capital-label" data-cat="capital" data-name="Uagadugú" x="796.4" y="352.4">Uagadugú</text>
 <text class="capital-label" data-cat="capital" data-name="Sofía" x="894.5" y="198.4">Sofía</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Manama" x="1015.1" y="278.7">Manama</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Gitega" x="931.9" y="423.8">Gitega</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Asmara" x="969.5" y="332.0">Asmara</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Madrid" x="788.4" y="209.4">Madrid</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Adís Abeba" x="969.6" y="362.8">Adís Abeba</text>
+<text class="capital-label" data-cat="capital" data-name="Manama" x="1009.1" y="278.7" text-anchor="end">Manama</text>
+<text class="capital-label" data-cat="capital" data-name="Gitega" x="931.9" y="423.8">Gitega</text>
+<text class="capital-label" data-cat="capital" data-name="Asmara" x="963.5" y="337.9" text-anchor="end">Asmara</text>
+<text class="capital-label" data-cat="capital" data-name="Madrid" x="788.4" y="209.4">Madrid</text>
+<text class="capital-label" data-cat="capital" data-name="Adís Abeba" x="969.6" y="362.8">Adís Abeba</text>
 <text class="capital-label" data-cat="capital" data-name="Helsinki" x="888.9" y="116.4">Helsinki</text>
 <text class="capital-label" data-cat="capital" data-name="Suva" x="1562.9" y="495.8">Suva</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Gaborone" x="912.1" y="527.6">Gaborone</text>
+<text class="capital-label" data-cat="capital" data-name="Gaborone" x="906.1" y="527.6" text-anchor="end">Gaborone</text>
 <text class="capital-label" data-cat="capital" data-name="Minsk" x="903.4" y="145.0">Minsk</text>
 <text class="capital-label" data-cat="capital" data-name="Ottawa" x="510.5" y="185.2">Ottawa</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Kinshasa" x="869.1" y="428.2">Kinshasa</text>
+<text class="capital-label" data-cat="capital" data-name="Kinshasa" x="869.1" y="428.2">Kinshasa</text>
 <text class="capital-label" data-cat="capital" data-name="Bangui" x="883.1" y="385.7">Bangui</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Brazzaville" x="869.0" y="427.9">Brazzaville</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Berna" x="831.6" y="178.0">Berna</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Yamusukro" x="780.3" y="373.7">Yamusukro</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Santiago" x="513.3" y="570.7">Santiago</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Yaundé" x="852.7" y="388.1">Yaundé</text>
+<text class="capital-label" data-cat="capital" data-name="Brazzaville" x="863.0" y="427.9" text-anchor="end">Brazzaville</text>
+<text class="capital-label" data-cat="capital" data-name="Berna" x="825.6" y="178.0" text-anchor="end">Berna</text>
+<text class="capital-label" data-cat="capital" data-name="Yamusukro" x="780.3" y="367.7">Yamusukro</text>
+<text class="capital-label" data-cat="capital" data-name="Santiago" x="513.3" y="570.7">Santiago</text>
+<text class="capital-label" data-cat="capital" data-name="Yaundé" x="846.7" y="382.2" text-anchor="end">Yaundé</text>
 <text class="capital-label" data-cat="capital" data-name="Pekín" x="1266.8" y="211.7">Pekín</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Bogotá" x="483.2" y="384.5">Bogotá</text>
+<text class="capital-label" data-cat="capital" data-name="Bogotá" x="483.2" y="384.5">Bogotá</text>
 <text class="capital-label" data-cat="capital" data-name="San José" x="435.2" y="358.4" text-anchor="end">San José</text>
-<text class="capital-label" data-cat="capital" data-name="La Habana" x="449.3" y="293.8" text-anchor="end">La Habana</text>
+<text class="capital-label" data-cat="capital" data-name="La Habana" x="455.3" y="293.8">La Habana</text>
 <text class="capital-label" data-cat="capital" data-name="Praia" x="696.4" y="334.0" text-anchor="end">Praia</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Nicosia" x="938.9" y="235.0">Nicosia</text>
+<text class="capital-label" data-cat="capital" data-name="Nicosia" x="938.9" y="229.0">Nicosia</text>
 <text class="capital-label" data-cat="capital" data-name="Praga" x="851.2" y="162.9" text-anchor="end">Praga</text>
-<text class="capital-label" data-cat="capital" data-name="Berlín" x="846.3" y="151.4" text-anchor="end">Berlín</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Yibuti" x="988.4" y="350.3">Yibuti</text>
+<text class="capital-label" data-cat="capital" data-name="Berlín" x="852.3" y="145.5">Berlín</text>
+<text class="capital-label" data-cat="capital" data-name="Yibuti" x="988.4" y="350.3">Yibuti</text>
 <text class="capital-label" data-cat="capital" data-name="Copenhague" x="842.1" y="136.8" text-anchor="end">Copenhague</text>
 <text class="capital-label" data-cat="capital" data-name="Roseau" x="540.4" y="332.2">Roseau</text>
 <text class="capital-label" data-cat="capital" data-name="Santo Domingo" x="505.5" y="316.6">Santo Domingo</text>
-<text class="capital-label" data-cat="capital" data-name="Argel" x="815.3" y="227.2">Argel</text>
+<text class="capital-label" data-cat="capital" data-name="Argel" x="809.3" y="227.2" text-anchor="end">Argel</text>
 <text class="capital-label" data-cat="capital" data-name="Quito" x="463.7" y="408.1">Quito</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Tallin" x="888.8" y="119.7">Tallin</text>
 <text class="capital-label" data-cat="capital" data-name="El Cairo" x="932.6" y="260.0">El Cairo</text>
-<text class="capital-label" data-cat="capital" data-name="El Aaiún" x="741.8" y="274.2" text-anchor="end">El Aaiún</text>
-<text class="capital-label" data-cat="capital" data-name="Atenas" x="892.5" y="221.2" text-anchor="end">Atenas</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Nairobi" x="962.1" y="413.3">Nairobi</text>
+<text class="capital-label" data-cat="capital" data-name="El Aaiún" x="747.8" y="274.2">El Aaiún</text>
+<text class="capital-label" data-cat="capital" data-name="Atenas" x="898.5" y="221.2">Atenas</text>
+<text class="capital-label" data-cat="capital" data-name="Nairobi" x="962.1" y="413.3">Nairobi</text>
 <text class="capital-label" data-cat="capital" data-name="Biskek" x="1095.5" y="197.5">Biskek</text>
 <text class="capital-label" data-cat="capital" data-name="Palikir" x="1484.9" y="373.2">Palikir</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="París" x="811.8" y="168.7">París</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Libreville" x="843.9" y="405.1">Libreville</text>
+<text class="capital-label" data-cat="capital" data-name="París" x="805.8" y="168.7" text-anchor="end">París</text>
+<text class="capital-label" data-cat="capital" data-name="Libreville" x="843.9" y="405.1">Libreville</text>
 <text class="capital-label" data-cat="capital" data-name="Saint George" x="531.9" y="348.1" text-anchor="end">Saint George</text>
-<text class="capital-label" data-cat="capital" data-name="Tiflis" x="979.8" y="203.0">Tiflis</text>
+<text class="capital-label" data-cat="capital" data-name="Tiflis" x="973.8" y="203.0" text-anchor="end">Tiflis</text>
 <text class="capital-label" data-cat="capital" data-name="Acra" x="796.1" y="379.9" text-anchor="end">Acra</text>
 <text class="capital-label" data-cat="capital" data-name="Banjul" x="725.9" y="341.2" text-anchor="end">Banjul</text>
 <text class="capital-label" data-cat="capital" data-name="Conakri" x="738.1" y="360.4" text-anchor="end">Conakri</text>
-<text class="capital-label" data-cat="capital" data-name="Malabo" x="834.9" y="388.7" text-anchor="end">Malabo</text>
+<text class="capital-label" data-cat="capital" data-name="Malabo" x="840.9" y="394.6">Malabo</text>
 <text class="capital-label" data-cat="capital" data-name="Ciudad de Guatemala" x="409.4" y="335.5" text-anchor="end">Ciudad de Guatemala</text>
-<text class="capital-label" data-cat="capital" data-name="Bisáu" x="730.0" y="349.0" text-anchor="end">Bisáu</text>
+<text class="capital-label" data-cat="capital" data-name="Bisáu" x="736.0" y="349.0">Bisáu</text>
 <text class="capital-label" data-cat="capital" data-name="Tegucigalpa" x="429.3" y="338.0">Tegucigalpa</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Zagreb" x="864.7" y="183.4">Zagreb</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Puerto Príncipe" x="495.1" y="316.3">Puerto Príncipe</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Budapest" x="875.8" y="175.2">Budapest</text>
+<text class="capital-label" data-cat="capital" data-name="Budapest" x="875.8" y="169.3">Budapest</text>
 <text class="capital-label" data-cat="capital" data-name="Yakarta" x="1263.8" y="437.2">Yakarta</text>
 <text class="capital-label" data-cat="capital" data-name="Dublín" x="780.1" y="147.7">Dublín</text>
 <text class="capital-label" data-cat="capital" data-name="Jerusalén" x="942.2" y="251.5" text-anchor="end">Jerusalén</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Nueva Delhi" x="1124.7" y="267.1">Nueva Delhi</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Bagdad" x="985.1" y="243.9">Bagdad</text>
+<text class="capital-label" data-cat="capital" data-name="Nueva Delhi" x="1118.7" y="267.1" text-anchor="end">Nueva Delhi</text>
+<text class="capital-label" data-cat="capital" data-name="Bagdad" x="985.1" y="243.9">Bagdad</text>
 <text class="capital-label" data-cat="capital" data-name="Teherán" x="1011.9" y="232.5">Teherán</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Reikiavik" x="730.3" y="98.9">Reikiavik</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Roma" x="852.2" y="202.2">Roma</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Kingston" x="476.0" y="319.1">Kingston</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Amán" x="951.1" y="250.7">Amán</text>
+<text class="capital-label" data-cat="capital" data-name="Reikiavik" x="730.3" y="98.9">Reikiavik</text>
+<text class="capital-label" data-cat="capital" data-name="Roma" x="852.2" y="202.2">Roma</text>
+<text class="capital-label" data-cat="capital" data-name="Kingston" x="476.0" y="325.0">Kingston</text>
+<text class="capital-label" data-cat="capital" data-name="Amán" x="951.1" y="250.7">Amán</text>
 <text class="capital-label" data-cat="capital" data-name="La Valeta" x="861.9" y="231.4">La Valeta</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Port Louis" x="1047.0" y="505.7">Port Louis</text>
+<text class="capital-label" data-cat="capital" data-name="Port Louis" x="1047.0" y="511.6">Port Louis</text>
 <text class="capital-label" data-cat="capital" data-name="Malé" x="1120.4" y="386.6">Malé</text>
 <text class="capital-label" data-cat="capital" data-name="Lilongüe" x="947.8" y="475.4">Lilongüe</text>
 <text class="capital-label" data-cat="capital" data-name="Ciudad de México" x="381.8" y="311.9">Ciudad de México</text>
-<text class="capital-label" data-cat="capital" data-name="Kuala Lumpur" x="1236.3" y="391.5" text-anchor="end">Kuala Lumpur</text>
+<text class="capital-label" data-cat="capital" data-name="Kuala Lumpur" x="1242.3" y="391.5">Kuala Lumpur</text>
 <text class="capital-label" data-cat="capital" data-name="Maputo" x="939.7" y="534.0">Maputo</text>
 <text class="capital-label" data-cat="capital" data-name="Nom Pen" x="1253.7" y="350.5">Nom Pen</text>
-<text class="capital-label" data-cat="capital" data-name="Tarawa Sur" x="1550.7" y="400.5">Tarawa Sur</text>
+<text class="capital-label" data-cat="capital" data-name="Tarawa Sur" x="1544.7" y="400.5" text-anchor="end">Tarawa Sur</text>
 <text class="capital-label" data-cat="capital" data-name="Moroni" x="988.7" y="464.3">Moroni</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Basseterre" x="535.6" y="322.4">Basseterre</text>
 <text class="capital-label" data-cat="capital" data-name="Pionyang" x="1306.4" y="216.2">Pionyang</text>
 <text class="capital-label" data-cat="capital" data-name="Seúl" x="1314.8" y="223.2">Seúl</text>
 <text class="capital-label" data-cat="capital" data-name="Kuwait" x="1002.5" y="263.3">Kuwait</text>
 <text class="capital-label" data-cat="capital" data-name="Astaná" x="1068.7" y="157.8">Astaná</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Vientián" x="1240.1" y="319.1">Vientián</text>
+<text class="capital-label" data-cat="capital" data-name="Vientián" x="1240.1" y="319.1">Vientián</text>
 <text class="capital-label" data-cat="capital" data-name="Beirut" x="942.3" y="241.3" text-anchor="end">Beirut</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Castries" x="541.6" y="338.5">Castries</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Vaduz" x="839.4" y="177.0">Vaduz</text>
 <text class="capital-label" data-cat="capital" data-name="Colombo" x="1147.3" y="373.1">Colombo</text>
 <text class="capital-label" data-cat="capital" data-name="Monrovia" x="750.4" y="376.1" text-anchor="end">Monrovia</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Maseru" x="917.3" y="550.5">Maseru</text>
-<text class="capital-label" data-cat="capital" data-name="Vilna" x="888.6" y="141.4" text-anchor="end">Vilna</text>
+<text class="capital-label" data-cat="capital" data-name="Maseru" x="917.3" y="550.5">Maseru</text>
+<text class="capital-label cap-hidden" data-cat="capital" data-name="Vilna" x="894.6" y="141.4">Vilna</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Luxemburgo" x="826.1" y="165.2">Luxemburgo</text>
 <text class="capital-label" data-cat="capital" data-name="Riga" x="888.5" y="131.0">Riga</text>
 <text class="capital-label" data-cat="capital" data-name="Trípoli" x="857.1" y="246.1">Trípoli</text>
 <text class="capital-label" data-cat="capital" data-name="Rabat" x="775.0" y="240.5">Rabat</text>
-<text class="capital-label" data-cat="capital" data-name="Mónaco" x="825.9" y="193.3" text-anchor="end">Mónaco</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Chisináu" x="913.4" y="177.6">Chisináu</text>
+<text class="capital-label cap-hidden" data-cat="capital" data-name="Mónaco" x="831.9" y="193.3">Mónaco</text>
+<text class="capital-label" data-cat="capital" data-name="Chisináu" x="913.4" y="177.6">Chisináu</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Podgorica" x="878.7" y="199.4">Podgorica</text>
 <text class="capital-label" data-cat="capital" data-name="Antananarivo" x="1005.1" y="499.6">Antananarivo</text>
 <text class="capital-label" data-cat="capital" data-name="Majuro" x="1541.9" y="372.3">Majuro</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Skopie" x="887.5" y="201.7">Skopie</text>
-<text class="capital-label" data-cat="capital" data-name="Bamako" x="762.7" y="345.1" text-anchor="end">Bamako</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Naipyidó" x="1211.2" y="310.3">Naipyidó</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Ulán Bator" x="1209.7" y="173.2">Ulán Bator</text>
+<text class="capital-label" data-cat="capital" data-name="Bamako" x="768.7" y="339.2">Bamako</text>
+<text class="capital-label" data-cat="capital" data-name="Naipyidó" x="1211.2" y="310.3">Naipyidó</text>
+<text class="capital-label" data-cat="capital" data-name="Ulán Bator" x="1209.7" y="173.2">Ulán Bator</text>
 <text class="capital-label" data-cat="capital" data-name="Nuakchot" x="735.0" y="318.5">Nuakchot</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Belgrado" x="882.4" y="188.1">Belgrado</text>
 <text class="capital-label" data-cat="capital" data-name="Moscú" x="937.9" y="136.5">Moscú</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Kigali" x="932.9" y="416.6">Kigali</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Riad" x="999.8" y="286.5">Riad</text>
+<text class="capital-label" data-cat="capital" data-name="Kigali" x="926.9" y="416.6" text-anchor="end">Kigali</text>
+<text class="capital-label" data-cat="capital" data-name="Riad" x="993.8" y="286.5" text-anchor="end">Riad</text>
 <text class="capital-label" data-cat="capital" data-name="Honiara" x="1491.5" y="453.2">Honiara</text>
 <text class="capital-label" data-cat="capital" data-name="Victoria" x="1042.4" y="429.6">Victoria</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Jartum" x="942.1" y="330.7">Jartum</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Estocolmo" x="865.8" y="120.1">Estocolmo</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Windhoek" x="875.2" y="517.5">Windhoek</text>
+<text class="capital-label" data-cat="capital" data-name="Jartum" x="936.1" y="330.7" text-anchor="end">Jartum</text>
+<text class="capital-label" data-cat="capital" data-name="Estocolmo" x="859.8" y="126.0" text-anchor="end">Estocolmo</text>
+<text class="capital-label" data-cat="capital" data-name="Windhoek" x="875.2" y="517.5">Windhoek</text>
 <text class="capital-label" data-cat="capital" data-name="Niamey" x="833.4" y="341.0">Niamey</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Abuja" x="835.4" y="362.6">Abuja</text>
+<text class="capital-label" data-cat="capital" data-name="Abuja" x="835.4" y="362.6">Abuja</text>
 <text class="capital-label" data-cat="capital" data-name="Managua" x="432.6" y="347.6">Managua</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Ámsterdam" x="821.1" y="152.3">Ámsterdam</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Oslo" x="840.1" y="117.5">Oslo</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Katmandú" x="1159.4" y="271.4">Katmandú</text>
+<text class="capital-label" data-cat="capital" data-name="Oslo" x="840.1" y="117.5">Oslo</text>
+<text class="capital-label" data-cat="capital" data-name="Katmandú" x="1159.4" y="265.5">Katmandú</text>
 <text class="capital-label" data-cat="capital" data-name="Yaren" x="1524.5" y="409.7">Yaren</text>
 <text class="capital-label" data-cat="capital" data-name="Wellington" x="1494.5" y="609.0">Wellington</text>
 <text class="capital-label" data-cat="capital" data-name="Mascate" x="1050.1" y="291.5">Mascate</text>
@@ -882,59 +865,59 @@
 <text class="capital-label" data-cat="capital" data-name="Port Moresby" x="1430.5" y="453.3" text-anchor="end">Port Moresby</text>
 <text class="capital-label" data-cat="capital" data-name="Manila" x="1320.9" y="335.6">Manila</text>
 <text class="capital-label" data-cat="capital" data-name="Islamabad" x="1102.6" y="242.1">Islamabad</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Varsovia" x="880.5" y="152.7">Varsovia</text>
+<text class="capital-label" data-cat="capital" data-name="Varsovia" x="880.5" y="152.7">Varsovia</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Ramala" x="948.1" y="250.9">Ramala</text>
-<text class="capital-label" data-cat="capital" data-name="Lisboa" x="760.3" y="217.6" text-anchor="end">Lisboa</text>
+<text class="capital-label" data-cat="capital" data-name="Lisboa" x="766.3" y="217.6">Lisboa</text>
 <text class="capital-label" data-cat="capital" data-name="Ngerulmud" x="1383.3" y="370.4">Ngerulmud</text>
 <text class="capital-label" data-cat="capital" data-name="Asunción" x="560.7" y="530.8">Asunción</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Doha" x="1019.6" y="283.3">Doha</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Bucarest" x="904.4" y="189.9">Bucarest</text>
+<text class="capital-label" data-cat="capital" data-name="Bucarest" x="904.4" y="189.9">Bucarest</text>
 <text class="capital-label" data-cat="capital" data-name="Montevideo" x="574.0" y="577.6">Montevideo</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Taskent" x="1077.1" y="205.0">Taskent</text>
+<text class="capital-label" data-cat="capital" data-name="Taskent" x="1077.1" y="205.0">Taskent</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Ciudad del Vaticano" x="852.1" y="202.2">Ciudad del Vaticano</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Kingstown" x="540.5" y="342.7">Kingstown</text>
+<text class="capital-label" data-cat="capital" data-name="Kingstown" x="534.5" y="336.8" text-anchor="end">Kingstown</text>
 <text class="capital-label" data-cat="capital" data-name="Caracas" x="509.2" y="355.6" text-anchor="end">Caracas</text>
 <text class="capital-label" data-cat="capital" data-name="Hanói" x="1251.6" y="304.1">Hanói</text>
 <text class="capital-label" data-cat="capital" data-name="Port Vila" x="1514.3" y="493.8" text-anchor="end">Port Vila</text>
 <text class="capital-label" data-cat="capital" data-name="Apia" x="67.0" y="474.8">Apia</text>
-<text class="capital-label" data-cat="capital" data-name="Singapur" x="1245.8" y="400.7" text-anchor="end">Singapur</text>
+<text class="capital-label" data-cat="capital" data-name="Singapur" x="1251.8" y="400.7">Singapur</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Liubliana" x="858.9" y="182.1">Liubliana</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Bratislava" x="868.0" y="172.1">Bratislava</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Freetown" x="746.0" y="365.6">Freetown</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="San Marino" x="851.5" y="192.3">San Marino</text>
+<text class="capital-label" data-cat="capital" data-name="Freetown" x="746.0" y="359.6">Freetown</text>
+<text class="capital-label" data-cat="capital" data-name="San Marino" x="845.5" y="186.4" text-anchor="end">San Marino</text>
 <text class="capital-label" data-cat="capital" data-name="Dakar" x="728.2" y="335.0">Dakar</text>
 <text class="capital-label" data-cat="capital" data-name="Mogadiscio" x="999.0" y="396.9">Mogadiscio</text>
 <text class="capital-label" data-cat="capital" data-name="Paramaribo" x="565.0" y="378.5">Paramaribo</text>
 <text class="capital-label" data-cat="capital" data-name="Yuba" x="939.3" y="383.4">Yuba</text>
 <text class="capital-label" data-cat="capital" data-name="Santo Tomé" x="826.1" y="405.4" text-anchor="end">Santo Tomé</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="San Salvador" x="420.7" y="339.9">San Salvador</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Damasco" x="951.8" y="243.1">Damasco</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Mbabane" x="933.5" y="535.8">Mbabane</text>
+<text class="capital-label" data-cat="capital" data-name="San Salvador" x="414.7" y="345.9" text-anchor="end">San Salvador</text>
+<text class="capital-label" data-cat="capital" data-name="Damasco" x="951.8" y="237.2">Damasco</text>
+<text class="capital-label" data-cat="capital" data-name="Mbabane" x="933.5" y="541.8">Mbabane</text>
 <text class="capital-label" data-cat="capital" data-name="Yamena" x="867.6" y="347.8">Yamena</text>
 <text class="capital-label cap-hidden" data-cat="capital" data-name="Lomé" x="808.3" y="377.0">Lomé</text>
 <text class="capital-label" data-cat="capital" data-name="Bangkok" x="1233.8" y="339.7">Bangkok</text>
 <text class="capital-label" data-cat="capital" data-name="Dusambé" x="1078.9" y="218.4">Dusambé</text>
 <text class="capital-label" data-cat="capital" data-name="Dili" x="1343.9" y="448.9">Dili</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Asjabad" x="1037.9" y="221.4">Asjabad</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Túnez" x="844.2" y="227.0">Túnez</text>
+<text class="capital-label" data-cat="capital" data-name="Asjabad" x="1037.9" y="221.4">Asjabad</text>
+<text class="capital-label" data-cat="capital" data-name="Túnez" x="844.2" y="221.0">Túnez</text>
 <text class="capital-label" data-cat="capital" data-name="Nukualofa" x="60.6" y="510.5">Nukualofa</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Ankara" x="933.9" y="211.7">Ankara</text>
+<text class="capital-label" data-cat="capital" data-name="Ankara" x="933.9" y="211.7">Ankara</text>
 <text class="capital-label" data-cat="capital" data-name="Puerto España" x="538.5" y="354.9">Puerto España</text>
 <text class="capital-label" data-cat="capital" data-name="Funafuti" x="1568.9" y="448.7" text-anchor="end">Funafuti</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Dodoma" x="957.2" y="437.3">Dodoma</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Kiev" x="917.1" y="161.3">Kiev</text>
-<text class="capital-label" data-cat="capital" data-name="Kampala" x="937.8" y="405.5" text-anchor="end">Kampala</text>
+<text class="capital-label" data-cat="capital" data-name="Dodoma" x="957.2" y="437.3">Dodoma</text>
+<text class="capital-label" data-cat="capital" data-name="Kiev" x="917.1" y="161.3">Kiev</text>
+<text class="capital-label" data-cat="capital" data-name="Kampala" x="943.8" y="405.5">Kampala</text>
 <text class="capital-label" data-cat="capital" data-name="Londres" x="796.6" y="156.2" text-anchor="end">Londres</text>
 <text class="capital-label" data-cat="capital" data-name="Washington D. C." x="494.6" y="216.7">Washington D. C.</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Tokio" x="1370.8" y="232.4">Tokio</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Saná" x="992.1" y="331.9">Saná</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Pretoria" x="921.4" y="533.0">Pretoria</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Bloemfontein" x="912.1" y="549.5">Bloemfontein</text>
+<text class="capital-label" data-cat="capital" data-name="Tokio" x="1370.8" y="232.4">Tokio</text>
+<text class="capital-label" data-cat="capital" data-name="Saná" x="992.1" y="331.9">Saná</text>
+<text class="capital-label" data-cat="capital" data-name="Pretoria" x="921.4" y="527.1">Pretoria</text>
+<text class="capital-label" data-cat="capital" data-name="Bloemfontein" x="906.1" y="549.5" text-anchor="end">Bloemfontein</text>
 <text class="capital-label" data-cat="capital" data-name="Ciudad del Cabo" x="878.4" y="573.1">Ciudad del Cabo</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Lusaka" x="923.9" y="482.5">Lusaka</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Harare" x="935.3" y="494.2">Harare</text>
+<text class="capital-label" data-cat="capital" data-name="Lusaka" x="923.9" y="482.5">Lusaka</text>
+<text class="capital-label" data-cat="capital" data-name="Harare" x="935.3" y="494.2">Harare</text>
 <text class="capital-label" data-cat="capital" data-name="Belmopan" x="424.4" y="322.6">Belmopan</text>
-<text class="capital-label cap-hidden" data-cat="capital" data-name="Georgetown" x="552.2" y="373.7">Georgetown</text>
+<text class="capital-label" data-cat="capital" data-name="Georgetown" x="546.2" y="373.7" text-anchor="end">Georgetown</text>
 <text class="grat-label" x="272.6" y="701.0" text-anchor="middle">150°O</text>
 <text class="grat-label" x="378.1" y="701.0" text-anchor="middle">120°O</text>
 <text class="grat-label" x="483.5" y="701.0" text-anchor="middle">90°O</text>
