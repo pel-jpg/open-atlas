@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>El límite convergente — Fosa, subducción, volcán y cordillera · Atlas Abierto</title>
+<meta name="description" content="El límite convergente para ESO: fosa oceánica, placa que se hunde (subducción), foco del terremoto, volcán, cordillera, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<link rel="canonical" href="https://atlasabierto.org/geologia-limite-convergente.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="El límite convergente — Fosa, subducción, volcán y cordillera · Atlas Abierto">
+<meta property="og:description" content="El límite convergente para ESO: fosa oceánica, placa que se hunde (subducción), foco del terremoto, volcán, cordillera, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.">
+<meta property="og:url" content="https://atlasabierto.org/geologia-limite-convergente.html">
+<meta property="og:image" content="https://atlasabierto.org/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og-image.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{opacity:0.85;stroke:none;}
+  .mountain-zone{opacity:0.92;stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.82;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:190mm !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    body .map-frame{background:#fff !important;}
+    .map-frame svg{display:block; width:281mm; height:190mm; flex-shrink:0;}
+  }
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+.grat-label{fill:#22301F;font-size:8.5px;font-family:'IBM Plex Mono',monospace;opacity:0.6;}
+  .bg-country{fill:#D8D0BC;stroke:#B8AA8A;stroke-width:0.6;}
+  
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label,svg text.river-label2,svg text.lake-label,svg text.lake-label2,svg text.feature-label2,svg text.region-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .river,svg .river2{stroke:#1d6bb5;stroke-width:1.3;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg .river,svg .river2[data-name="Volga"],svg .river,svg .river2[data-name="Danubio"],svg .river,svg .river2[data-name="Dniéper"],svg .river,svg .river2[data-name="Rin"],svg .river,svg .river2[data-name="Don"],svg .river,svg .river2[data-name="Ural"],svg .river,svg .river2[data-name="Vístula"],svg .river,svg .river2[data-name="Elba"],svg .river,svg .river2[data-name="Loira"],svg .river,svg .river2[data-name="Ebro"],svg .river,svg .river2[data-name="Tajo"],svg .river,svg .river2[data-name="Po"],svg .river,svg .river2[data-name="Ródano"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label,svg text.river-label2{fill:#08365f;font-weight:600;font-style:italic;stroke:rgba(255,255,255,.55);}
+  svg .lake,svg .lake2{fill:#9fcbe9;stroke:#3f78a8;stroke-width:.8;}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.75);stroke-width:.8px;}
+  svg text.sea-label{fill:#10304f;paint-order:stroke;stroke:rgba(225,238,248,.35);stroke-width:1.1px;stroke-linejoin:round;opacity:1;}
+  svg .country,svg .bg-country{fill:transparent;stroke:none;}
+  svg .country:hover{fill:rgba(255,255,255,.16);}
+  svg text.biome-label{fill:#2d3a1c;}
+
+  .map-frame{background:#f7f3e8 !important;}
+  .map-frame svg{display:block;width:100%;height:auto;}
+  .layer-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .acts{margin-top:28px}
+  .acts li{margin-bottom:6px}
+  .src li{margin-bottom:6px;font-size:13.5px}
+  svg text[style*="stroke-width"]{stroke-width:1.1px !important;stroke-opacity:.4 !important;}
+  .map-frame{background:#F5EFE4 !important;}
+  .sub{fill:#7a6a58;font-size:30px;font-style:italic;font-family:'Fraunces',Georgia,serif}
+  .mudo .sub{display:none;}
+  .proc{fill:#2e2014;font-size:27px;font-weight:600;font-family:'Fraunces',Georgia,serif;paint-order:stroke;stroke:#fff;stroke-width:7px;stroke-linejoin:round;pointer-events:none}
+  .cap{fill:#7a6a58;font-size:40px;font-style:italic;font-family:'Fraunces',Georgia,serif;pointer-events:none;}
+  .olabel{fill:#2e2014;font-size:38px;font-weight:500;font-style:italic;font-family:'Fraunces',Georgia,serif;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}
+  .mudo .olabel,.mudo .leader{display:none;}
+  .organo{cursor:inherit;}
+  .leader{stroke:#7a6a58;stroke-width:1;fill:none;}.leader-dot{fill:#7a6a58;}
+  .mudo .leader-dot{display:none;}
+  .juego-on .leader-dot{display:none;}
+  .juego-on svg text.reveal.olabel{font-size:38px !important;}
+  .juego-on svg .leader-on.leader-dot{display:block !important;}
+  @media screen and (max-width:760px){.map-frame svg#mapa{width:100% !important;height:auto !important}.olabel{font-size:46px}}
+  @media screen and (min-width:761px){.map-frame svg#mapa{width:100% !important;height:auto !important;aspect-ratio:2520/1160;margin:0 auto;display:block}}
+  </style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"El límite convergente — Fosa, subducción, volcán y cordillera","description":"El límite convergente para ESO: fosa oceánica, placa que se hunde (subducción), foco del terremoto, volcán, cordillera, litosfera y astenosfera, en un bloque con corte. Con fichas, modo juego, versión muda y listo para imprimir.","url":"https://atlasabierto.org/geologia-limite-convergente.html","inLanguage":"es","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Secundaria Obligatoria","Bachillerato"],"audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geología","image":"https://atlasabierto.org/og-image.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Biología y Geología","item":"https://atlasabierto.org/biologia-geologia.html"},{"@type":"ListItem","position":3,"name":"El límite convergente — Fosa, subducción, volcán y cordillera","item":"https://atlasabierto.org/geologia-limite-convergente.html"}]}]</script>
+<style id="vistas-css">.vistas{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}.vistas a{padding:8px 14px;border:1.5px solid #a98c75;border-radius:999px;color:#5a4a38;text-decoration:none;font-size:15px;background:#fff}.vistas a:hover{background:#f3e8d6}.vistas a[aria-current="page"]{background:#3a2a15;color:#fff;border-color:#3a2a15}</style></head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="index.html">Explorar</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="biologia-geologia.html">Biología y Geología</a> / Los límites de las placas · Límite convergente</div>
+    <h1>Los límites de las placas tectónicas</h1>
+  </div>
+  <nav class="vistas" aria-label="Vistas de la lámina"><a href="geologia-limites-placas.html">Los tres a la vez</a><a href="geologia-limite-divergente.html">Límite divergente</a><a href="geologia-limite-convergente.html" aria-current="page">Límite convergente</a></nav>
+
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <p class="layer-hint">«Mudo» quita los nombres para que el alumnado los escriba. Pulsa cualquier estructura para ver su <strong>ficha</strong> con imagen ampliada y su función, o <strong>Jugar</strong> para localizar las partes señalándolas.</p>
+  </div>
+
+  <div class="map-frame">
+<svg id="mapa" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2520 1160" width="2520" height="1160" role="img" aria-label="Lámina: el límite convergente"><rect width="2520" height="1160" fill="#F5EFE4"/><defs><marker id="pf-placa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#1d1208"/></marker><marker id="pf-conv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M1 1 L9 5 L1 9 Z" fill="#c3170a"/></marker></defs><style>.flecha{stroke-width:5;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.flecha.placa{stroke:#1d1208;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)}.flecha.conv{stroke:#c3170a;stroke-width:6;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 3px #fff) drop-shadow(0 0 3px #fff)}</style><g id="dibujo"><rect x="20" y="20" width="2480" height="1120" rx="14" fill="#F8F2E7" stroke="#a98c75" stroke-width="2"/><text class="cap" x="1260" y="90" text-anchor="middle">El límite convergente: donde las placas chocan y una se hunde bajo la otra</text><image href="geologia/limite-convergente.webp" x="500" y="150" width="1500" height="890"/><path class="flecha placa" d="M970 400 L1100 400" fill="none" marker-end="url(#pf-placa)"/><path class="flecha placa" d="M1575 550 L1465 550" fill="none" marker-end="url(#pf-placa)"/><path class="flecha placa" d="M1190 795 L1350 865" fill="none" marker-end="url(#pf-placa)"/><g id="leyenda" pointer-events="none"><rect x="610" y="160" width="540" height="56" rx="10" fill="#fff" fill-opacity=".85" stroke="#a98c75" stroke-width="1.5"/><path class="flecha placa" d="M635 192 L725 192" marker-end="url(#pf-placa)"/><text class="sub" x="743" y="200" font-size="26">Movimiento de las placas</text></g><text class="sub" x="1260" y="1120" text-anchor="middle" font-size="22">Bloque con corte de un modelo ideal: no está a escala; el relieve y el grosor de la corteza están exagerados.</text></g><g id="hitzones" transform="translate(500,150)"><path class="organo" data-cat="ti-convergente" data-name="Astenosfera" d="M872 527 L857 545 L832 582 L825 616 L821 648 L1072 756 L1098 518 L888 518 L879 522 Z M395 477 L437 851 L1027 851 L1027 850 L686 709 L683 711 L670 728 L659 738 L655 740 L647 741 L638 738 L628 729 L624 640 L600 610 L582 588 L567 574 L553 564 L544 560 L520 556 L504 547 L468 524 L446 510 L428 500 L412 488 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Litosfera" d="M386 392 L395 476 L428 500 L446 509 L500 544 L520 555 L544 560 L560 568 L572 578 L587 594 L624 639 L620 530 L594 496 L574 471 L555 454 L540 444 L532 442 L512 438 L483 430 L441 413 L418 406 L404 399 Z M882 230 L881 230 L869 248 L846 273 L835 294 L832 293 L832 234 L832 234 L814 280 L800 322 L796 322 L756 462 L738 514 L720 552 L711 567 L698 582 L691 588 L686 590 L688 592 L772 628 L776 629 L786 628 L792 626 L802 618 L808 589 L818 550 L850 438 L862 390 L862 387 L842 382 L829 374 L824 368 L820 362 L818 358 L819 348 L825 338 L836 330 L856 322 L876 318 L880 280 Z M940 182 L932 182 L926 183 L917 188 L904 199 L901 275 L897 318 L923 322 L932 326 L942 331 L950 338 L954 343 L956 350 L956 358 L952 366 L946 372 L931 381 L910 388 L883 390 L870 440 L843 536 L832 579 L834 578 L852 550 L868 532 L878 522 L886 518 L1098 518 L1112 391 L1108 388 L1102 384 L1089 362 L1084 358 L1072 350 L1051 342 L1046 339 L1038 330 L1024 311 L1008 270 L992 250 L978 221 L956 195 L946 186 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Volcán" d="M902 0 L880 0 L872 24 L860 55 L852 66 L842 87 L824 112 L814 132 L800 168 L793 189 L791 192 L784 192 L784 194 L787 196 L788 197 L794 200 L797 200 L799 196 L802 194 L802 190 L809 182 L819 172 L828 168 L843 167 L843 170 L833 190 L819 225 L800 282 L786 287 L786 288 L782 289 L776 293 L767 302 L767 316 L769 317 L769 319 L770 319 L771 321 L796 321 L816 260 L834 215 L838 216 L836 289 L837 289 L849 269 L868 248 L879 232 L883 232 L881 280 L877 318 L856 322 L836 330 L826 338 L822 343 L819 350 L820 362 L824 368 L829 373 L842 381 L862 386 L863 390 L850 438 L822 537 L810 584 L800 638 L798 682 L819 682 L822 637 L830 586 L842 536 L870 440 L882 390 L884 389 L910 387 L931 380 L946 371 L952 366 L956 358 L956 350 L954 345 L950 338 L942 332 L932 326 L923 322 L896 318 L900 275 L903 199 L917 188 L928 182 L938 181 L946 185 L957 195 L975 216 L992 250 L998 257 L1008 266 L1018 284 L1020 284 L1030 151 L1022 135 L1023 127 L1022 120 L994 84 L981 70 L968 62 L946 58 L940 48 L924 26 L908 11 L902 2 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Placa que se hunde" d="M620 526 L628 729 L634 735 L644 740 L655 740 L662 736 L670 728 L684 710 L688 710 L1030 851 L1061 851 L1072 760 L1071 756 L821 650 L820 682 L798 682 L797 668 L799 640 L676 586 L664 578 L650 563 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Cordillera" d="M986 58 L975 64 L975 65 L981 69 L992 80 L1022 119 L1024 127 L1024 138 L1030 151 L1020 282 L1016 281 L1008 266 L1004 262 L1002 262 L1010 276 L1024 311 L1041 334 L1051 342 L1067 348 L1082 355 L1090 362 L1103 384 L1108 388 L1112 390 L1128 248 L1122 233 L1120 221 L1118 216 L1116 188 L1114 186 L1112 186 L1108 182 L1098 173 L1079 146 L1072 135 L1066 120 L1057 100 L1047 85 L1042 80 L1036 78 L1026 82 L1016 89 L1012 89 L1004 70 L998 62 L992 57 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Fosa oceánica" d="M628 192 L590 321 L742 321 L742 300 L744 299 L745 192 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Fondo oceánico" d="M553 192 L466 191 L378 321 L493 321 Z" fill="transparent"/><path class="organo" data-cat="ti-convergente" data-name="Foco del terremoto" d="M882 727 L877 734 L876 744 L878 751 L883 756 L894 759 L904 758 L912 756 L918 750 L920 745 L920 734 L917 728 L912 724 L904 722 L894 722 L888 724 Z" fill="transparent"/></g><g id="nombres"><polyline class="leader" points="560,906 1022,829" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1022" cy="829" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Astenosfera" x="550" y="918" text-anchor="end">Astenosfera</text><text class="sub" x="550" y="954" text-anchor="end" data-for="Astenosfera">manto que fluye</text><polyline class="leader" points="2030,566 1518,578" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1518" cy="578" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Litosfera" x="2040" y="578" text-anchor="start">Litosfera</text><text class="sub" x="2040" y="614" text-anchor="start" data-for="Litosfera">capa rígida en placas</text><polyline class="leader" points="560,502 964,425" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="964" cy="425" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Fondo oceánico" x="550" y="514" text-anchor="end">Fondo oceánico</text><text class="sub" x="550" y="550" text-anchor="end" data-for="Fondo oceánico">placa oceánica</text><polyline class="leader" points="560,394 1176,406" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1176" cy="406" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Fosa oceánica" x="550" y="406" text-anchor="end">Fosa oceánica</text><text class="sub" x="550" y="442" text-anchor="end" data-for="Fosa oceánica">surco donde se hunde la placa</text><polyline class="leader" points="560,798 1200,810" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1200" cy="810" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Placa que se hunde" x="550" y="810" text-anchor="end">Placa que se hunde</text><text class="sub" x="550" y="846" text-anchor="end" data-for="Placa que se hunde">subducción</text><polyline class="leader" points="2030,878 1397,890" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1397" cy="890" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Foco del terremoto" x="2040" y="890" text-anchor="start">Foco del terremoto</text><text class="sub" x="2040" y="926" text-anchor="start" data-for="Foco del terremoto">origen del seísmo</text><polyline class="leader" points="2030,288 1405,300" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1405" cy="300" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Volcán" x="2040" y="300" text-anchor="start">Volcán</text><text class="sub" x="2040" y="336" text-anchor="start" data-for="Volcán">arco volcánico</text><polyline class="leader" points="2030,396 1575,400" style="stroke:#3a2a15;stroke-width:2.2;filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 2px #fff)"/><circle class="leader-dot" style="stroke:#fff;stroke-width:3" cx="1575" cy="400" r="7"/><text class="olabel" data-cat="ti-convergente" data-name="Cordillera" x="2040" y="408" text-anchor="start">Cordillera</text><text class="sub" x="2040" y="444" text-anchor="start" data-for="Cordillera">montañas por el empuje</text></g></svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">GEOLOGÍA</span>
+      <span class="tag license">CC BY 4.0 — Dibujo original</span>
+      <span class="tag">Nivel: ESO · 1º y 4º</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este dibujo</h2>
+      <p>En un <strong>límite convergente</strong> dos placas se acercan y chocan. Si una es oceánica y la otra continental, la oceánica, más densa, se hunde bajo la continental: es la <strong>subducción</strong>. Este bloque con corte muestra una zona de subducción con <strong>8 partes</strong> señaladas.</p>
+      <h2>Cómo leerlo</h2>
+      <ul>
+        <li><strong>A la izquierda</strong>, la placa oceánica se acerca a la costa. En el borde, el fondo marino se dobla formando la <strong>fosa oceánica</strong>.</li>
+        <li><strong>Debajo</strong>, la <strong>placa que se hunde</strong> baja inclinada hacia el manto. En ella se producen los <strong>focos</strong> de los terremotos.</li>
+        <li><strong>A la derecha</strong>, el agua liberada por la placa que se hunde funde la roca del manto. El magma sube y sale por los <strong>volcanes</strong>, que forman un arco paralelo a la fosa. La presión levanta además la <strong>cordillera</strong>.</li>
+        <li><strong>La litosfera</strong> es rígida y la <strong>astenosfera</strong>, caliente, fluye despacio por debajo.</li>
+        <li><strong>Las flechas negras</strong> indican hacia dónde se mueven las placas.</li>
+        <li><strong>Cuando chocan dos continentes</strong> ninguno se hunde, porque son ligeros: la corteza se pliega y se levantan cordilleras como el Himalaya.</li>
+      </ul>
+      <h2>Actividades para clase</h2>
+      <ul class="acts">
+        <li>Con la versión <strong>Mudo</strong>, que el alumnado escriba el nombre de las 8 partes.</li>
+        <li>Pulsar <strong>Jugar</strong> y localizar las 8 partes.</li>
+        <li>Explicar por qué se hunde la placa oceánica y no la continental.</li>
+        <li>Explicar por qué hay volcanes y terremotos en este límite.</li>
+        <li>Comparar con el <a href="geologia-limite-divergente.html" style="color:#8a5a22">límite divergente</a>.</li>
+      </ul>
+      <h2>Fuente y licencia</h2><p>Lámina original de Atlas Abierto: imagen generada por ordenador a partir de un modelo sintético (no representa un lugar real). Licencia CC BY 4.0: puede copiarse y adaptarse citando la fuente.</p>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">GEOLOGÍA: EL RELIEVE Y LOS AGENTES GEOLÓGICOS</span></div>
+      <div class="info-row"><span class="info-label">Contenido</span><span class="info-val">10 estructuras</span></div>
+      <div class="info-row"><span class="info-label">Origen</span><span class="info-val">Dibujo original de Atlas Abierto</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar la fuente</span></div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+<script>
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('[data-layer]'));
+  function show(id,v){var e=document.getElementById(id);if(e)e.style.display=v?'':'none';}
+  var btns=[].slice.call(document.querySelectorAll('.preset-btns button'));
+  function setBtn(n){btns.forEach(function(b){b.classList.toggle('active',b.dataset.preset===n);});document.body.classList.toggle('mudo',n==='mudo');}
+  cbs.forEach(function(c){c.addEventListener('change',function(){show(c.dataset.layer,c.checked);if(c.dataset.layer==='nombres')setBtn(c.checked?'completo':'mudo');});});
+  btns.forEach(function(b){b.addEventListener('click',function(){var on=b.dataset.preset==='completo';cbs.forEach(function(c){if(c.dataset.layer==='nombres'){c.checked=on;show('nombres',on);}});setBtn(b.dataset.preset);});});
+})();
+</script>
+<script type="application/json" id="fichas-data">{"Astenosfera": {"grupo": "Estructura de la Tierra", "img": "ficha/geo-cv-astenosfera.webp?v=1", "txt": "Capa del manto superior, caliente y plástica, que fluye muy despacio. Sobre ella se desplazan las placas, y la placa que se hunde acaba fundiéndose en ella.", "dato": "Fluye a unos pocos centímetros al año, más o menos como crecen las uñas."}, "Litosfera": {"grupo": "Estructura de la Tierra", "img": "ficha/geo-cv-litosfera.webp?v=1", "txt": "Capa rígida y fría de la Tierra, formada por la corteza y la parte superior del manto. La litosfera continental es más gruesa y ligera que la oceánica, y por eso es la oceánica la que se hunde.", "dato": "Tiene unos 100 km de espesor medio."}, "Fondo oceánico": {"grupo": "Placa oceánica", "img": "ficha/geo-cv-fondo-oceanico.webp?v=1", "txt": "Superficie de la placa oceánica, una placa delgada y densa. Con el tiempo se enfría, se carga de sedimentos y pesa cada vez más, lo que facilita que se hunda cuando choca con otra placa.", "dato": "La corteza oceánica más antigua que existe tiene unos 180 millones de años; la continental es mucho más antigua."}, "Fosa oceánica": {"grupo": "Límite convergente", "img": "ficha/geo-cv-fosa-oceanica.webp?v=1", "txt": "Surco muy profundo del fondo marino, en el borde donde la placa oceánica se dobla y se hunde bajo la continental. Marca el comienzo de la subducción.", "dato": "La fosa de las Marianas llega a casi 11 000 m de profundidad, más que la altura del Everest."}, "Placa que se hunde": {"grupo": "Límite convergente", "img": "ficha/geo-cv-placa-que-se-hunde.webp?v=1", "txt": "Placa oceánica, fría y densa, que se mete bajo la placa continental y se hunde en el manto. Este proceso se llama subducción. Al bajar se calienta y libera agua, que ayuda a fundir la roca de encima.", "dato": "Una placa que se hunde acaba fundiéndose en el manto, así se «recicla» la corteza oceánica."}, "Foco del terremoto": {"grupo": "Límite convergente", "img": "ficha/geo-cv-foco-del-terremoto.webp?v=1", "txt": "Punto del interior de la Tierra donde se origina un terremoto. En las zonas de subducción los focos se alinean sobre la placa que se hunde, y son más profundos cuanto más lejos de la fosa.", "dato": "El punto de la superficie justo encima del foco se llama epicentro."}, "Volcán": {"grupo": "Límite convergente", "img": "ficha/geo-cv-volcan.webp?v=1", "txt": "El agua que libera la placa que se hunde hace que la roca del manto se funda. El magma sube, se acumula en una cámara y sale por el volcán. Forma una fila de volcanes paralela a la fosa: el arco volcánico.", "dato": "El Cinturón de Fuego del Pacífico reúne la mayoría de los volcanes activos del planeta."}, "Cordillera": {"grupo": "Límite convergente", "img": "ficha/geo-cv-cordillera.webp?v=1", "txt": "Cadena de montañas que se levanta en el borde de la placa que no se hunde. Se forma por el empuje de la placa que se hunde, que pliega y levanta la corteza, y por el magma que se acumula. Si chocan dos continentes, ninguno se hunde y se levantan cordilleras aún mayores, como el Himalaya.", "dato": "Los Andes son el ejemplo de cordillera junto a una zona de subducción."}}</script>
+<script src="zoom.js?v=5" defer></script>
+<script src="ficha.js?v=4" defer></script>
+<script src="juego.js?v=20261213b" defer></script>
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="impresion.js" defer></script>
+</body></html>
