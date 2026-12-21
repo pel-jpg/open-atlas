@@ -152,7 +152,7 @@
     {id:'g-adn',t:'El ADN y la herencia',cats:['ti-adn']},
     {id:'g-sang',t:'La sangre y la inmunidad',cats:['ti-sang']},
     {id:'g-eco',t:'Los ecosistemas',cats:['ti-eco']},
-    {id:'g-coord',t:'Paralelos, meridianos y zonas climáticas',cats:['ti-coord']},
+    {id:'g-coord',t:'Paralelos, meridianos y zonas de la Tierra',cats:['ti-coord']},
     {id:'g-vista',t:'Vista: el ojo',cats:['se-vista']},
     {id:'g-oido',t:'Oído',cats:['se-oido']},
     {id:'g-olfato',t:'Olfato: la nariz',cats:['se-olfato']},
