@@ -22,6 +22,7 @@
     capccaa:{pl:'capitales autonómicas',q:function(n){return n;},kind:'point'},
     estado:{pl:'entidades federativas',q:function(n){return (n==='Estado de México'?'el ':(n==='Ciudad de México'?'la ':''))+n;},kind:'fill'},
     capestado:{pl:'capitales',q:function(n){return n==='Ciudad de México'?'la Ciudad de México':({'Aguascalientes':1,'Campeche':1,'Chihuahua':1,'Colima':1,'Durango':1,'Guanajuato':1,'Oaxaca':1,'Puebla':1,'Querétaro':1,'San Luis Potosí':1,'Tlaxcala':1,'Zacatecas':1})[n]?'la ciudad de '+n:n;},kind:'point'},
+    bioma:{pl:'regiones naturales',q:function(n){return 'la zona de '+n.toLowerCase();},kind:'fill'},
     clima:{pl:'climas',q:function(n){return 'el clima '+n.toLowerCase();},kind:'fill'},
     prov:{pl:'provincias',q:function(n){return n;},kind:'fill'},
     capprov:{pl:'capitales de provincia',q:function(n){return n;},kind:'point'},
@@ -103,7 +104,7 @@
     'n-nervios':{pl:'médula espinal y nervios',q:function(n){return ART[n]||n;},kind:'fill'},
     sea:{pl:'mares y océanos',q:function(n){return n;},kind:'box',tol:[30,70,120]}
   };
-  var ORDER=['clima','vertiente','ti-placas','ti-divergente','ti-convergente','ti-transformante','ti-margen-pasivo','ti-rocas','ti-capas','ti-lito','ti-rio','ti-glaciar','ti-costa','ti-viento','ti-granitico','ti-estructural','ti-clima-mundo','ti-aguas','ti-solar','ti-est','ti-luna','ti-coord','ti-star','ti-cel','ti-cev','ti-clas','ti-clan','ti-clpl','ti-fot','ti-mit','ti-mei','ti-adn','ti-sang','ti-eco','river','lake','country','capital','ccaa','capccaa','estado','capestado','prov','capprov','peak','mountain','plain','region','feature','cape','gulf','strait','island','peninsula','sea','plate','volcano','tect','quake','d-boca','d-tubo','d-gland','d-grueso','r-vias','r-pulm','c-central','c-vasos','u-organos','u-rinon','n-encefalo','n-nervios','e-axial','e-apend','k-neuro','k-cara','m-mano','m-pie','ms-tronco','ms-sup','ms-inf','en-cuello','en-tronco','rp-masc','rp-fem','se-vista','se-oido','se-olfato','se-gusto','se-tacto'];
+  var ORDER=['clima','bioma','vertiente','ti-placas','ti-divergente','ti-convergente','ti-transformante','ti-margen-pasivo','ti-rocas','ti-capas','ti-lito','ti-rio','ti-glaciar','ti-costa','ti-viento','ti-granitico','ti-estructural','ti-clima-mundo','ti-aguas','ti-solar','ti-est','ti-luna','ti-coord','ti-star','ti-cel','ti-cev','ti-clas','ti-clan','ti-clpl','ti-fot','ti-mit','ti-mei','ti-adn','ti-sang','ti-eco','river','lake','country','capital','ccaa','capccaa','estado','capestado','prov','capprov','peak','mountain','plain','region','feature','cape','gulf','strait','island','peninsula','sea','plate','volcano','tect','quake','d-boca','d-tubo','d-gland','d-grueso','r-vias','r-pulm','c-central','c-vasos','u-organos','u-rinon','n-encefalo','n-nervios','e-axial','e-apend','k-neuro','k-cara','m-mano','m-pie','ms-tronco','ms-sup','ms-inf','en-cuello','en-tronco','rp-masc','rp-fem','se-vista','se-oido','se-olfato','se-gusto','se-tacto'];
   var SHAPE={path:1,circle:1,polygon:1,polyline:1,ellipse:1,rect:1};
   /* grupos de preguntas; «mix» = categorías que también se pueden preguntar todas juntas */
   var GROUPS=[
@@ -111,6 +112,7 @@
     {id:'g-relieve',t:'Relieve',cats:['peak','mountain','plain','region'],mix:['peak','mountain','plain'],mixl:'Todo el relieve'},
     {id:'g-costa',t:'Accidentes costeros',cats:['feature','cape','gulf','strait','island','peninsula'],mix:['feature','cape','gulf','strait','island','peninsula'],mixl:'Todos los accidentes costeros'},
     {id:'g-clima',t:'Climas',cats:['clima']},
+    {id:'g-bioma',t:'Regiones naturales',cats:['bioma']},
     {id:'g-politico',t:'Político',cats:['country','capital','ccaa','capccaa','estado','capestado','prov','capprov']},
     {id:'g-geo',t:'Geológico',cats:['plate','volcano','tect','quake']},
     {id:'g-cuerpo',t:'Aparato digestivo',cats:['d-boca','d-tubo','d-gland','d-grueso'],mix:['d-boca','d-tubo','d-gland','d-grueso'],mixl:'Todo el aparato digestivo'},
