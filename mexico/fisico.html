@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>México — Físico · Atlas Abierto</title>
+<meta name="description" content="México — Físico. Mapa escolar gratuito de relieve, cordilleras, volcanes, ríos, lagos y costas de México, personalizable y listo para imprimir en A4. Licencia CC BY 4.0.">
+<link rel="alternate" hreflang="es-MX" href="https://atlasabierto.org/mexico/fisico.html">
+<link rel="canonical" href="https://atlasabierto.org/mexico/fisico.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Abierto">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="México — Físico · Atlas Abierto">
+<meta property="og:description" content="México — Físico. Mapa escolar gratuito de relieve, cordilleras, volcanes, ríos, lagos y costas de México, personalizable y listo para imprimir en A4. Licencia CC BY 4.0.">
+<meta property="og:url" content="https://atlasabierto.org/mexico/fisico.html">
+<meta property="og:image" content="https://atlasabierto.org/og/mexico-fisico.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://atlasabierto.org/og/mexico-fisico.jpg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --paper:#ECE4D2; --paper-2:#E2D8C0; --ink:#22301F; --ink-soft:#4B5A45;
+    --water:#3E6180; --gold:#B8862B;
+    --line:rgba(34,48,31,0.18); --line-strong:rgba(34,48,31,0.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
+  .wrap{max-width:1700px;margin:0 auto;padding:0 32px;}
+  .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:9px 16px;border-radius:2px;cursor:pointer;}
+  .print-btn:hover{background:#3a4d34;}
+  header{border-bottom:1px solid var(--line-strong);padding:18px 32px;display:flex;align-items:center;justify-content:space-between;}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1.5px;color:var(--ink-soft);text-transform:uppercase;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .plate-head{padding:40px 0 20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  h1{font-family:'Fraunces',serif;font-weight:600;font-size:38px;}
+  .meta-row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap;align-items:center;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
+  .siblings{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap;}
+  .siblings a{font-size:12px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 10px;border-radius:2px;}
+  .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+
+  .land-base{fill:#a8c070;stroke:none;}
+  .hill-zone{stroke:none;}
+  .mountain-zone{stroke:none;}
+  .peak-halo{fill:#8b3a2e;opacity:0.55;}
+  .peak-tri2{fill:#3a1c14;}
+  .peak-label2{fill:#2a1810;font-size:11px;font-weight:700;font-family:'IBM Plex Sans',sans-serif;}
+  .leader2{stroke:#3a2a15;stroke-width:0.6;stroke-dasharray:1.5,1.5;opacity:0.75;}
+  .river2{fill:none;stroke:#2f5d7a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;}
+  .river-label2{fill:#12283a;font-size:11.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake2{fill:#3E6180;stroke:#1c3346;stroke-width:0.6;}
+  .lake-label2{fill:#12283a;font-size:10.5px;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .range-label2{fill:#3a2a15;font-size:15px;font-weight:700;letter-spacing:2px;font-family:'IBM Plex Sans',sans-serif;}
+  .region-label{fill:#33421f;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:1;}
+  .sea-label2{fill:#d7e4ee;font-weight:600;letter-spacing:1.5px;text-anchor:middle;font-family:'IBM Plex Sans',sans-serif;opacity:0.9;}
+  .ref-line{stroke:#22301F;stroke-width:0.8;stroke-dasharray:5,4;opacity:0.55;}
+  .ref-line-label{fill:#22301F;font-size:9.5px;font-family:'IBM Plex Mono',monospace;opacity:0.7;}
+  .scale-bar line{stroke:#1f2a1b;stroke-width:1.4;}
+  .scale-bar text{fill:#1f2a1b;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+  .legend-bg{fill:var(--paper);opacity:0.92;stroke:var(--ink);stroke-width:1;}
+  .legend-title{fill:var(--ink);font-size:10.5px;font-weight:700;letter-spacing:1px;font-family:'IBM Plex Mono',monospace;}
+  .legend-text{fill:var(--ink);font-size:10.5px;font-family:'IBM Plex Sans',sans-serif;}
+
+  .details{display:grid;grid-template-columns:1.3fr 0.7fr;gap:40px;padding:20px 0 60px;}
+  .details h2{font-family:'Fraunces',serif;font-size:20px;margin-bottom:10px;}
+  .details p{font-size:14.5px;line-height:1.65;color:var(--ink-soft);margin-bottom:14px;}
+  .details ul{font-size:14px;line-height:1.8;color:var(--ink-soft);padding-left:18px;}
+  aside{border-left:1px solid var(--line-strong);padding-left:28px;}
+  .info-row{margin-bottom:16px;}
+  .info-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:4px;}
+  .info-val{font-size:14px;}
+  .callout{font-size:12.5px;color:var(--ink-soft);line-height:1.6;background:var(--paper-2);padding:12px 14px;border-radius:2px;margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:28px 0;}
+  footer p{font-size:12.5px;color:var(--ink-soft);}
+  @media (max-width:880px){.details{grid-template-columns:1fr;} aside{border-left:none;border-top:1px solid var(--line-strong);padding-left:0;padding-top:20px;}}
+  @media print{
+    @page{ size: 297mm 210mm; margin: 8mm; }
+    html, body{background:#fff; margin:0 !important; padding:0 !important; width:281mm; height:194mm;}
+    header, .breadcrumb, .meta-row, .siblings, .details, footer, .print-btn, .plate-head, .custom-panel{display:none !important;}
+    .wrap{max-width:none;padding:0;margin:0;width:281mm;}
+    .map-frame{margin:0 !important;border:none !important;padding:0 !important;
+      width:281mm !important; height:194mm !important; align-items:center !important; display:flex !important;
+      align-items:center; justify-content:center;}
+    .map-frame svg{display:block; width:269.4mm; height:179.0mm; flex-shrink:0;}
+  }
+
+  .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
+  .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
+  .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
+  .preset-btns{display:flex;gap:8px;}
+  .preset-btns button{font-family:'IBM Plex Mono',monospace;font-size:11.5px;background:transparent;border:1px solid var(--line-strong);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer;}
+  .preset-btns button.active{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .cat-toggles{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .cat-toggles label{font-size:13px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+  .advanced-block{margin-top:14px;}
+  .advanced-block summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-soft);padding:4px 0;}
+  .advanced-groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;margin-top:12px;max-height:340px;overflow-y:auto;}
+  .advanced-group h4{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:8px;}
+  .item-row{display:block;font-size:12.5px;padding:2px 0;cursor:pointer;}
+  .item-row input{margin-right:6px;}
+
+  .river{fill:none;stroke:#2f5d7a;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;}
+  .lake{fill:#3E6180;stroke:#24455e;stroke-width:0.5;}
+  .river-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  .lake-label{fill:#0f2233;font-style:italic;font-family:'IBM Plex Sans',sans-serif;}
+  /* impresión: conservar el azul del mar y rotular los mares en negro */
+  @media print{
+    *{-webkit-print-color-adjust:exact !important;print-color-adjust:exact !important;}
+    .map-frame{background:var(--water,#3E6180) !important;}
+    .sea-label,.sea-label2{fill:#000 !important;opacity:1 !important;}
+  }
+  /* personalización: categorías como chips con lista desplegable propia */
+  .cat-hint{font-size:12.5px;color:var(--ink-soft);margin:0 0 10px;}
+  .cat-toggles.enhanced{gap:10px;}
+  .cat-fam{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);align-self:center;}
+  .cat-famgroup{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-right:12px;}
+  .cat-chip{display:inline-flex;align-items:stretch;border:1px solid var(--line-strong);border-radius:999px;background:var(--paper);overflow:hidden;}
+  .cat-chip label{padding:6px 10px 6px 12px;font-size:13px;}
+  .cat-chip.open{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink);}
+  .cat-more{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 12px 0 10px;border-left:1px solid var(--line-strong);font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-soft);background:var(--paper-2);}
+  .cat-more:hover,.cat-chip.open .cat-more{background:var(--ink);color:var(--paper);}
+  .cat-more:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .cat-more .car{transition:transform .15s;}
+  .cat-chip.open .car{transform:rotate(180deg);}
+  .cat-lists{margin-top:12px;}
+  .cat-list{background:var(--paper);border:1px solid var(--line-strong);border-radius:3px;padding:12px 16px;}
+  .cat-list-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);}
+  .cat-list-head button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:0 18px;max-height:260px;overflow-y:auto;}
+  .cat-chip.nomaster .cat-more{border-left:0;padding:6px 12px;font-size:13px;font-family:inherit;color:var(--ink);}
+  .cat-chip.nomaster .cat-more:hover,.cat-chip.nomaster.open .cat-more{color:var(--paper);}
+  .cat-chip.nomaster .cat-name{font-weight:500;}
+  .cat-chip.nomaster .cat-more span:nth-child(2){font-family:'IBM Plex Mono',monospace;font-size:11.5px;opacity:.75;}
+
+  /* modo mudo: oculta los nombres sin tocar la selección de elementos */
+  body.mudo svg text{display:none !important;}
+  body.mudo svg .leader2,body.mudo svg .leader{display:none !important;}
+  body.mudo svg .legend-block text,body.mudo svg .scale-bar text{display:inline !important;}
+  .custom-panel-head{flex-wrap:wrap;gap:8px 12px;}
+  .cat-list-acts{display:inline-flex;gap:14px;align-items:center;}
+  .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
+  .cat-list-acts button:hover{color:var(--ink);}
+  .preset-btns [hidden]{display:none !important;}
+  /*mf-block*/ .map-frame svg{display:block;}
+
+  /* --- rotulos sobre relieve hipsometrico --- */
+  svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.region-label2,svg text.river-label,svg text.river-label2,svg text.feature-label2,svg text.lake-label2{paint-order:stroke;stroke:rgba(255,255,255,.62);stroke-width:2.4px;stroke-linejoin:round;}
+  svg text.sea-label2{fill:#12335a;paint-order:stroke;stroke:rgba(225,238,248,.55);stroke-width:2.4px;stroke-linejoin:round;opacity:1;}
+  svg path.river{stroke:#1d6bb5;stroke-width:1.15;filter:drop-shadow(0 0 1.1px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.9));}
+  svg path.river[data-name="Bravo"],svg path.river[data-name="Lerma"],svg path.river[data-name="Balsas"],svg path.river[data-name="Grijalva"],svg path.river[data-name="Usumacinta"],svg path.river[data-name="Colorado"]{stroke:#0f5aa8;stroke-width:2.1;}
+  svg text.river-label{fill:#08365f;font-weight:600;stroke:rgba(255,255,255,.78);}
+  .peak-tri2{fill:#2a1810;stroke:rgba(255,255,255,.7);stroke-width:.8px;}
+  svg text[style*="stroke-width"]{stroke-width:1.5px !important;stroke-opacity:.5 !important;}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="icono4-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="icono4-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png?v=3">
+<link rel="shortcut icon" href="icono4.ico">
+<link rel="apple-touch-icon" href="icono-apple.png?v=3">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":["LearningResource","CreativeWork"],"name":"México — Físico","description":"México — Físico. Mapa escolar gratuito de relieve, cordilleras, volcanes, ríos, lagos y costas de México, personalizable y listo para imprimir en A4. Licencia CC BY 4.0.","url":"https://atlasabierto.org/mexico/fisico.html","inLanguage":"es-MX","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","learningResourceType":"Mapa","educationalLevel":["Educación Primaria","Educación Secundaria"],"spatialCoverage":"México","audience":{"@type":"EducationalAudience","educationalRole":"student"},"about":"Geografía","image":"https://atlasabierto.org/og/mexico-fisico.jpg","publisher":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"creator":{"@type":"Organization","name":"Atlas Abierto","url":"https://atlasabierto.org/","logo":"https://atlasabierto.org/icon-192.png"},"isPartOf":{"@type":"WebSite","name":"Atlas Abierto","url":"https://atlasabierto.org/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Atlas Abierto","item":"https://atlasabierto.org/"},{"@type":"ListItem","position":2,"name":"Geografía","item":"https://atlasabierto.org/geografia.html"},{"@type":"ListItem","position":3,"name":"México","item":"https://atlasabierto.org/mexico/"},{"@type":"ListItem","position":4,"name":"México — Físico","item":"https://atlasabierto.org/mexico/fisico.html"}]}]</script>
+<style id="nav-movil">@media(max-width:820px){header{flex-wrap:wrap;gap:8px;padding:14px 16px}nav{display:flex;flex-wrap:wrap;gap:4px 14px}nav a{margin-left:0}}</style>
+<style id="nav-sep">nav a[href="ayuda.html"]{margin-left:18px;padding-left:18px;border-left:1px solid var(--line,#c9bfa8)}nav a[href="ayuda.html"],nav a[href="licencias.html"]{opacity:.62}nav a[href="ayuda.html"]:hover,nav a[href="licencias.html"]:hover{opacity:1}@media(max-width:820px){nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:6px 16px}nav a[href="ayuda.html"]{margin-left:0;padding-left:0;border-left:0;grid-column:1}nav a[href="licencias.html"]{grid-column:2}}</style>
+</head>
+<body>
+<header>
+  <div class="brand"><a href="index.html" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
+  <nav><a href="geografia.html">Geografía</a><a href="historia.html">Historia</a><a href="biologia.html">Biología</a><a href="geologia.html">Geología</a><a href="ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav>
+</header>
+<div class="wrap">
+  <div class="plate-head">
+    <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="geografia.html">Geografía</a> / <a href="mexico/">México</a> / Físico</div>
+    <h1>México — Físico</h1>
+    <div class="siblings">
+      <span style="font-size:12px;color:var(--ink-soft);align-self:center;">Mapas de México:</span>
+      <a href="mexico/politico.html">Político</a>
+      <a class="current" href="mexico/fisico.html">Físico</a>
+    </div>
+  </div>
+  
+    
+  <div class="custom-panel" id="customPanel">
+    <div class="custom-panel-head">
+      <span class="custom-panel-title">Personaliza este mapa</span>
+      <div class="preset-btns">
+        <button data-preset="mudo">Mudo</button>
+        <button data-preset="estandar" hidden>Estándar</button>
+        <button data-preset="completo" class="active">Completo</button>
+      </div>
+    </div>
+    <div class="cat-toggles">
+      <span class="cat-famgroup">
+        <span class="cat-fam">Relieve</span>
+        <label><input type="checkbox" data-cat-master="mountain" checked> Cordilleras</label>
+        <label><input type="checkbox" data-cat-master="peak" checked> Picos</label>
+        <label><input type="checkbox" data-cat-master="plain" checked> Llanuras, mesetas y depresiones</label>
+      </span>
+      <span class="cat-famgroup">
+        <span class="cat-fam">Hidrografía</span>
+        <label><input type="checkbox" data-cat-master="river" checked> Ríos</label>
+        <label><input type="checkbox" data-cat-master="lake" checked> Lagos</label>
+      </span>
+      <span class="cat-famgroup">
+        <span class="cat-fam">Accidentes costeros</span>
+        <label><input type="checkbox" data-cat-master="feature" checked> Cabos, golfos y estrechos</label>
+        <label><input type="checkbox" data-cat-master="island" checked> Islas</label>
+        <label><input type="checkbox" data-cat-master="peninsula" checked> Penínsulas</label>
+      </span>
+    </div>
+    <details class="advanced-block">
+      <summary>Elegir ríos, lagos, cordilleras, picos, accidentes costeros, islas y penínsulas uno a uno →</summary>
+      <div class="advanced-groups">
+        <div class="advanced-group">
+          <h4>Ríos (15)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Balsas" checked> Balsas</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Bravo" checked> Bravo</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Coatzacoalcos" checked> Coatzacoalcos</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Colorado" checked> Colorado</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Conchos" checked> Conchos</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Fuerte" checked> Fuerte</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Grijalva" checked> Grijalva</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Lerma" checked> Lerma</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Moctezuma" checked> Moctezuma</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Papaloapan" checked> Papaloapan</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Pánuco" checked> Pánuco</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Santiago" checked> Santiago</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Soto la Marina" checked> Soto la Marina</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Usumacinta" checked> Usumacinta</label>
+<label class="item-row"><input type="checkbox" data-item-cat="river" data-item-name="Yaqui" checked> Yaqui</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Lagos (3)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="lake" data-item-name="Chapala" checked> Chapala</label>
+<label class="item-row"><input type="checkbox" data-item-cat="lake" data-item-name="Cuitzeo" checked> Cuitzeo</label>
+<label class="item-row"><input type="checkbox" data-item-cat="lake" data-item-name="Pátzcuaro" checked> Pátzcuaro</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Cordilleras (6)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="mountain" data-item-name="Sierra Madre Occidental" checked> Sierra Madre Occidental</label>
+<label class="item-row"><input type="checkbox" data-item-cat="mountain" data-item-name="Sierra Madre Oriental" checked> Sierra Madre Oriental</label>
+<label class="item-row"><input type="checkbox" data-item-cat="mountain" data-item-name="Sierra Madre del Sur" checked> Sierra Madre del Sur</label>
+<label class="item-row"><input type="checkbox" data-item-cat="mountain" data-item-name="Eje Neovolcánico" checked> Eje Neovolcánico</label>
+<label class="item-row"><input type="checkbox" data-item-cat="mountain" data-item-name="Sierra Madre de Chiapas" checked> Sierra Madre de Chiapas</label>
+<label class="item-row"><input type="checkbox" data-item-cat="mountain" data-item-name="Sierras de Baja California" checked> Sierras de Baja California</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Llanuras, mesetas y depresiones (7)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="ALTIPLANO MEXICANO" checked> Altiplano Mexicano</label>
+<label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="LLANURA COSTERA DEL GOLFO" checked> Llanura Costera del Golfo</label>
+<label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="LLANURA COSTERA DEL PACÍFICO" checked> Llanura Costera del Pacífico</label>
+<label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="DESIERTO DE SONORA" checked> Desierto de Sonora</label>
+<label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="DESIERTO DE CHIHUAHUA" checked> Desierto de Chihuahua</label>
+<label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="DEPRESIÓN DEL BALSAS" checked> Depresión del Balsas</label>
+<label class="item-row"><input type="checkbox" data-item-cat="plain" data-item-name="LLANURA YUCATECA" checked> Llanura Yucateca</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Picos (12)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Citlaltépetl (Pico de Orizaba)" checked> Citlaltépetl (Pico de Orizaba)</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Popocatépetl" checked> Popocatépetl</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Iztaccíhuatl" checked> Iztaccíhuatl</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Nevado de Toluca" checked> Nevado de Toluca</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="La Malinche" checked> La Malinche</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Cofre de Perote" checked> Cofre de Perote</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Nevado de Colima" checked> Nevado de Colima</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Tancítaro" checked> Tancítaro</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Tacaná" checked> Tacaná</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Cerro Mohinora" checked> Cerro Mohinora</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Picacho del Diablo" checked> Picacho del Diablo</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peak" data-item-name="Cerro El Potosí" checked> Cerro El Potosí</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Accidentes costeros (11)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Cabo San Lucas" checked> Cabo San Lucas</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Cabo Corrientes" checked> Cabo Corrientes</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Punta Eugenia" checked> Punta Eugenia</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Cabo Catoche" checked> Cabo Catoche</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Istmo de Tehuantepec" checked> Istmo de Tehuantepec</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Golfo de Tehuantepec" checked> Golfo de Tehuantepec</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Bahía de Campeche" checked> Bahía de Campeche</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Laguna de Términos" checked> Laguna de Términos</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Laguna Madre" checked> Laguna Madre</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Canal de Yucatán" checked> Canal de Yucatán</label>
+<label class="item-row"><input type="checkbox" data-item-cat="feature" data-item-name="Bahía de Banderas" checked> Bahía de Banderas</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Islas (9)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla Cozumel" checked> Isla Cozumel</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla Mujeres" checked> Isla Mujeres</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla de Cedros" checked> Isla de Cedros</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla Ángel de la Guarda" checked> Isla Ángel de la Guarda</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla Tiburón" checked> Isla Tiburón</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Islas Marías" checked> Islas Marías</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla Guadalupe" checked> Isla Guadalupe</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla Socorro" checked> Isla Socorro</label>
+<label class="item-row"><input type="checkbox" data-item-cat="island" data-item-name="Isla del Carmen" checked> Isla del Carmen</label>
+        </div>
+        <div class="advanced-group">
+          <h4>Penínsulas (2)</h4>
+          <label class="item-row"><input type="checkbox" data-item-cat="peninsula" data-item-name="Península de Baja California" checked> Península de Baja California</label>
+<label class="item-row"><input type="checkbox" data-item-cat="peninsula" data-item-name="Península de Yucatán" checked> Península de Yucatán</label>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="map-frame">
+    <svg viewBox="0 0 1400 930" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Mapa físico de México: relieve, cordilleras, volcanes, ríos, lagos y costas">
+<defs><path id="spineM0" d="M 416.9,134.6 L 460.3,253.0 L 514.4,357.0 L 570.8,451.0 L 620.5,535.1" fill="none"/><path id="spineM1" d="M 735.6,341.5 L 777.9,405.9 L 808.6,479.4 L 822.9,557.7 L 859.1,626.3" fill="none"/><path id="spineM2" d="M 609.4,696.9 L 706.4,744.0 L 817.9,766.2 L 921.2,786.8" fill="none"/><path id="spineM3" d="M 574.8,665.2 L 706.4,666.6 L 816.1,664.2 L 908.2,662.0" fill="none"/><path id="spineM4" d="M 1042.3,790.9 L 1098.3,825.1 L 1145.5,854.7" fill="none"/><path id="spineM5" d="M 132.2,33.3 L 156.7,110.9 L 199.9,217.7" fill="none"/></defs>
+<image href="mexico/fisico-relieve.jpg" x="0" y="0" width="1400" height="930" preserveAspectRatio="none"/>
+<path class="lake2" data-cat="lake" data-name="Chapala" d="M 673.4,637.4 L 675.9,637.1 L 676.5,637.5 L 676.3,638.3 L 675.7,639.2 L 675.2,639.7 L 674.8,639.8 L 673.7,640.0 L 672.2,640.5 L 671.7,640.6 L 671.8,640.9 L 671.4,641.4 L 670.9,641.7 L 670.7,641.4 L 670.5,641.4 L 670.2,641.0 L 669.8,640.3 L 668.1,639.1 L 666.5,638.8 L 662.6,638.6 L 660.8,637.7 L 659.8,637.4 L 659.3,638.2 L 658.9,638.5 L 656.9,638.6 L 654.7,638.5 L 646.6,635.8 L 645.7,635.7 L 645.3,635.6 L 644.8,635.3 L 644.3,634.9 L 644.1,634.5 L 644.3,634.1 L 644.7,633.9 L 647.2,633.3 L 649.2,633.1 L 653.4,633.2 L 654.7,633.5 L 655.1,633.5 L 655.4,633.3 L 656.0,632.7 L 656.2,632.6 L 656.9,632.4 L 659.4,631.3 L 661.2,631.0 L 667.1,631.4 L 669.4,632.2 L 670.1,632.7 L 671.4,632.2 L 672.4,632.3 L 673.2,632.7 L 674.2,633.5 L 674.7,634.6 L 674.3,635.5 L 672.5,637.4 L 673.4,637.4 Z"/>
+<path class="lake2" data-cat="lake" data-name="Cuitzeo" d="M 754.5,648.7 L 755.0,649.0 L 755.6,649.2 L 756.2,649.5 L 756.6,649.9 L 756.7,650.4 L 756.6,650.8 L 755.3,651.0 L 753.6,651.6 L 753.0,651.8 L 752.5,651.7 L 751.9,651.5 L 751.6,651.2 L 751.6,650.3 L 751.3,649.9 L 750.7,649.5 L 749.6,648.9 L 749.1,648.6 L 748.6,648.9 L 748.3,649.5 L 748.1,650.6 L 747.8,651.1 L 747.3,651.3 L 746.7,651.4 L 746.2,651.4 L 745.7,651.4 L 745.2,651.2 L 744.5,650.7 L 744.1,650.6 L 743.6,650.8 L 742.7,651.5 L 742.2,651.8 L 741.6,651.8 L 741.1,651.7 L 739.9,651.3 L 739.3,651.2 L 737.1,651.2 L 736.5,651.1 L 736.0,650.6 L 736.3,649.9 L 737.1,648.8 L 737.5,648.3 L 738.0,647.9 L 738.4,647.9 L 738.8,648.0 L 739.2,648.3 L 739.6,648.5 L 740.2,648.6 L 743.7,648.6 L 744.9,648.8 L 745.5,648.8 L 746.1,648.8 L 746.8,648.7 L 747.4,648.4 L 747.2,648.0 L 746.2,647.4 L 745.7,647.0 L 745.4,646.7 L 745.2,646.2 L 745.4,645.9 L 745.7,645.7 L 746.2,645.6 L 746.6,645.8 L 747.1,646.1 L 748.2,646.4 L 749.0,647.0 L 749.5,647.1 L 749.9,647.4 L 750.7,648.4 L 751.3,648.5 L 751.9,648.4 L 753.0,648.6 L 754.0,648.6 L 754.5,648.7 Z"/>
+<path class="lake2" data-cat="lake" data-name="Pátzcuaro" d="M 722.4,662.9 L 723.0,662.6 L 723.5,662.1 L 724.1,661.8 L 724.9,662.0 L 725.5,662.3 L 725.8,662.9 L 725.3,663.3 L 724.7,663.5 L 723.9,663.6 L 723.2,663.8 L 722.8,664.1 L 722.7,664.6 L 722.6,665.2 L 722.5,665.9 L 722.5,666.5 L 722.9,666.9 L 723.3,667.1 L 723.5,667.5 L 723.2,667.9 L 722.6,668.0 L 721.6,668.3 L 721.2,668.3 L 721.0,667.7 L 720.6,667.3 L 720.0,667.2 L 719.6,666.8 L 719.4,666.3 L 719.5,665.9 L 720.3,665.4 L 720.7,664.9 L 721.4,663.8 L 721.8,663.3 L 722.4,662.9 Z"/>
+<path class="river" data-cat="river" data-name="Bravo" d="M 521.7,92.2 L 522.8,95.2 L 524.2,96.0 M 524.2,96.0 L 527.0,98.9 L 531.0,99.7 L 533.3,102.7 L 535.0,107.5 L 537.9,112.4 L 539.7,113.9 L 546.0,116.4 L 547.7,117.7 L 549.0,119.8 L 551.6,121.6 L 555.2,126.8 L 562.2,132.0 L 563.5,135.3 L 570.6,142.1 L 575.6,145.1 L 576.4,144.6 L 577.4,145.0 L 582.0,149.4 L 585.2,151.0 L 586.2,153.6 L 588.1,154.1 L 591.0,159.5 L 591.2,163.4 L 597.9,173.8 L 597.0,180.2 L 597.8,185.4 L 599.4,188.0 L 600.1,190.6 L 602.1,192.7 L 603.6,198.3 L 606.6,200.9 L 607.1,202.0 L 611.3,205.1 L 614.2,205.1 L 616.4,207.1 L 618.4,210.2 L 622.6,213.9 L 627.8,216.1 L 633.7,217.1 L 634.2,219.2 L 638.2,221.8 L 643.2,222.8 L 646.1,226.2 L 649.8,228.7 L 650.4,228.9 L 651.6,228.1 L 652.1,228.9 L 652.9,228.6 L 652.6,229.6 L 653.2,229.9 L 659.5,230.8 L 660.5,230.3 L 661.3,227.4 L 664.6,224.7 L 666.1,221.9 L 666.9,221.2 L 667.8,221.7 L 669.8,219.9 L 671.4,219.5 L 669.7,217.9 L 670.4,214.2 L 672.3,213.2 L 672.2,209.2 L 674.6,204.2 L 674.7,202.7 L 676.7,200.0 L 678.3,196.0 L 683.4,194.4 L 684.2,195.0 L 685.5,193.8 L 689.9,194.1 L 691.0,192.5 L 691.4,190.4 L 693.4,188.7 L 695.2,189.8 L 695.9,189.7 L 696.7,190.8 L 698.1,190.9 L 702.0,193.0 L 706.9,192.8 L 707.5,192.2 L 709.3,193.2 L 711.0,192.5 L 714.3,192.5 L 714.7,193.3 L 721.3,194.2 L 724.0,193.7 L 724.8,192.1 L 725.5,193.0 L 724.9,194.4 L 725.8,194.6 L 727.9,193.4 L 728.9,194.4 L 730.5,194.0 L 730.5,195.2 L 732.5,199.2 L 734.8,200.0 L 734.4,202.4 L 737.5,201.3 L 738.1,201.8 L 737.8,204.4 L 738.4,205.5 L 741.6,207.5 L 745.5,208.8 M 745.5,208.8 L 746.8,212.5 L 750.6,214.4 L 752.7,216.6 L 755.5,218.1 L 756.9,220.4 L 756.9,222.0 L 759.3,224.3 L 760.7,224.6 L 762.2,229.8 L 762.6,233.5 L 765.0,236.0 L 765.0,237.3 L 766.3,237.9 L 768.0,243.5 L 770.1,246.5 L 770.0,247.3 L 771.9,248.4 L 772.6,251.4 L 775.2,252.6 L 774.0,253.3 L 773.8,254.1 L 774.6,255.0 L 775.2,258.3 L 777.1,260.9 L 777.2,263.4 L 778.7,264.7 L 780.1,265.0 L 780.8,266.9 L 786.3,269.8 L 786.8,271.7 L 788.2,272.9 L 789.1,275.8 L 791.7,277.2 L 791.2,277.9 L 791.6,278.6 L 793.7,280.4 L 793.4,282.3 L 794.4,283.2 L 794.5,285.1 L 795.7,286.4 L 799.6,288.8 L 801.3,291.7 L 802.8,291.7 L 803.6,292.9 L 805.4,292.3 L 809.0,294.9 L 809.3,299.0 L 810.5,299.4 L 810.9,302.4 L 809.9,306.4 L 809.0,307.7 L 810.4,308.3 L 811.9,310.0 L 812.8,312.5 L 812.0,316.3 L 812.5,317.5 L 811.6,319.5 M 811.6,319.5 L 813.2,321.2 L 814.3,321.5 L 814.9,323.8 L 820.7,329.9 L 824.1,342.0 M 824.1,342.1 L 824.4,343.1 L 827.0,344.4 L 827.6,346.3 L 826.9,348.0 L 827.9,349.2 L 830.3,349.2 L 831.0,349.9 L 833.0,349.5 L 833.7,350.5 L 834.3,349.8 L 835.9,350.9 L 839.7,350.6 L 842.1,352.4 L 842.4,353.7 L 844.0,353.9 L 844.4,354.3 L 844.0,355.2 L 846.0,356.4 L 849.0,355.5 L 852.7,356.9 L 853.6,357.9 L 854.3,357.0 L 855.4,357.4 L 857.9,358.4 L 857.6,359.8 L 859.2,360.0 L 860.9,362.2 L 864.2,363.8 L 867.2,364.2 L 870.0,363.8 L 870.8,365.1 L 873.0,364.1 L 881.8,363.8 L 883.3,364.9 L 887.8,365.2 L 893.8,370.4 L 896.8,371.3 L 897.8,373.0 L 898.7,373.1 L 899.3,372.4 L 900.3,373.4 L 901.2,373.0 L 900.7,370.2 L 901.8,369.2 L 902.5,369.7 L 903.5,369.4 L 904.9,367.7 L 909.7,367.5"/>
+<path class="river" data-cat="river" data-name="Usumacinta" d="M 1214.6,783.5 L 1210.5,777.7 L 1207.4,776.1 L 1207.5,775.2 L 1201.9,774.2 L 1199.6,772.6 L 1200.1,771.5 L 1198.7,771.5 L 1198.5,772.7 L 1195.6,771.4 L 1192.0,766.2 L 1190.0,766.2 L 1187.1,762.4 L 1185.8,762.0 L 1184.7,759.5 L 1180.8,759.4 L 1180.4,758.3 L 1177.2,757.4 L 1177.6,753.9 L 1179.2,753.5 L 1179.4,752.8 L 1177.6,750.5 L 1174.5,750.0 L 1174.3,747.4 L 1173.5,746.5 L 1174.7,745.8 L 1177.0,745.6 L 1174.6,743.9 L 1173.0,741.5 L 1174.5,742.0 L 1178.1,741.7 L 1179.7,740.5 L 1177.8,738.2 L 1178.7,735.8 L 1178.2,735.1 L 1175.4,736.2 L 1176.1,733.6 L 1175.7,732.7 L 1173.6,732.9 L 1173.5,731.5 L 1172.2,731.2 L 1170.4,733.9 L 1169.7,733.1 L 1169.7,731.3 L 1168.4,730.3 L 1167.4,730.7 L 1167.2,733.0 L 1166.2,732.7 L 1165.7,733.4 L 1167.4,733.9 L 1167.6,734.7 L 1165.5,734.6 L 1164.0,735.9 L 1162.3,733.6 L 1160.6,733.6 L 1160.0,730.3 L 1158.4,728.6 L 1157.4,728.5 L 1156.5,729.2 L 1154.1,728.8 L 1153.0,730.5 L 1152.3,728.3 L 1149.6,725.0 L 1151.3,723.9 L 1150.8,721.9 L 1147.0,719.7 L 1141.4,719.3 L 1141.0,718.7 L 1141.7,715.7 L 1140.1,717.0 L 1140.1,713.4 L 1137.5,712.7 L 1135.3,713.5 L 1134.1,711.7 L 1127.5,710.9 L 1126.5,708.8 L 1125.8,708.6 L 1124.7,709.7 L 1123.8,707.4 L 1120.3,707.5 L 1119.1,707.1 L 1119.0,706.0"/>
+<path class="river" data-cat="river" data-name="Colorado" d="M 198.0,44.3 L 193.9,44.8 L 192.3,46.7 L 191.1,51.2 L 188.7,53.3 L 187.6,56.0 L 182.6,57.5 L 181.6,59.0 L 180.7,63.4 L 181.3,65.1 L 181.4,64.1 L 182.5,63.6 L 184.6,65.4 L 184.3,68.3 L 186.6,67.8 L 187.4,68.5"/>
+<path class="river" data-cat="river" data-name="Santiago" d="M 557.3,567.5 L 557.9,566.4 L 559.2,567.7 L 560.8,567.4 L 561.3,566.1 L 562.9,566.1 L 563.1,565.2 L 564.3,565.5 L 565.0,564.0 L 566.8,564.8 L 567.4,562.0 L 571.3,561.0 L 574.4,561.6 L 575.5,563.1 M 616.3,590.3 L 610.4,590.5 L 606.5,587.5 L 603.8,586.5 L 603.3,583.1 L 601.8,581.8 L 599.9,577.3 L 599.0,577.2 L 598.4,578.0 L 597.6,577.4 L 597.4,575.9 L 596.4,575.0 L 595.9,572.9 L 593.4,569.0 L 591.6,563.5 L 589.0,560.1 L 586.3,560.3 L 583.5,563.3 L 580.9,563.4 L 579.1,565.0 L 577.2,564.7 L 576.1,565.5 L 575.5,563.1 M 616.3,590.3 L 616.5,591.4 L 618.0,593.0 L 624.8,595.8 L 624.5,599.6 L 628.9,602.7 L 632.2,602.9 L 632.9,603.7 L 634.1,603.8 L 637.2,601.4 M 637.3,601.3 L 640.2,599.8 L 640.4,597.7 L 641.5,597.2 L 644.8,597.9 L 648.7,606.4 L 647.9,610.7 L 653.6,613.8 L 655.2,616.7 L 656.9,617.5 L 655.0,623.5 L 655.2,624.8 L 657.4,626.0 L 658.4,627.4 L 663.2,626.8 L 673.1,629.2 L 673.3,630.6 L 671.4,634.9 L 671.4,636.6 L 672.8,637.4"/>
+<path class="river" data-cat="river" data-name="Pánuco" d="M 853.4,553.3 L 857.9,553.5 L 858.7,553.0 L 860.3,554.1 L 861.4,552.5 L 861.2,550.5 L 862.2,550.4 L 862.8,551.3 L 863.7,549.3 L 866.7,549.9 L 867.6,548.5 L 868.9,548.9 L 870.2,546.5 L 870.7,547.9 L 872.2,547.2 L 871.3,549.1 L 871.6,549.8 L 872.3,548.9 L 873.6,550.3 L 874.0,549.8 L 873.4,549.1 L 874.1,548.3 L 876.3,548.5 L 877.5,548.0 L 875.7,547.5 L 877.1,546.5 L 876.2,545.2 L 876.7,544.6 L 878.0,544.9 L 878.6,542.3 L 883.2,541.2 L 884.9,541.5 L 887.9,538.9"/>
+<path class="river" data-cat="river" data-name="Grijalva" d="M 1119.1,707.3 L 1119.7,714.4 L 1117.7,718.0 L 1118.2,719.6 L 1117.8,721.4 L 1116.5,722.3 L 1115.3,724.2 L 1110.3,726.0 L 1109.2,728.6 L 1107.3,729.0 L 1105.4,730.9 L 1104.5,730.8 L 1103.5,731.8 L 1100.3,731.9 L 1097.2,729.6 L 1094.0,729.0 L 1090.2,731.1 L 1090.0,733.1 L 1089.1,734.0 L 1089.3,735.8 L 1087.7,737.1 L 1087.7,739.1 L 1088.4,740.4 L 1087.8,741.2 L 1089.7,744.0 L 1084.8,750.7 L 1087.5,754.2 L 1088.5,756.9 L 1089.3,757.2 L 1088.2,759.0 L 1084.6,757.4 L 1083.2,758.2 L 1083.9,759.1 L 1083.3,760.1 L 1084.0,763.2 L 1082.2,764.6 L 1081.1,767.1 L 1087.7,769.4 L 1091.4,772.4 L 1095.9,773.5 L 1099.4,772.3 L 1102.7,774.1 L 1103.8,775.7 L 1104.2,779.7 L 1105.9,780.5 L 1106.9,784.2 L 1114.3,792.2 L 1120.1,794.4 L 1121.1,799.3 L 1117.5,805.1 L 1129.1,810.6 L 1132.5,813.4 L 1138.6,815.1 L 1149.3,820.7 L 1149.8,821.4 L 1147.9,825.3"/>
+<path class="river" data-cat="river" data-name="Conchos" d="M 495.1,276.9 L 496.3,280.3 L 495.7,282.2 L 495.7,287.7 L 499.9,291.4 L 508.0,294.2 L 509.4,295.9 L 510.7,295.8 L 513.0,294.0 L 515.3,295.1 L 518.2,294.6 L 524.1,299.0 L 528.6,301.5 L 532.9,299.8 L 534.5,301.2 L 536.6,301.2 L 537.2,302.3 L 538.3,302.4 L 539.6,304.4 L 540.8,304.9 L 543.6,305.1 L 543.7,304.0 L 545.4,303.9 L 546.2,301.4 L 547.1,302.1 L 550.3,295.9 L 552.0,294.7 L 553.1,294.9 L 553.1,296.2 L 555.1,296.2 L 557.6,297.1 L 560.0,296.3 L 561.7,296.9 L 564.9,296.3 L 566.8,294.3 L 569.9,293.5 L 573.4,291.1 L 575.5,288.6 L 574.9,278.7 L 572.4,275.0 L 572.6,273.4 L 572.0,273.3 L 570.6,268.5 L 571.6,262.9 L 567.9,260.3 L 566.2,258.0 L 565.5,253.3 L 567.0,250.1 L 566.2,249.8 L 567.4,246.8 L 564.7,245.6 L 564.9,243.4 L 564.1,242.1 L 564.7,240.0 L 563.8,237.6 L 565.5,235.0 L 570.2,234.1 L 572.5,228.1 L 574.5,228.3 L 575.0,226.7 L 576.4,226.1 L 576.8,226.6 L 577.8,224.6 L 579.0,224.6 L 578.7,224.3 L 581.2,220.8 L 581.2,217.5 L 582.0,216.7 L 584.0,216.7 L 585.3,214.0 L 587.1,213.2 L 587.6,209.5 L 588.2,209.8 L 588.8,209.2 L 588.8,205.7 L 587.9,203.3 L 591.3,203.7 L 592.8,205.6 L 595.2,205.8 L 595.8,204.9 L 601.0,202.7 L 601.3,203.7 L 603.0,203.1 L 605.8,204.6 L 607.1,202.0"/>
+<path class="river" data-cat="river" data-name="Balsas" d="M 710.8,727.1 L 709.4,728.6 L 706.9,728.6 L 706.9,729.5 L 705.7,730.0 L 699.9,731.3 L 698.7,734.9 L 698.4,742.9 M 711.0,727.2 L 712.5,724.7 L 711.7,714.5 L 712.9,712.9 L 717.0,711.4 L 722.6,711.4 L 723.7,712.0 L 725.8,715.1 L 728.6,716.8 L 733.6,716.1 L 737.5,714.3 L 746.4,714.7 L 749.6,714.2 L 750.6,714.7 L 750.9,716.0 L 752.2,715.9 L 752.7,717.6 L 754.5,716.6 L 754.0,716.0 L 758.7,716.0 L 762.1,718.9 L 762.8,719.1 L 763.0,718.1 L 763.8,718.4 L 764.3,719.8 M 764.3,719.8 L 764.3,719.4 M 877.4,671.9 L 875.8,673.5 L 869.9,675.6 L 869.5,678.4 L 872.3,683.0 L 872.7,686.5 L 872.2,688.4 L 870.4,690.6 L 870.3,691.8 L 875.3,693.7 L 879.0,693.7 L 882.9,697.3 L 886.2,698.2 L 886.6,700.8 L 883.4,703.5 L 874.3,708.8 L 871.8,712.4 L 871.3,716.5 L 865.8,721.0 L 861.8,728.5 L 859.9,729.6 L 858.7,729.2 L 857.5,731.3 L 855.7,731.4 L 855.3,731.9 L 855.8,732.6 L 855.1,732.8 L 853.8,731.8 L 850.1,731.0 L 849.4,732.4 L 846.5,734.9 L 842.3,735.6 L 841.9,736.6 L 842.4,737.6 L 838.4,741.7 L 826.8,741.2 L 823.6,740.4 L 821.9,739.3 L 821.1,739.9 L 819.8,739.3 L 815.8,740.9 L 805.5,737.6 L 804.7,738.5 L 803.7,737.9 L 800.8,738.8 L 800.0,739.7 L 793.0,738.8 L 791.8,736.8 L 788.5,734.6 L 783.9,733.2 L 782.5,732.0 L 779.9,732.6 L 780.2,729.7 L 772.9,731.0 L 772.7,728.5 L 770.6,728.0 L 769.8,725.7 L 767.1,722.5 L 766.0,722.5 L 764.5,724.0 L 763.5,723.0 L 763.1,721.6 L 764.3,719.8 M 764.3,720.0 L 764.3,719.8"/>
+<path class="river" data-cat="river" data-name="Papaloapan" d="M 954.6,723.6 L 956.8,721.1 L 957.9,720.8 L 959.8,721.7 L 962.8,725.3 L 964.8,725.5 L 965.3,727.1 L 967.0,727.5 L 968.7,726.0 L 970.9,726.2 L 971.3,723.6 L 972.5,725.1 L 973.1,722.1 L 973.9,723.3 L 974.8,722.3 L 976.5,722.5 L 976.9,720.9 L 979.3,719.3 L 980.8,716.3 L 982.2,718.6 L 983.1,718.5 L 982.7,716.4 L 984.6,715.6 L 983.7,712.8 L 984.8,710.1 L 984.1,708.4 L 985.3,705.2 L 986.2,705.4 L 987.2,704.6 L 987.2,700.5"/>
+<path class="river" data-cat="river" data-name="Yaqui" d="M 381.1,275.2 L 379.8,283.8 L 378.8,284.9 L 376.6,285.4 L 374.6,287.2 L 372.8,286.9 L 371.5,288.0 L 371.0,288.0 L 370.9,286.8 L 369.3,287.1 L 364.9,284.9 L 363.8,285.4 L 361.0,283.0 L 360.5,283.8 L 357.0,285.0 L 355.9,284.0 L 353.8,283.6 L 351.3,281.5 M 395.0,226.3 L 394.1,233.9 L 396.1,237.2 L 395.8,239.2 L 396.9,240.5 L 397.0,243.9 L 397.9,243.3 L 398.3,243.8 L 397.9,246.6 L 396.9,247.6 L 396.2,251.2 L 394.6,251.9 L 394.9,253.3 L 393.5,256.0 L 392.5,256.3 L 391.4,259.3 L 389.8,260.4 L 386.3,261.2 L 384.5,259.8 L 382.6,261.8 L 382.8,262.7 L 385.6,265.7 L 386.2,268.6 L 385.3,271.0 L 381.1,275.2 M 407.0,214.4 L 404.0,216.4 L 402.0,216.8 L 397.3,214.7 L 393.8,215.7 L 393.3,218.5 L 395.0,226.2 M 416.4,137.8 L 414.3,138.7 L 412.8,142.0 L 411.1,142.7 L 411.9,143.9 L 409.3,146.0 L 409.6,150.0 M 409.6,150.0 L 409.8,152.3 L 408.7,157.4 L 409.1,159.4 L 408.5,160.3 L 409.4,162.3 L 408.9,163.2 L 410.7,166.1 L 409.6,169.9 L 412.8,172.9 L 410.5,175.7 L 411.9,176.7 L 409.9,178.9 L 409.7,183.5 L 410.7,185.4 L 409.7,189.7 L 411.4,191.9 L 412.0,193.8 L 412.0,196.5 L 410.7,199.1 L 411.1,201.1 L 410.4,202.0 L 411.1,203.0 L 410.6,206.2 L 411.8,210.7 L 410.1,212.7 L 410.0,213.7 L 407.0,214.4"/>
+<path class="river" data-cat="river" data-name="Fuerte" d="M 432.8,339.2 L 427.8,346.6 L 426.2,347.0 L 425.3,348.5 L 423.7,349.4 L 424.8,351.3 L 425.4,356.0 L 424.0,358.5 L 419.4,360.8 L 415.5,365.7 L 411.7,364.0 L 408.3,364.7 L 403.9,363.6 L 399.0,368.3 L 396.1,367.2 M 459.7,320.5 L 457.6,319.7 L 454.9,321.8 L 451.6,321.8 L 450.3,322.6 L 449.7,321.7 L 448.1,321.2 L 447.5,321.8 L 446.7,321.2 L 446.2,321.8 L 443.7,320.2 L 442.7,321.4 L 442.1,323.8 L 440.2,325.2 L 437.0,325.8 L 436.0,324.8 L 434.3,324.9 L 435.0,325.7 L 435.4,332.1 L 434.3,337.0 L 432.7,339.2"/>
+<path class="river" data-cat="river" data-name="Lerma" d="M 772.5,644.5 L 771.2,642.5 L 767.1,643.1 L 764.4,644.3 L 760.4,643.4 L 756.3,641.2 L 754.7,638.9 L 753.4,633.9 L 750.1,633.5 L 749.1,632.3 L 749.3,628.4 L 745.1,623.8 L 743.8,624.0 L 742.7,620.6 L 739.6,619.4 L 738.5,620.9 L 735.9,621.0 L 734.1,623.8 L 732.9,624.2 L 733.0,626.8 L 730.6,630.6 L 729.1,631.3 L 726.7,631.2 L 723.2,632.0 L 722.2,635.8 L 720.7,637.8 L 716.0,636.9 L 714.8,637.5 L 713.5,636.9 L 712.2,637.5 L 710.6,637.3 L 709.4,635.0 L 708.6,629.8 L 708.0,629.3 L 707.2,629.6 L 706.8,630.9 L 705.7,630.8 L 706.6,628.0 L 701.3,628.9 L 695.8,630.9 L 693.5,629.9 L 688.0,630.8 L 684.7,632.1 L 683.4,633.5 L 680.6,634.3 L 678.1,636.3 L 674.6,636.5 L 672.8,637.4 M 772.5,644.5 L 773.2,645.9 L 774.6,646.3 L 777.7,649.8 L 779.8,650.0 L 783.1,647.0 L 783.8,644.4 L 785.7,642.4 M 816.1,682.1 L 814.3,674.5 L 809.4,670.9 L 805.3,669.1 L 804.2,665.2 L 799.6,661.1 L 800.0,658.4 L 799.2,656.2 L 796.6,653.7 L 797.5,652.7 L 795.1,652.5 L 792.4,646.5 L 787.1,642.4 L 786.4,642.0 L 785.7,642.4"/>
+<path class="river" data-cat="river" data-name="Coatzacoalcos" d="M 1022.1,769.5 L 1023.5,766.7 L 1023.2,763.7 L 1020.0,762.8 L 1020.5,761.0 L 1019.6,758.8 L 1021.9,758.9 L 1025.0,757.3 L 1025.4,754.3 L 1028.8,754.4 L 1030.3,753.7 L 1030.8,752.9 L 1029.6,751.7 L 1029.6,749.9 L 1031.8,744.0 L 1030.0,742.1 L 1029.8,739.6 L 1031.9,737.2 L 1037.5,735.4 L 1038.4,732.6 L 1040.3,732.8 M 1042.8,723.2 L 1042.6,726.9 L 1041.0,729.3 L 1040.3,732.8"/>
+<path class="river" data-cat="river" data-name="Moctezuma" d="M 853.4,553.4 L 853.5,554.7 L 856.1,554.3 L 855.2,555.6 L 855.6,556.5 L 854.5,556.9 L 854.7,557.9 L 856.0,559.4 L 857.8,559.2 L 858.1,560.7 L 859.4,561.7 L 858.5,563.4 L 856.6,565.0 L 855.0,565.0 L 855.2,566.0 L 854.6,566.7 L 852.9,566.5 L 852.3,567.1 L 852.3,569.7 L 850.5,570.8 L 849.1,572.8 L 846.7,573.4 L 844.2,576.9 L 844.4,579.5 L 848.4,584.7 L 847.3,584.9 L 846.7,586.5 L 841.9,587.6 L 836.4,591.0 L 831.2,591.3 L 828.0,593.5 L 826.7,593.8 L 823.4,592.5 L 820.8,594.2 L 820.2,595.7 L 821.3,598.1 L 820.1,600.1 L 819.5,603.4 L 815.5,607.1 L 814.2,612.2 L 815.3,614.6 L 816.8,616.4 L 826.6,621.1 L 827.5,625.0 L 826.9,629.5 L 828.2,633.5 L 826.2,635.9 L 822.0,637.9 L 823.6,643.9 L 823.0,645.4 L 823.8,646.7 L 823.0,648.0 L 822.4,651.7 L 819.6,653.6 L 818.3,659.4 L 815.8,663.2"/>
+<path class="river" data-cat="river" data-name="Soto la Marina" d="M 843.5,458.9 L 845.0,459.3 L 845.9,461.5 L 847.7,462.1 M 847.7,462.1 L 850.7,460.6 L 850.7,462.3 L 851.6,462.7 L 854.2,461.6 L 855.7,463.6 L 856.4,461.3 L 857.6,461.5 L 858.3,459.4 L 860.6,457.6 L 862.0,459.1 L 863.5,459.1 L 865.2,461.0 L 866.7,466.3 L 867.6,467.1 L 866.4,467.9 L 866.4,468.5 L 868.5,472.5 L 869.3,471.8 L 869.5,470.0 L 875.0,471.9 L 877.3,469.3 L 880.4,468.8 L 884.1,469.1"/>
+<path class="peak-tri2" data-cat="peak" data-name="Citlaltépetl (Pico de Orizaba)" transform="translate(914.9,688.2)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Popocatépetl" transform="translate(855.2,690.2)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Iztaccíhuatl" transform="translate(854.2,683.0)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Nevado de Toluca" transform="translate(805.1,687.2)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="La Malinche" transform="translate(881.0,679.9)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Cofre de Perote" transform="translate(919.3,666.6)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Nevado de Colima" transform="translate(636.2,666.7)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Tancítaro" transform="translate(692.8,674.0)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Tacaná" transform="translate(1154.3,857.4)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Cerro Mohinora" transform="translate(497.3,368.0)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Picacho del Diablo" transform="translate(169.4,112.6)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<path class="peak-tri2" data-cat="peak" data-name="Cerro El Potosí" transform="translate(781.5,421.1)" d="M -3,3 L 0,-5.5 L 3,3 Z"/>
+<circle class="feature-dot" data-cat="feature" data-name="Cabo San Lucas" cx="367.9" cy="504.2" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Cabo Corrientes" cx="545.9" cy="626.1" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Punta Eugenia" cx="168.1" cy="259.1" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Cabo Catoche" cx="1351.5" cy="539.0" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Istmo de Tehuantepec" cx="1010.1" cy="773.9" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Laguna de Términos" cx="1167.8" cy="694.7" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Laguna Madre" cx="894.0" cy="417.3" r="2"/>
+<circle class="feature-dot" data-cat="feature" data-name="Bahía de Banderas" cx="558.5" cy="612.6" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla Cozumel" cx="1363.8" cy="593.5" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla Mujeres" cx="1367.1" cy="554.6" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla de Cedros" cx="164.7" cy="242.5" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla Ángel de la Guarda" cx="241.8" cy="195.5" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla Tiburón" cx="282.1" cy="214.9" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Islas Marías" cx="509.8" cy="568.7" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla Guadalupe" cx="43.2" cy="191.2" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla Socorro" cx="311.7" cy="690.9" r="2"/>
+<circle class="feature-dot" data-cat="island" data-name="Isla del Carmen" cx="1156.3" cy="688.6" r="2"/>
+<line class="leader2" data-cat="peak" data-name="Citlaltépetl (Pico de Orizaba)" x1="914.9" y1="688.2" x2="933.0" y2="718.0"/>
+<line class="leader2" data-cat="peak" data-name="Popocatépetl" x1="855.2" y1="690.2" x2="852.0" y2="732.0"/>
+<line class="leader2" data-cat="peak" data-name="Iztaccíhuatl" x1="854.2" y1="683.0" x2="835.0" y2="616.0"/>
+<line class="leader2" data-cat="peak" data-name="Nevado de Toluca" x1="805.1" y1="687.2" x2="795.0" y2="704.0"/>
+<line class="leader2" data-cat="peak" data-name="La Malinche" x1="881.0" y1="679.9" x2="895.0" y2="630.0"/>
+<line class="leader2" data-cat="peak" data-name="Cofre de Perote" x1="919.3" y1="666.6" x2="939.0" y2="654.0"/>
+<line class="leader2" data-cat="peak" data-name="Tancítaro" x1="692.8" y1="674.0" x2="635.0" y2="694.0"/>
+<g class="legend-block"><rect x="30" y="745" width="236" height="142" fill="rgba(250,246,236,0.9)" stroke="#22301F" stroke-width="0.8"/><text x="38" y="758" style="font-size:9.5px;font-weight:700;fill:#22301F">Altitud sobre el nivel del mar (m)</text><rect x="38" y="761" width="16" height="11" fill="#7fb056" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="770" style="font-size:8.5px;fill:#22301F">0 – 200</text><rect x="38" y="775" width="16" height="11" fill="#c4d273" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="784" style="font-size:8.5px;fill:#22301F">200 – 500</text><rect x="38" y="789" width="16" height="11" fill="#efde88" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="798" style="font-size:8.5px;fill:#22301F">500 – 1000</text><rect x="38" y="803" width="16" height="11" fill="#f0bf6b" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="812" style="font-size:8.5px;fill:#22301F">1000 – 1500</text><rect x="38" y="817" width="16" height="11" fill="#df914e" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="826" style="font-size:8.5px;fill:#22301F">1500 – 2000</text><rect x="38" y="831" width="16" height="11" fill="#c76a3a" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="840" style="font-size:8.5px;fill:#22301F">2000 – 2500</text><rect x="38" y="845" width="16" height="11" fill="#9c4630" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="59" y="854" style="font-size:8.5px;fill:#22301F">más de 2500</text><text x="150" y="768" style="font-size:8.5px;font-weight:700;fill:#22301F">Profundidad (m)</text><rect x="150" y="775" width="16" height="11" fill="#bcd9ee" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="171" y="784" style="font-size:8.5px;fill:#22301F">0 – 200</text><rect x="150" y="789" width="16" height="11" fill="#94bde0" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="171" y="798" style="font-size:8.5px;fill:#22301F">200 – 1000</text><rect x="150" y="803" width="16" height="11" fill="#7aa7d2" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="171" y="812" style="font-size:8.5px;fill:#22301F">1000 – 2000</text><rect x="150" y="817" width="16" height="11" fill="#6794c6" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="171" y="826" style="font-size:8.5px;fill:#22301F">2000 – 3000</text><rect x="150" y="831" width="16" height="11" fill="#5886ba" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="171" y="840" style="font-size:8.5px;fill:#22301F">3000 – 4000</text><rect x="150" y="845" width="16" height="11" fill="#4b78ab" stroke="rgba(0,0,0,.35)" stroke-width=".4"/><text x="171" y="854" style="font-size:8.5px;fill:#22301F">más de 4000</text></g>
+<g class="scale-bar"><line x1="40" y1="905" x2="249.7" y2="905"/><line x1="40" y1="901" x2="40" y2="909"/><line x1="144.9" y1="901" x2="144.9" y2="909"/><line x1="249.7" y1="901" x2="249.7" y2="909"/><text x="40" y="919">0</text><text x="136.9" y="919">250</text><text x="227.7" y="919">500 km</text></g>
+<text class="range-label2" data-cat="mountain" data-name="Sierra Madre Occidental" style="font-size:12px"><textPath href="#spineM0" xlink:href="#spineM0" startOffset="50%" text-anchor="middle">SIERRA MADRE OCCIDENTAL</textPath></text>
+<text class="range-label2" data-cat="mountain" data-name="Sierra Madre Oriental" style="font-size:12px"><textPath href="#spineM1" xlink:href="#spineM1" startOffset="50%" text-anchor="middle">SIERRA MADRE ORIENTAL</textPath></text>
+<text class="range-label2" data-cat="mountain" data-name="Sierra Madre del Sur" style="font-size:11px"><textPath href="#spineM2" xlink:href="#spineM2" startOffset="50%" text-anchor="middle">SIERRA MADRE DEL SUR</textPath></text>
+<text class="range-label2" data-cat="mountain" data-name="Eje Neovolcánico" style="font-size:8px;letter-spacing:2px"><textPath href="#spineM3" xlink:href="#spineM3" startOffset="79%" text-anchor="middle">EJE NEOVOLCÁNICO</textPath></text>
+<text class="range-label2" data-cat="mountain" data-name="Sierra Madre de Chiapas" style="font-size:7.5px;letter-spacing:.4px"><textPath href="#spineM4" xlink:href="#spineM4" startOffset="50%" text-anchor="middle">SIERRA MADRE DE CHIAPAS</textPath></text>
+<text class="range-label2" data-cat="mountain" data-name="Sierras de Baja California" style="font-size:7.5px"><textPath href="#spineM5" xlink:href="#spineM5" startOffset="50%" text-anchor="middle">SIERRAS DE BAJA CALIFORNIA</textPath></text>
+<text class="region-label" data-cat="plain" data-name="ALTIPLANO MEXICANO" x="706.4" y="480.3" style="font-size:11px;text-anchor:middle" transform="translate(0 0)">ALTIPLANO MEXICANO</text>
+<text class="region-label" data-cat="plain" data-name="LLANURA COSTERA DEL GOLFO" x="862.4" y="418.2" style="font-size:8px;text-anchor:middle" transform="rotate(-60 862.4 418.2)">LLANURA COSTERA DEL GOLFO</text>
+<text class="region-label" data-cat="plain" data-name="LLANURA COSTERA DEL PACÍFICO" x="486.6" y="434.7" style="font-size:7px;text-anchor:middle" transform="rotate(48 486.6 434.7)">LLANURA COSTERA DEL PACÍFICO</text>
+<text class="region-label" data-cat="plain" data-name="DESIERTO DE SONORA" x="302.3" y="160.4" style="font-size:9px;text-anchor:middle" transform="translate(0 0)">DESIERTO DE SONORA</text>
+<text class="region-label" data-cat="plain" data-name="DESIERTO DE CHIHUAHUA" x="576.1" y="214.9" style="font-size:9px;text-anchor:middle" transform="translate(0 0)">DESIERTO DE CHIHUAHUA</text>
+<text class="region-label" data-cat="plain" data-name="DEPRESIÓN DEL BALSAS" x="710.9" y="720.8" style="font-size:8px;text-anchor:middle" transform="translate(0 0)">DEPRESIÓN DEL BALSAS</text>
+<text class="region-label" data-cat="plain" data-name="LLANURA YUCATECA" x="1250.6" y="650.9" style="font-size:8px;text-anchor:middle" transform="translate(0 0)">LLANURA YUCATECA</text>
+<text class="region-label2" data-cat="peninsula" data-name="Península de Baja California" x="213.1" y="256.0" text-anchor="middle" style="font-size:10px;letter-spacing:1px" transform="rotate(48 213.1 256.0)">PENÍNSULA DE BAJA CALIFORNIA</text>
+<text class="region-label2" data-cat="peninsula" data-name="Península de Yucatán" x="1273.7" y="614.0" text-anchor="middle" style="font-size:9.5px;letter-spacing:.5px">PENÍNSULA DE YUCATÁN</text>
+<text class="sea-label2" data-cat="sea" data-name="OCÉANO PACÍFICO" x="211.3" y="534.4" style="font-size:14px;text-anchor:middle;letter-spacing:4px" transform="rotate(-38 211.3 534.4)">OCÉANO PACÍFICO</text>
+<text class="sea-label2" data-cat="sea" data-name="GOLFO DE MÉXICO" x="1107.6" y="420.8" style="font-size:13px;text-anchor:middle;letter-spacing:3px">GOLFO DE MÉXICO</text>
+<text class="sea-label2" data-cat="sea" data-name="GOLFO DE CALIFORNIA" x="351.3" y="358.8" style="font-size:8.5px;text-anchor:middle;letter-spacing:1px" transform="rotate(48 351.3 358.8)">GOLFO DE CALIFORNIA</text>
+<text class="sea-label2" data-cat="sea" data-name="MAR CARIBE" x="1368" y="664" style="font-size:11px;text-anchor:middle;letter-spacing:2px" transform="translate(0 0)"><tspan x="1368" dy="0">MAR</tspan><tspan x="1368" dy="14">CARIBE</tspan></text>
+<text class="river-label" data-cat="river" data-name="Bravo" x="678.4" y="207.4" text-anchor="start" style="font-size:9px">Bravo</text>
+<text class="river-label" data-cat="river" data-name="Usumacinta" x="1179.0" y="739.5" text-anchor="start" style="font-size:9px">Usumacinta</text>
+<text class="river-label" data-cat="river" data-name="Colorado" x="191.5" y="55.1" text-anchor="start" style="font-size:9px">Colorado</text>
+<text class="river-label" data-cat="river" data-name="Santiago" x="591.6" y="575.4" text-anchor="end" style="font-size:9px">Santiago</text>
+<text class="river-label" data-cat="river" data-name="Pánuco" x="875.6" y="550.8" text-anchor="start" style="font-size:9px">Pánuco</text>
+<text class="river-label" data-cat="river" data-name="Grijalva" x="1097.5" y="741.8" text-anchor="end" style="font-size:9px">Grijalva</text>
+<text class="river-label" data-cat="river" data-name="Conchos" x="576.6" y="268.5" text-anchor="start" style="font-size:9px">Conchos</text>
+<text class="river-label" data-cat="river" data-name="Balsas" x="778.9" y="741.0" text-anchor="start" style="font-size:9px">Balsas</text>
+<text class="river-label" data-cat="river" data-name="Papaloapan" x="973.6" y="727.4" text-anchor="start" style="font-size:9px">Papaloapan</text>
+<text class="river-label" data-cat="river" data-name="Yaqui" x="392.2" y="268.6" text-anchor="start" style="font-size:9px">Yaqui</text>
+<text class="river-label" data-cat="river" data-name="Fuerte" x="448.2" y="346.2" text-anchor="start" style="font-size:9px">Fuerte</text>
+<text class="river-label" data-cat="river" data-name="Lerma" x="680.6" y="627.3" text-anchor="middle" style="font-size:9px">Lerma</text>
+<text class="river-label" data-cat="river" data-name="Coatzacoalcos" x="1035.8" y="754.1" text-anchor="start" style="font-size:9px">Coatzacoalcos</text>
+<text class="river-label" data-cat="river" data-name="Moctezuma" x="815.8" y="597.9" text-anchor="end" style="font-size:9px">Moctezuma</text>
+<text class="river-label" data-cat="river" data-name="Soto la Marina" x="853.7" y="460.1" text-anchor="start" style="font-size:9px">Soto la Marina</text>
+<text class="lake-label2" data-cat="lake" data-name="Chapala" transform="translate(0 0)" x="652.3" y="632.5" text-anchor="end">Chapala</text>
+<text class="lake-label2" data-cat="lake" data-name="Cuitzeo" transform="translate(0 0)" x="744.0" y="661.5" text-anchor="middle">Cuitzeo</text>
+<text class="lake-label2" data-cat="lake" data-name="Pátzcuaro" transform="translate(0 0)" x="736.2" y="670.1" text-anchor="start">Pátzcuaro</text>
+<text class="peak-label2" data-cat="peak" data-name="Citlaltépetl (Pico de Orizaba)" x="930.0" y="716.0" text-anchor="start">Citlaltépetl (Pico de Orizaba) · 5636 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Popocatépetl" x="852.0" y="730.0" text-anchor="middle">Popocatépetl · 5426 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Iztaccíhuatl" x="838.0" y="626.0" text-anchor="end">Iztaccíhuatl · 5230 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Nevado de Toluca" x="798.0" y="702.0" text-anchor="end">Nevado de Toluca · 4680 m</text>
+<text class="peak-label2" data-cat="peak" data-name="La Malinche" x="892.0" y="640.0" text-anchor="start">La Malinche · 4461 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Cofre de Perote" x="936.0" y="664.0" text-anchor="start">Cofre de Perote · 4282 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Nevado de Colima" x="628.2" y="662.7" text-anchor="end">Nevado de Colima · 4260 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Tancítaro" x="638.0" y="692.0" text-anchor="end">Tancítaro · 3845 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Tacaná" x="1146.3" y="860.4" text-anchor="end">Tacaná · 4092 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Cerro Mohinora" x="506.3" y="372.0" text-anchor="start">Cerro Mohinora · 3300 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Picacho del Diablo" x="177.4" y="112.6" text-anchor="start">Picacho del Diablo · 3096 m</text>
+<text class="peak-label2" data-cat="peak" data-name="Cerro El Potosí" x="771.5" y="415.1" text-anchor="end">Cerro El Potosí · 3720 m</text>
+<text class="feature-label2" data-cat="feature" data-name="Cabo San Lucas" x="361.9" y="514.2" text-anchor="end" style="font-size:8.5px">Cabo San Lucas</text>
+<text class="feature-label2" data-cat="feature" data-name="Cabo Corrientes" x="539.9" y="629.1" text-anchor="end" style="font-size:8.5px">Cabo Corrientes</text>
+<text class="feature-label2" data-cat="feature" data-name="Punta Eugenia" x="162.1" y="262.1" text-anchor="end" style="font-size:8.5px">Punta Eugenia</text>
+<text class="feature-label2" data-cat="feature" data-name="Cabo Catoche" x="1345.5" y="534.0" text-anchor="end" style="font-size:8.5px">Cabo Catoche</text>
+<text class="feature-label2" data-cat="feature" data-name="Istmo de Tehuantepec" x="1010.1" y="789.9" text-anchor="middle" style="font-size:9px">Istmo de Tehuantepec</text>
+<text class="feature-label2" data-cat="feature" data-name="Golfo de Tehuantepec" x="1022.5" y="843.2" text-anchor="middle" style="font-size:10px">Golfo de Tehuantepec</text>
+<text class="feature-label2" data-cat="feature" data-name="Bahía de Campeche" x="1142.2" y="613.0" text-anchor="middle" style="font-size:10px">Bahía de Campeche</text>
+<text class="feature-label2" data-cat="feature" data-name="Laguna de Términos" x="1175.8" y="704.7" text-anchor="start" style="font-size:8px">Laguna de Términos</text>
+<text class="feature-label2" data-cat="feature" data-name="Laguna Madre" x="900.0" y="417.3" text-anchor="start" style="font-size:8px">Laguna Madre</text>
+<text class="feature-label2" data-cat="feature" data-name="Canal de Yucatán" x="1387.4" y="505.7" text-anchor="end" style="font-size:8.5px">Canal de Yucatán</text>
+<text class="feature-label2" data-cat="feature" data-name="Bahía de Banderas" x="549.5" y="606.6" text-anchor="end" style="font-size:8px">Bahía de Banderas</text>
+<text class="feature-label2" data-cat="island" data-name="Isla Cozumel" x="1357.8" y="597.5" text-anchor="end" style="font-size:8.5px">Isla Cozumel</text>
+<text class="feature-label2" data-cat="island" data-name="Isla Mujeres" x="1361.1" y="551.6" text-anchor="end" style="font-size:8.5px">Isla Mujeres</text>
+<text class="feature-label2" data-cat="island" data-name="Isla de Cedros" x="158.7" y="246.5" text-anchor="end" style="font-size:8.5px">Isla de Cedros</text>
+<text class="feature-label2" data-cat="island" data-name="Isla Ángel de la Guarda" x="249.8" y="187.5" text-anchor="start" style="font-size:8.5px">Isla Ángel de la Guarda</text>
+<text class="feature-label2" data-cat="island" data-name="Isla Tiburón" x="288.1" y="222.9" text-anchor="start" style="font-size:8.5px">Isla Tiburón</text>
+<text class="feature-label2" data-cat="island" data-name="Islas Marías" x="503.8" y="573.7" text-anchor="end" style="font-size:8.5px">Islas Marías</text>
+<text class="feature-label2" data-cat="island" data-name="Isla Guadalupe" x="51.2" y="194.2" text-anchor="start" style="font-size:8.5px">Isla Guadalupe</text>
+<text class="feature-label2" data-cat="island" data-name="Isla Socorro" x="319.7" y="693.9" text-anchor="start" style="font-size:8.5px">Isla Socorro</text>
+<text class="feature-label2" data-cat="island" data-name="Isla del Carmen" x="1150.3" y="685.6" text-anchor="end" style="font-size:8.5px">Isla del Carmen</text>
+</svg>
+  </div>
+      <div class="meta-row">
+      <span class="tag category">FÍSICO</span>
+      <span class="tag license">CC BY 4.0 — Atlas Abierto · datos: Natural Earth y ETOPO 2022 (NOAA NCEI, dominio público)</span>
+      <span class="tag">Nivel: Primaria · Secundaria</span>
+      <button class="print-btn" onclick="window.print()">🖶 Imprimir en A4 horizontal</button>
+    </div>
+  <div class="details">
+    <div>
+      <h2>Sobre este mapa</h2>
+      <p>Mapa físico de México: relieve real sombreado, las grandes cordilleras (Sierra Madre Occidental, Sierra Madre Oriental, Sierra Madre del Sur, Eje Neovolcánico, Sierra Madre de Chiapas y las sierras de Baja California), los volcanes y picos más altos, los ríos principales, algunos lagos y los accidentes de las costas del Pacífico, el golfo de México y el mar Caribe.</p>
+      <p>Usa el panel de arriba para elegir qué mostrar. «Mudo» quita todos los nombres y deja solo el relieve. Después puedes añadir los elementos que quieras practicar, o jugar a localizarlos con el botón «▶ Jugar».</p>
+      <h2>Sobre los colores de relieve</h2>
+      <p>El color del relieve es <strong>real</strong>: se calcula a partir del modelo de elevación y batimetría ETOPO 2022 (NOAA), con una paleta hipsométrica (verde = tierras bajas, amarillo y naranja = altitud media, marrón = alta montaña) y sombreado del terreno. En el mar, los azules claros indican poca profundidad y los oscuros, mar profundo.</p>
+      <h2>Elementos incluidos</h2>
+      <ul>
+        <li>Cordilleras (6): Sierra Madre Occidental, Sierra Madre Oriental, Sierra Madre del Sur, Eje Neovolcánico, Sierra Madre de Chiapas y sierras de Baja California</li>
+        <li>Picos y volcanes (12) con su altitud: Citlaltépetl (Pico de Orizaba), Popocatépetl, Iztaccíhuatl, Nevado de Toluca y más</li>
+        <li>Llanuras, altiplano, desiertos y depresiones (7)</li>
+        <li>Ríos (15): Bravo, Colorado, Yaqui, Fuerte, Conchos, Santiago, Lerma, Balsas, Papaloapan, Coatzacoalcos, Grijalva, Usumacinta, Pánuco, Moctezuma y Soto la Marina</li>
+        <li>Lagos (3): Chapala, Cuitzeo y Pátzcuaro</li>
+        <li>Cabos, golfos, bahías, lagunas y el istmo de Tehuantepec (11)</li>
+        <li>Islas (9) y las penínsulas de Baja California y Yucatán</li>
+        <li>Escala gráfica y leyenda de altitudes y profundidades</li>
+      </ul>
+    </div>
+    <aside>
+      <div class="info-row"><span class="info-label">Categoría</span><span class="info-val">FÍSICO</span></div>
+      <div class="info-row"><span class="info-label">Fuente relieve</span><span class="info-val">ETOPO 2022, NOAA NCEI (rejilla de 30 segundos de arco; DOI 10.25921/fd45-gt74); proyección cónica conforme de Lambert</span></div>
+      <div class="info-row"><span class="info-label">Fuente ríos y lagos</span><span class="info-val">Natural Earth (naturalearthdata.com), dominio público</span></div>
+      <div class="info-row"><span class="info-label">Currículo</span><span class="info-val">SEP: primaria (Fase 4, campo formativo «Ética, naturaleza y sociedades») y secundaria (1.º, Geografía)</span></div>
+      <div class="info-row"><span class="info-label">Licencia</span><span class="info-val">CC BY 4.0 — citar «Atlas Abierto»</span></div>
+      <div class="info-row">
+        <span class="info-label">No incluido en esta versión</span>
+        <div class="callout">Climas, regiones naturales, cuencas hidrográficas y las presas y la mayoría de las lagunas.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+<footer><div class="wrap"><p>Atlas Abierto — mapas educativos de dominio público, para usar sin fricción en el aula.<br>Material elaborado con ayuda de inteligencia artificial. <a href="licencias.html#ia" style="color:inherit;text-decoration:underline">Más información</a></p></div></footer>
+
+
+
+<script>
+(function() {
+  const ALL = {
+    river: ["Balsas", "Bravo", "Coatzacoalcos", "Colorado", "Conchos", "Fuerte", "Grijalva", "Lerma", "Moctezuma", "Papaloapan", "Pánuco", "Santiago", "Soto la Marina", "Usumacinta", "Yaqui"],
+    lake: ["Chapala", "Cuitzeo", "Pátzcuaro"],
+    mountain: ["Sierra Madre Occidental", "Sierra Madre Oriental", "Sierra Madre del Sur", "Eje Neovolcánico", "Sierra Madre de Chiapas", "Sierras de Baja California"],
+    peak: ["Citlaltépetl (Pico de Orizaba)", "Popocatépetl", "Iztaccíhuatl", "Nevado de Toluca", "La Malinche", "Cofre de Perote", "Nevado de Colima", "Tancítaro", "Tacaná", "Cerro Mohinora", "Picacho del Diablo", "Cerro El Potosí"],
+    plain: ["ALTIPLANO MEXICANO", "LLANURA COSTERA DEL GOLFO", "LLANURA COSTERA DEL PACÍFICO", "DESIERTO DE SONORA", "DESIERTO DE CHIHUAHUA", "DEPRESIÓN DEL BALSAS", "LLANURA YUCATECA"],
+    feature: ["Cabo San Lucas", "Cabo Corrientes", "Punta Eugenia", "Cabo Catoche", "Istmo de Tehuantepec", "Golfo de Tehuantepec", "Bahía de Campeche", "Laguna de Términos", "Laguna Madre", "Canal de Yucatán", "Bahía de Banderas"],
+    island: ["Isla Cozumel", "Isla Mujeres", "Isla de Cedros", "Isla Ángel de la Guarda", "Isla Tiburón", "Islas Marías", "Isla Guadalupe", "Isla Socorro", "Isla del Carmen"],
+    peninsula: ["Península de Baja California", "Península de Yucatán"]
+  };
+  const DEFAULT = {
+    river: ["Balsas", "Bravo", "Coatzacoalcos", "Colorado", "Conchos", "Fuerte", "Grijalva", "Lerma", "Moctezuma", "Papaloapan", "Pánuco", "Santiago", "Soto la Marina", "Usumacinta", "Yaqui"],
+    lake: ["Chapala", "Cuitzeo", "Pátzcuaro"],
+    mountain: ["Sierra Madre Occidental", "Sierra Madre Oriental", "Sierra Madre del Sur", "Eje Neovolcánico", "Sierra Madre de Chiapas", "Sierras de Baja California"],
+    peak: ["Citlaltépetl (Pico de Orizaba)", "Popocatépetl", "Iztaccíhuatl", "Nevado de Toluca", "La Malinche", "Cofre de Perote", "Nevado de Colima", "Tancítaro", "Tacaná", "Cerro Mohinora", "Picacho del Diablo", "Cerro El Potosí"],
+    plain: ["ALTIPLANO MEXICANO", "LLANURA COSTERA DEL GOLFO", "LLANURA COSTERA DEL PACÍFICO", "DESIERTO DE SONORA", "DESIERTO DE CHIHUAHUA", "DEPRESIÓN DEL BALSAS", "LLANURA YUCATECA"],
+    feature: ["Cabo San Lucas", "Cabo Corrientes", "Punta Eugenia", "Cabo Catoche", "Istmo de Tehuantepec", "Golfo de Tehuantepec", "Bahía de Campeche", "Laguna de Términos", "Laguna Madre", "Canal de Yucatán", "Bahía de Banderas"],
+    island: ["Isla Cozumel", "Isla Mujeres", "Isla de Cedros", "Isla Ángel de la Guarda", "Isla Tiburón", "Islas Marías", "Isla Guadalupe", "Isla Socorro", "Isla del Carmen"],
+    peninsula: ["Península de Baja California", "Península de Yucatán"]
+  };
+  function setByName(names, visible) {
+    names.forEach(n => {
+      document.querySelectorAll('[data-name="' + CSS.escape(n) + '"]').forEach(el => { el.style.display = visible ? '' : 'none'; });
+    });
+  }
+  function syncItemCheckboxes(cat, visibleNames) {
+    document.querySelectorAll('[data-item-cat="' + cat + '"]').forEach(cb => { cb.checked = visibleNames.includes(cb.dataset.itemName); });
+  }
+  function setCatMaster(cat, checked) {
+    const master = document.querySelector('[data-cat-master="' + cat + '"]');
+    if (master) master.checked = checked;
+  }
+  document.querySelectorAll('[data-cat-master]').forEach(cb => {
+    cb.addEventListener('change', () => {
+      const cat = cb.dataset.catMaster;
+      document.querySelectorAll('[data-item-cat="' + cat + '"]').forEach(itemCb => { itemCb.checked = cb.checked; });
+      document.querySelectorAll('[data-cat="' + cat + '"]').forEach(el => { el.style.display = cb.checked ? '' : 'none'; });
+    });
+  });
+  document.querySelectorAll('[data-item-cat]').forEach(cb => {
+    cb.addEventListener('change', () => {
+      document.querySelectorAll('[data-name="' + CSS.escape(cb.dataset.itemName) + '"]').forEach(el => { el.style.display = cb.checked ? '' : 'none'; });
+    });
+  });
+  function setAllLabels(visible) {
+    const INDIVIDUAL = ["river", "lake", "mountain", "peak", "plain", "feature", "island", "peninsula"];
+    document.querySelectorAll('svg text, svg .leader2').forEach(el => {
+      if (el.closest('.legend-block') || el.closest('.scale-bar')) return;
+      if (visible && INDIVIDUAL.includes(el.dataset.cat)) return;
+      el.style.display = visible ? '' : 'none';
+    });
+  }
+  function setCategory_seaRegionHill(v) {
+    ['sea','region','hill'].forEach(c => {
+      document.querySelectorAll('[data-cat="' + c + '"]').forEach(el => { el.style.display = v ? '' : 'none'; });
+    });
+  }
+  const presetBtns = document.querySelectorAll('.preset-btns button');
+  function applyPreset(name) {
+    presetBtns.forEach(b => b.classList.toggle('active', b.dataset.preset === name));
+    const cats = ["river", "lake", "mountain", "peak", "plain", "feature", "island", "peninsula"];
+    if (name === 'mudo') {
+      cats.forEach(cat => { setByName(ALL[cat], true); syncItemCheckboxes(cat, ALL[cat]); setCatMaster(cat, true); });
+      setCategory_seaRegionHill(true);
+      setAllLabels(false);
+    } else if (name === 'estandar') {
+      cats.forEach(cat => {
+        setByName(ALL[cat], false); setByName(DEFAULT[cat], true);
+        syncItemCheckboxes(cat, DEFAULT[cat]); setCatMaster(cat, true);
+      });
+      setCategory_seaRegionHill(true);
+      setAllLabels(true);
+    } else if (name === 'completo') {
+      cats.forEach(cat => { setByName(ALL[cat], true); syncItemCheckboxes(cat, ALL[cat]); setCatMaster(cat, true); });
+      setCategory_seaRegionHill(true);
+      setAllLabels(true);
+    }
+  }
+  presetBtns.forEach(b => b.addEventListener('click', () => applyPreset(b.dataset.preset)));
+  applyPreset('completo');
+})();
+</script>
+
+<script>
+(function(){
+  var adv=document.querySelector('.advanced-block');
+  if(!adv)return;
+  var toggles=document.querySelector('.cat-toggles');
+  if(!toggles){toggles=document.createElement('div');toggles.className='cat-toggles';adv.before(toggles);}
+  var groups=[].slice.call(adv.querySelectorAll('.advanced-group'));
+  var host=document.createElement('div');host.className='cat-lists';toggles.after(host);
+  toggles.classList.add('enhanced');
+  var chips=[];
+  var firstExisting=toggles.firstChild;
+  groups.forEach(function(g){
+    var cb=g.querySelector('[data-item-cat]');if(!cb)return;
+    var cat=cb.dataset.itemCat,items=g.querySelectorAll('.item-row');
+    var title=g.querySelector('h4').textContent.replace(/\s*\(\d+\)\s*$/,'').trim();
+    var master=document.querySelector('[data-cat-master="'+cat+'"]');
+    var lab=master?master.closest('label'):null;
+    var chip=document.createElement('span');chip.className='cat-chip'+(lab?'':' nomaster');
+    if(lab){lab.parentNode.insertBefore(chip,lab);chip.appendChild(lab);}
+    else toggles.insertBefore(chip,firstExisting);
+    var btn=document.createElement('button');btn.type='button';btn.className='cat-more';
+    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-label','Elegir elementos de «'+title+'» ('+items.length+')');
+    btn.innerHTML=(lab?'':'<span class="cat-name">'+title+'</span>')+'<span>'+items.length+'</span><span class="car">▾</span>';
+    chip.appendChild(btn);
+    var box=document.createElement('div');box.className='cat-list';box.hidden=true;
+    var grid=document.createElement('div');grid.className='cat-list-items';
+    var head=document.createElement('div');head.className='cat-list-head';
+    head.innerHTML='<span>'+title+' · '+items.length+'</span>';
+    var acts=document.createElement('span');acts.className='cat-list-acts';
+    function mk(t,fn){var b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',fn);acts.appendChild(b);}
+    function setAll(v){grid.querySelectorAll('input[type=checkbox]').forEach(function(c){if(c.checked!==v){c.checked=v;c.dispatchEvent(new Event('change',{bubbles:true}));}});}
+    mk('Marcar todos',function(){setAll(true);});
+    mk('Ninguno',function(){setAll(false);});
+    var close=document.createElement('button');close.type='button';close.textContent='Cerrar';acts.appendChild(close);head.appendChild(acts);
+    items.forEach(function(r){grid.appendChild(r);});
+    if(master)grid.addEventListener('change',function(){master.checked=[].some.call(grid.querySelectorAll('input[type=checkbox]'),function(c){return c.checked;});});
+    box.appendChild(head);box.appendChild(grid);host.appendChild(box);
+    function setOpen(o){
+      chips.forEach(function(c){if(c.chip!==chip){c.chip.classList.remove('open');c.btn.setAttribute('aria-expanded','false');c.box.hidden=true;}});
+      chip.classList.toggle('open',o);btn.setAttribute('aria-expanded',o);box.hidden=!o;
+    }
+    btn.addEventListener('click',function(){setOpen(box.hidden);});
+    close.addEventListener('click',function(){setOpen(false);btn.focus();});
+    chips.push({chip:chip,btn:btn,box:box});
+  });
+  adv.style.display='none';
+})();
+</script>
+<script>
+(function(){
+  var presets=document.querySelector('.preset-btns');
+  if(!presets)return;
+  var mudoBtn=presets.querySelector('[data-preset="mudo"]'),estBtn=presets.querySelector('[data-preset="estandar"]');
+  if(!mudoBtn||!estBtn)return;
+  var busy=false;
+  presets.querySelectorAll('[data-preset]').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(busy)return;
+      if(b===mudoBtn){
+        busy=true;estBtn.click();busy=false;
+        document.querySelectorAll('[data-item-cat]').forEach(function(c){if(c.checked){c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}));}});
+        document.querySelectorAll('svg [data-cat="hill"]').forEach(function(e){e.style.display='none';});
+        if(!document.querySelector('[data-item-cat="feature"]'))document.querySelectorAll('svg [data-cat="feature"]').forEach(function(e){e.style.display='none';});
+        presets.querySelectorAll('button').forEach(function(x){x.classList.remove('active');});
+        mudoBtn.classList.add('active');document.body.classList.add('mudo');
+      } else document.body.classList.remove('mudo');
+    });
+  });
+})();
+</script>
+<script>
+/* antisolapamiento de etiquetas: las fijas (capitales, accidentes, picos, cordilleras, mares) mandan; el resto se desplaza lo mínimo para quedar libre */
+(function(){
+  var FIXED=['capital-label','feature-label','peak-label2','range-label2','sea-label','sea-label2','inset-label','capital-label'];
+  var P1=['label','country-name-label','island-label','region-label','ccaa-name-label'];
+  var P2=['prov-name-label','river-label2','lake-label2'];
+  function cls(e){return e.getAttribute('class')||'';}
+  function has(e,list){var c=cls(e).split(/\s+/);return list.some(function(x){return c.indexOf(x)>=0;});}
+  function prio(e){if(has(e,P1))return 1;if(has(e,P2))return 2;return 0;}
+  var OFFS=[];[0,8,-8,16,-16,24,-24,32,-32].forEach(function(dy){[0,14,-14,28,-28,42,-42].forEach(function(dx){OFFS.push([dx,dy]);});});
+  OFFS.sort(function(a,b){return Math.hypot(a[0],a[1])-Math.hypot(b[0],b[1]);});
+  function shown(e,svg){var n=e;while(n&&n!==svg){if(getComputedStyle(n).display==='none')return false;n=n.parentNode;}return true;}
+  function run(){
+    var svgs=[].slice.call(document.querySelectorAll('svg')).filter(function(s){return s.querySelector('text')&&s.getBoundingClientRect().width>0;});
+    svgs.forEach(function(svg){
+      var all=[].slice.call(svg.querySelectorAll('text'));
+      all.forEach(function(e){if(e.dataset.dc){e.removeAttribute('transform');delete e.dataset.dc;}});
+      var inv=svg.getScreenCTM();if(!inv)return;inv=inv.inverse();
+      function toSvg(r){var a=svg.createSVGPoint(),b=svg.createSVGPoint();a.x=r.left;a.y=r.top;b.x=r.right;b.y=r.bottom;a=a.matrixTransform(inv);b=b.matrixTransform(inv);return {x:a.x-1.2,y:a.y-0.8,w:b.x-a.x+2.4,h:b.y-a.y+1.6};}
+      var vb=svg.viewBox.baseVal;
+      var items=[];
+      all.forEach(function(e){
+        if(e.closest('.legend-block,.scale-bar'))return;
+        if(!shown(e,svg))return;
+        var r=e.getBoundingClientRect();if(!r.width)return;
+        items.push({e:e,b:toSvg(r),p:prio(e),mv:prio(e)>0&&!e.hasAttribute('transform')});
+      });
+      var obst=[];
+      svg.querySelectorAll('circle.feature-dot,circle.capital-dot,path.peak-tri2').forEach(function(o){
+        if(!shown(o,svg))return;var r=o.getBoundingClientRect();if(!r.width)return;obst.push(toSvg(r));});
+      var placed=obst.slice();
+      function ov(b){var t=0;for(var i=0;i<placed.length;i++){var q=placed[i];var w=Math.min(b.x+b.w,q.x+q.w)-Math.max(b.x,q.x),h=Math.min(b.y+b.h,q.y+q.h)-Math.max(b.y,q.y);if(w>0&&h>0)t+=w*h;}return t;}
+      items.filter(function(i){return !i.mv;}).forEach(function(i){placed.push(i.b);});
+      items.filter(function(i){return i.mv;}).sort(function(a,b){return a.p-b.p;}).forEach(function(i){
+        var best=[0,0],o0=ov(i.b),bs=o0;
+        if(o0>0){
+          for(var k=1;k<OFFS.length;k++){
+            var o=OFFS[k],b={x:i.b.x+o[0],y:i.b.y+o[1],w:i.b.w,h:i.b.h};
+            if(b.x<vb.x||b.y<vb.y||b.x+b.w>vb.x+vb.width||b.y+b.h>vb.y+vb.height)continue;
+            var sc=ov(b)+Math.hypot(o[0],o[1])*0.05;
+            if(sc<bs-1e-6){bs=sc;best=o;if(ov(b)===0)break;}
+          }
+        }
+        placed.push({x:i.b.x+best[0],y:i.b.y+best[1],w:i.b.w,h:i.b.h});
+        if(best[0]||best[1]){i.e.setAttribute('transform','translate('+best[0]+','+best[1]+')');i.e.dataset.dc='1';}
+      });
+    });
+    /* copia a un SVG gemelo oculto (versión de impresión) */
+    var vis=[].slice.call(document.querySelectorAll('svg')).filter(function(s){return s.querySelector('text')&&s.getBoundingClientRect().width>0;});
+    var hid=[].slice.call(document.querySelectorAll('svg')).filter(function(s){return s.querySelector('text')&&!s.getBoundingClientRect().width;});
+    hid.forEach(function(h){var ht=h.querySelectorAll('text');
+      vis.forEach(function(v){var vt=v.querySelectorAll('text');if(vt.length!==ht.length)return;
+        for(var i=0;i<vt.length;i++){var t=vt[i].dataset.dc?vt[i].getAttribute('transform'):null;
+          if(ht[i].dataset.dc&&!t)ht[i].removeAttribute('transform');
+          if(t)ht[i].setAttribute('transform',t);if(t)ht[i].dataset.dc='1';else delete ht[i].dataset.dc;}});});
+  }
+  var tm=null;function sch(){clearTimeout(tm);tm=setTimeout(run,40);}
+  document.addEventListener('change',sch);
+  document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('button'))sch();});
+  window.addEventListener('load',sch);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(sch);
+  window.__declutter=run;sch();
+})();
+</script>
+
+<!-- goatcounter -->
+<script data-goatcounter="https://atlasabierto.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('.print-btn');
+if(b&&window.goatcounter&&goatcounter.count){goatcounter.count({path:'imprimir/'+location.pathname.split('/').pop().replace('.html',''),title:'Imprimir '+document.title,event:true});}});
+</script>
+<!-- /goatcounter -->
+<script src="juego.js?v=20261221a" defer></script>
+<script src="zoom.js?v=5" defer></script>
+<script src="buscador.js?v=20261214c" defer></script>
+<script src="impresion.js" defer></script>
+</body>
+</html>
