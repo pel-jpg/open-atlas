@@ -27,22 +27,32 @@
   body{background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;}
   .wrap{max-width:1440px;margin:0 auto;padding:0 32px;}
   header{display:flex;align-items:baseline;justify-content:space-between;padding:18px 32px;border-bottom:1px solid var(--line-strong);}
-  .brand{display:flex;align-items:baseline;gap:10px;}
-  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
   .brand-sub{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;}
-  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
   .plate-head{padding-top:28px;}
-  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
-  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
   h1{font-family:'Fraunces',serif;font-size:32px;margin-bottom:14px;}
   .meta-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:16px;}
-  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
-  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
-  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
   .print-btn{font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--ink);color:var(--paper);border:none;padding:8px 16px;cursor:pointer;margin-left:auto;}
   .siblings{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;}
   .siblings a{font-family:'IBM Plex Mono',monospace;font-size:11.5px;text-decoration:none;color:var(--ink-soft);border:1px solid var(--line-strong);padding:5px 12px;border-radius:999px;}
   .siblings a.current{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+  .details{margin:36px 0;display:grid;grid-template-columns:2fr 1fr;gap:40px;}
+  .details h2{font-family:'Fraunces',serif;font-size:19px;margin:22px 0 10px;}
+  .details h2:first-child{margin-top:0;}
+  .details p{font-size:14px;line-height:1.7;color:var(--ink-soft);margin-bottom:10px;}
+  .details ul{padding-left:20px;font-size:14px;line-height:1.9;color:var(--ink-soft);}
+  .info-row{padding:10px 0;border-bottom:1px solid var(--line);}
+  .info-label{display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:3px;}
+  .info-val{font-size:13.5px;}
+  .callout{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:12px 14px;font-size:12.5px;color:var(--ink-soft);margin-top:8px;}
+  footer{border-top:1px solid var(--line-strong);padding:20px 32px;text-align:center;font-size:12px;color:var(--ink-soft);}
+  .brand{display:flex;align-items:baseline;gap:10px;}
+  .brand-mark{font-family:'Fraunces',serif;font-weight:700;font-size:20px;}
+  nav a{font-size:13px;text-decoration:none;color:var(--ink-soft);margin-left:20px;}
+  .breadcrumb{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1px;color:var(--ink-soft);text-transform:uppercase;margin-bottom:14px;}
+  .breadcrumb a{color:var(--ink-soft);text-decoration:none;}
+  .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:3px 0;color:var(--ink-soft);background:none;border:none;border-bottom:2px solid var(--line-strong);border-radius:0;margin-right:14px;}
+  .tag.license{border-bottom-color:var(--gold);color:var(--ink);font-weight:600;}
+  .tag.category{border-bottom-color:var(--ink);color:var(--ink);font-weight:600;}
   .custom-panel{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:18px 20px;margin:20px 0 0;}
   .custom-panel-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:14px;}
   .custom-panel-title{font-family:'Fraunces',serif;font-size:16px;font-weight:600;}
@@ -54,16 +64,6 @@
   .capital-label{font-size:10.5px;fill:#22301F;font-family:'IBM Plex Sans',sans-serif;}
   .country-name-label{font-size:9px;fill:#22301F;opacity:0.65;font-family:'IBM Plex Mono',monospace;letter-spacing:0.5px;}
 
-  .details{margin:36px 0;display:grid;grid-template-columns:2fr 1fr;gap:40px;}
-  .details h2{font-family:'Fraunces',serif;font-size:19px;margin:22px 0 10px;}
-  .details h2:first-child{margin-top:0;}
-  .details p{font-size:14px;line-height:1.7;color:var(--ink-soft);margin-bottom:10px;}
-  .details ul{padding-left:20px;font-size:14px;line-height:1.9;color:var(--ink-soft);}
-  .info-row{padding:10px 0;border-bottom:1px solid var(--line);}
-  .info-label{display:block;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--gold);margin-bottom:3px;}
-  .info-val{font-size:13.5px;}
-  .callout{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;padding:12px 14px;font-size:12.5px;color:var(--ink-soft);margin-top:8px;}
-  footer{border-top:1px solid var(--line-strong);padding:20px 32px;text-align:center;font-size:12px;color:var(--ink-soft);}
 
   @media print{
     @page{ size: 297mm 210mm; margin: 8mm; }
@@ -174,7 +174,6 @@
     <div class="breadcrumb"><a href="index.html">Explorar</a> / <a href="geografia.html">Geografía</a> / Mundo / Político</div>
     <h1>Mundo — Político</h1>
     <div class="siblings">
-      <span style="font-size:12px;color:var(--ink-soft);align-self:center;">Mapas relacionados del Mundo:</span>
       <a href="mundo-fisico.html">Físico</a>
       <a class="current" href="mundo-politico.html">Político</a>
     </div>
