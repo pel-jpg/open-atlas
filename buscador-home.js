@@ -12,7 +12,6 @@
     var pe=fetch('buscador-elementos.json?v=20261222').then(function(r){return r.json();}).catch(function(){return [];});
     var pd=fetch('buscador-home.json?v=20261222').then(function(r){return r.json();});
     Promise.all([pd,pe]).then(function(rs){
-      var PX=document.body.getAttribute('data-pais');if(PX){rs[0]=rs[0].filter(function(e){return e.u.indexOf(PX+'/')===0;});rs[1]=rs[1].filter(function(x){return (x[2]||'').indexOf(PX)===0;});}
       data=rs[0].map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);titulos[e.u]=e.t.split(' — ')[0];return e;});
       elems=rs[1].map(function(x){return {n:x[0],tp:x[1],p:x[2],_n:norm(x[0]),_l:norm(TIPO[x[1]]||'')};});
       var q=pend;pend=[];q.forEach(function(f){f();});
@@ -62,13 +61,14 @@
     var res=[];
     data.forEach(function(e){var s=score(e,words);if(s)res.push([s,e]);});
     res.sort(function(a,b){return b[0]-a[0]||a[1].t.localeCompare(b[1].t,'es');});
-    var pg=res.map(function(r){return r[1];}),el=elemRes(words);
+    var PX=document.body.getAttribute('data-pais');function pri(L,f){if(!PX)return L;var a=[],o=[];L.forEach(function(x){(f(x).indexOf(PX+'/')===0?a:o).push(x);});return a.concat(o);}
+    var pg=pri(res.map(function(r){return r[1];}),function(e){return e.u;}),el=pri(elemRes(words),function(e){return e.p||'';});
     var nEl=Math.min(el.length,pg.length?4:8),nPg=Math.min(pg.length,8-nEl);
     shown=pg.slice(0,nPg).map(function(e){return {u:e.u,t:e.t,c:e.c};}).concat(el.slice(0,nEl).map(function(e){
       return {u:e.p+'.html?b='+encodeURIComponent(e.n)+'&t='+e.tp,t:e.n,c:(TIPO[e.tp]||'')+' · '+(titulos[e.p+'.html']||'')};
     }));
     var total=pg.length+el.length;
-    if(!shown.length){list.innerHTML='<li class="bus-vacio">No encuentro nada con «'+esc(input.value.trim())+'». Prueba con otra palabra: '+(document.body.getAttribute('data-pais')?'un río, un estado, un clima…':'un país, un órgano, una época…')+'</li>';}
+    if(!shown.length){list.innerHTML='<li class="bus-vacio">No encuentro nada con «'+esc(input.value.trim())+'». Prueba con otra palabra: un país, un órgano, una época…</li>';}
     else shown.forEach(function(e,i){
       var li=document.createElement('li');li.setAttribute('role','option');li.id='bus-o'+i;
       li.innerHTML='<a href="'+e.u+'"><span class="bus-t">'+esc(e.t)+'</span><span class="bus-c">'+esc(e.c)+'</span></a>';
