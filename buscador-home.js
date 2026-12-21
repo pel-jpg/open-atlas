@@ -3,14 +3,14 @@
   var input=box.querySelector('input'),list=box.querySelector('.bus-res'),status=box.querySelector('.bus-status');
   var data=null,loading=false,active=-1,shown=[];
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
-  var TIPO={river:'Río',lake:'Lago',country:'País',capital:'Capital',sea:'Mar',mountain:'Cordillera',peak:'Pico',plain:'Llanura',region:'Región',feature:'Accidente',cape:'Cabo',gulf:'Golfo',strait:'Estrecho',island:'Isla',peninsula:'Península',prov:'Provincia',ccaa:'Comunidad autónoma',capprov:'Capital de provincia',capccaa:'Capital de comunidad',hill:'Colina'};
+  var TIPO={river:'Río',lake:'Lago',country:'País',capital:'Capital',sea:'Mar',mountain:'Cordillera',peak:'Pico',plain:'Llanura',region:'Región',feature:'Accidente',cape:'Cabo',gulf:'Golfo',strait:'Estrecho',island:'Isla',peninsula:'Península',prov:'Provincia',ccaa:'Comunidad autónoma',capprov:'Capital de provincia',capccaa:'Capital de comunidad',hill:'Colina',estado:'Estado',capestado:'Capital de estado',clima:'Clima',vertiente:'Vertiente',bioma:'Región natural'};
   var elems=[],titulos={},pend=[];
   function load(cb){
     if(data){cb();return;}
     pend.push(cb);
     if(loading)return;loading=true;
-    var pe=fetch('buscador-elementos.json?v=20261214').then(function(r){return r.json();}).catch(function(){return [];});
-    var pd=fetch('buscador-home.json?v=20261216').then(function(r){return r.json();});
+    var pe=fetch('buscador-elementos.json?v=20261222').then(function(r){return r.json();}).catch(function(){return [];});
+    var pd=fetch('buscador-home.json?v=20261222').then(function(r){return r.json();});
     Promise.all([pd,pe]).then(function(rs){
       var PX=document.body.getAttribute('data-pais');if(PX){rs[0]=rs[0].filter(function(e){return e.u.indexOf(PX+'/')===0;});rs[1]=rs[1].filter(function(x){return (x[2]||'').indexOf(PX)===0;});}
       data=rs[0].map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);titulos[e.u]=e.t.split(' — ')[0];return e;});
@@ -68,7 +68,7 @@
       return {u:e.p+'.html?b='+encodeURIComponent(e.n)+'&t='+e.tp,t:e.n,c:(TIPO[e.tp]||'')+' · '+(titulos[e.p+'.html']||'')};
     }));
     var total=pg.length+el.length;
-    if(!shown.length){list.innerHTML='<li class="bus-vacio">No encuentro nada con «'+esc(input.value.trim())+'». Prueba con otra palabra: un país, un órgano, una época…</li>';}
+    if(!shown.length){list.innerHTML='<li class="bus-vacio">No encuentro nada con «'+esc(input.value.trim())+'». Prueba con otra palabra: '+(document.body.getAttribute('data-pais')?'un río, un estado, un clima…':'un país, un órgano, una época…')+'</li>';}
     else shown.forEach(function(e,i){
       var li=document.createElement('li');li.setAttribute('role','option');li.id='bus-o'+i;
       li.innerHTML='<a href="'+e.u+'"><span class="bus-t">'+esc(e.t)+'</span><span class="bus-c">'+esc(e.c)+'</span></a>';
