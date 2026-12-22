@@ -46,6 +46,8 @@
     var bg=lg.querySelector('rect'); if(!bg) return;
     var x0=+bg.getAttribute('x'), h0=+bg.getAttribute('height'), y=+bg.getAttribute('y')+h0-4;
     bg.setAttribute('height',h0+19);
+    var tr=/translate\(([-\d.]+),\s*([-\d.]+)\)\s*scale\(([\d.]+)\)/.exec(lg.getAttribute('transform')||'');
+    if(tr&&+bg.getAttribute('y')===0) lg.setAttribute('transform','translate('+tr[1]+','+(+tr[2]-19*+tr[3])+') scale('+tr[3]+')');
     var row=document.createElementNS(NS,'g'); row.setAttribute('class','lg-hint-row');
     var p=star(x0+21,y+6.5,.9,''); p.setAttribute('fill','#fff'); p.setAttribute('stroke','#241b12'); p.setAttribute('stroke-width','1'); row.appendChild(p);
     var te=document.createElementNS(NS,'text'); te.setAttribute('x',x0+40); te.setAttribute('y',y+10.5); te.setAttribute('font-size','11.5'); te.setAttribute('font-weight','600'); te.setAttribute('fill','#1b1409'); te.setAttribute('font-family',"'IBM Plex Sans',sans-serif");
