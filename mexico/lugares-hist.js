@@ -52,6 +52,21 @@
     te.textContent='Pulsa una estrella para ver su ficha'; row.appendChild(te); lg.appendChild(row);
   }
   fixLegend();
+  /* Tamaño uniforme de las estrellas: 12 px (lugares) y 15 px (acontecimientos), sea cual sea la ventana del mapa */
+  var base=new WeakMap();
+  function norm(){
+    var m=svg.getScreenCTM(); if(!m||!(m.a>0)) return; var a=m.a;
+    [].forEach.call(svg.querySelectorAll('path.star'),function(p){
+      var o=base.get(p);
+      if(!o){var t=p.getAttribute('transform')||'', q=/scale\(([\d.]+)\)/.exec(t), bb; try{bb=p.getBBox();}catch(e){return;}
+        o={t:t,k:q?+q[1]:1,cx:bb.x+bb.width/2,cy:bb.y+bb.height/2,h:bb.height}; base.set(p,o);}
+      var f=(/cstar/.test(p.getAttribute('class')||'')?12:15)/(o.h*o.k*a);
+      p.setAttribute('transform',o.t+' translate('+o.cx+','+o.cy+') scale('+f.toFixed(4)+') translate('+(-o.cx)+','+(-o.cy)+')');
+    });
+  }
+  norm();
+  try{new MutationObserver(norm).observe(svg,{attributes:true,attributeFilter:['viewBox']});}catch(e){}
+  window.addEventListener('resize',norm);
   function close(){ if(panel){panel.remove();panel=null;} }
   function open(keys){
     close(); panel=document.createElement('div'); panel.className='lg-p'; panel.setAttribute('role','dialog');
