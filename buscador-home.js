@@ -3,13 +3,13 @@
   var input=box.querySelector('input'),list=box.querySelector('.bus-res'),status=box.querySelector('.bus-status');
   var data=null,loading=false,active=-1,shown=[];
   function norm(s){return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
-  var TIPO={river:'Río',lake:'Lago',country:'País',capital:'Capital',sea:'Mar',mountain:'Cordillera',peak:'Pico',plain:'Llanura',region:'Región',feature:'Accidente',cape:'Cabo',gulf:'Golfo',strait:'Estrecho',island:'Isla',peninsula:'Península',prov:'Provincia',ccaa:'Comunidad autónoma',capprov:'Capital de provincia',capccaa:'Capital de comunidad',hill:'Colina',estado:'Estado',capestado:'Capital de estado',clima:'Clima',vertiente:'Vertiente',bioma:'Región natural'};
+  var TIPO={river:'Río',lake:'Lago',country:'País',capital:'Capital',sea:'Mar',mountain:'Cordillera',peak:'Pico',plain:'Llanura',region:'Región',feature:'Accidente',lugar:'Lugar o hecho',cape:'Cabo',gulf:'Golfo',strait:'Estrecho',island:'Isla',peninsula:'Península',prov:'Provincia',ccaa:'Comunidad autónoma',capprov:'Capital de provincia',capccaa:'Capital de comunidad',hill:'Colina',estado:'Estado',capestado:'Capital de estado',clima:'Clima',vertiente:'Vertiente',bioma:'Región natural'};
   var elems=[],titulos={},pend=[];
   function load(cb){
     if(data){cb();return;}
     pend.push(cb);
     if(loading)return;loading=true;
-    var pe=fetch('buscador-elementos.json?v=20261222').then(function(r){return r.json();}).catch(function(){return [];});
+    var pe=fetch('buscador-elementos.json?v=20261222c').then(function(r){return r.json();}).catch(function(){return [];});
     var pd=fetch('buscador-home.json?v=20261222').then(function(r){return r.json();});
     Promise.all([pd,pe]).then(function(rs){
       data=rs[0].map(function(e){e._t=norm(e.t);e._d=norm(e.d);e._k=norm(e.k);e._c=norm(e.c);titulos[e.u]=e.t.split(' — ')[0];return e;});

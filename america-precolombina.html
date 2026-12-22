@@ -261,7 +261,7 @@ const per=document.getElementById('periods');
 META.forEach((m,i)=>{const b=document.createElement('button');b.textContent=m.year;b.onclick=()=>show(i);per.appendChild(b);});
 function show(i){
   cur=i;
-  {const sv=document.getElementById('mapsvg');sv.setAttribute('viewBox',VB[i].join(' '));sv.style.setProperty('--sc',VB[i][2]/1000);}
+  {const sv=document.getElementById('mapsvg');sv.setAttribute('viewBox',VB[i].join(' '));sv.style.setProperty('--sc',VB[i][2]/1000);}window.AtlasZoom&&AtlasZoom.rebase&&AtlasZoom.rebase();
   document.querySelectorAll('.view').forEach((g,k)=>g.style.display=(k===i)?'inline':'none');
   [...per.children].forEach((b,k)=>b.classList.toggle('active',k===i));
   document.getElementById('st-title').textContent=META[i].year+' · '+META[i].title;
@@ -297,7 +297,7 @@ LEG.forEach((L,i)=>{if([...document.querySelectorAll('#mapsvg path.star')].some(
 show(0);
 </script>
 <script src="quiz/america-precolombina.js"></script><script src="practicar.js"></script><script src="declutter-hist.js"></script><script src="lugares/america-precolombina.js"></script><script src="lugares.js"></script>
-<script src="zoom.js?v=5" defer></script>
+<script src="mexico/zoom-hist.js?v=1" defer></script>
 <script src="impresion.js" defer></script>
 <script>
 (function(){var b=document.getElementById('paisBtn'),l=document.getElementById('paisList');if(!b||!l)return;
