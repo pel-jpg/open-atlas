@@ -54,7 +54,7 @@
   .tag{font-family:'IBM Plex Mono',monospace;font-size:11px;padding:5px 11px;border-radius:999px;border:1px solid var(--line-strong);}
   .tag.license{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:600;}
   .tag.category{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:600;}
-  .map-frame{background:var(--water);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
+  .map-frame{background:var(--paper-2);border:1px solid var(--line-strong);border-radius:2px;margin:28px 0;padding:0;overflow:hidden;}
 
   .land-base{fill:#a8c070;stroke:none;}
   .hill-zone{fill:#d9c36a;opacity:0.75;stroke:none;}
@@ -106,7 +106,7 @@
     header,.breadcrumb,.meta-row,.siblings,.details,footer,.print-btn,.plate-head,.custom-panel{display:none !important;}
     .wrap{max-width:none;padding:0;margin:0;width:281mm;}
     .map-frame{margin:0 !important;border:none !important;padding:0 !important;width:281mm !important;height:194mm !important;}
-    .map-frame svg{display:block;width:281mm !important;height:194mm !important;}
+    .map-frame svg{display:block;box-shadow:0 0 0 1px var(--line-strong);width:281mm !important;height:194mm !important;}
   }
   /* impresión: conservar el azul del mar y rotular los mares en negro */
   @media print{
@@ -144,7 +144,7 @@
   .cat-list-acts button{all:unset;cursor:pointer;font-size:11px;letter-spacing:0;text-transform:none;color:var(--ink-soft);text-decoration:underline;}
   .cat-list-acts button:hover{color:var(--ink);}
   .preset-btns [hidden]{display:none !important;}
-  /*mf-block*/ .map-frame svg{display:block;}
+  /*mf-block*/ .map-frame svg{display:block;box-shadow:0 0 0 1px var(--line-strong);}
 
   /* --- rotulos sobre relieve hipsometrico --- */
   svg text.range-label2,svg text.peak-label2,svg text.region-label,svg text.island-label,svg text.feature-label,svg text.river-label2,svg text.lake-label2,svg text.label{paint-order:stroke;stroke:rgba(255,255,255,.4);stroke-width:1.1px;stroke-linejoin:round;}
