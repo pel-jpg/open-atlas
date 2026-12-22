@@ -147,7 +147,7 @@
 <body>
 <header>
   <div class="brand"><a href="mexico/" style="text-decoration:none;color:inherit;"><img src="logo.svg" alt="" width="26" height="26" style="vertical-align:-5px;margin-right:8px"><span class="brand-mark">Atlas Abierto</span></a><span class="brand-sub">Mapas escolares</span></div>
-  <div class="hd-right"><nav><a href="geografia.html">Geografía</a><a href="mexico/historia.html">Historia</a><a href="biologia.html">Biología</a><a href="geologia.html">Geología</a><a href="mexico/ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav><div class="pais"><button type="button" class="pais-btn" id="paisBtn" aria-haspopup="true" aria-expanded="false" aria-controls="paisList" aria-label="Elegir país">México ▾</button><ul class="pais-list" id="paisList" hidden><li><a href="index.html">España</a></li><li><a href="mexico/" aria-current="true">México</a></li></ul></div></div>
+  <div class="hd-right"><nav><a href="mexico/geografia.html">Geografía</a><a href="mexico/historia.html">Historia</a><a href="biologia.html">Biología</a><a href="geologia.html">Geología</a><a href="mexico/ayuda.html">Ayuda</a><a href="licencias.html">Licencias</a></nav><div class="pais"><button type="button" class="pais-btn" id="paisBtn" aria-haspopup="true" aria-expanded="false" aria-controls="paisList" aria-label="Elegir país">México ▾</button><ul class="pais-list" id="paisList" hidden><li><a href="index.html">España</a></li><li><a href="mexico/" aria-current="true">México</a></li></ul></div></div>
 </header>
 <div class="wrap">
   <div class="plate-head">
@@ -402,5 +402,6 @@ b.addEventListener('click',function(e){e.stopPropagation();set(l.hidden);});
 document.addEventListener('click',function(e){if(!l.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){set(false);b.focus();}});})();
 </script>
+<script src="pais.js?v=1" defer></script>
 </body>
 </html>
