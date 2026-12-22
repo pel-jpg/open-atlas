@@ -29,6 +29,8 @@
     var cs=g.querySelectorAll('circle'), rc=g.querySelector('rect.fort'), a, cx, cy, k, cap=false;
     if(cs.length){a=cs[0]; cx=+a.getAttribute('cx'); cy=+a.getAttribute('cy'); var r=+a.getAttribute('r')||2.6; cap=/\bcap\b/.test(a.getAttribute('class')||'');
       k=g.classList.contains('ev')?1:Math.max(.6,r*.27);
+      var fl=1; try{var vb=(typeof VB!=='undefined'&&g.dataset&&g.dataset.from!=null)?VB[+g.dataset.from]:null, W=svg.getBoundingClientRect().width||1374, sx=vb?W/Math.max(vb[2],vb[3]*1.78):svg.getScreenCTM().a; fl=Math.min(1,13/(14.5*sx));}catch(e){}
+      if(k===.6&&fl<.6)k=fl; else if(k===1&&fl<1)k=Math.min(1,fl*1.3);
       for(var i=1;i<cs.length;i++) cs[i].remove();
     } else if(rc){a=rc; cx=+rc.getAttribute('x')+(+rc.getAttribute('width'))/2; cy=+rc.getAttribute('y')+(+rc.getAttribute('height'))/2; k=.6;
     } else return;
