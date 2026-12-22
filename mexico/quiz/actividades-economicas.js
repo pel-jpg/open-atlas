@@ -3,8 +3,8 @@ window.QUIZ={
 "cards": [
 {
 "s": 0,
-"f": "¿Qué sector económico forman el campo, la pesca y la minería?",
-"b": "El sector primario. La industria es el secundario, y el comercio, el turismo y los servicios son el terciario."
+"f": "¿Qué sector económico forman la agricultura, la ganadería y la pesca?",
+"b": "El sector primario. La minería y la industria son el secundario, y el comercio, el turismo y los servicios son el terciario."
 },
 {
 "s": 0,
