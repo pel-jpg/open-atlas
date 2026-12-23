@@ -13,7 +13,7 @@ window.LUGARES={
 },
 "Oaxaca": {
 "k": "Ciudad",
-"t": "Capital del estado de Oaxaca. Vicente Guerrero fue llevado preso a esta región y fusilado cerca, en Cuilapan. Allí nacieron también Benito Juárez y Porfirio Díaz."
+"t": "Capital del estado de Oaxaca. Vicente Guerrero fue llevado preso a esta región y fusilado cerca, en Cuilapan. En el estado nacieron también Benito Juárez y Porfirio Díaz."
 },
 "San Felipe de Austin": {
 "k": "Ciudad",
@@ -25,7 +25,7 @@ window.LUGARES={
 },
 "Monterrey": {
 "k": "Ciudad",
-"t": "Capital de Nuevo León. En septiembre de 1846 fue tomada por el ejército estadounidense de Zachary Taylor, después de tres días de combates."
+"t": "Capital de Nuevo León. En septiembre de 1846 fue tomada por el ejército estadounidense de Zachary Taylor, tras combates del 21 al 24 de septiembre."
 },
 "Plan de Iguala (1821)": {
 "k": "Acontecimiento",
@@ -37,7 +37,7 @@ window.LUGARES={
 },
 "Plan de Casa Mata (1823)": {
 "k": "Acontecimiento",
-"t": "El 1 de febrero de 1823 el general José Antonio de Echávarri, enviado contra Santa Anna, y otros jefes firmaron en Casa Mata, junto a Veracruz, un plan que pedía instalar un nuevo congreso. Las provincias se sumaron y Iturbide abdicó el 19 de marzo."
+"t": "El 1 de febrero de 1823 el general José Antonio de Echávarri, enviado contra Santa Anna, y otros jefes firmaron en Casa Mata, junto a Veracruz, un plan que pedía instalar un nuevo congreso. Las provincias se sumaron e Iturbide abdicó el 19 de marzo."
 },
 "Fusilamiento de Iturbide (1824)": {
 "k": "Acontecimiento",
@@ -97,7 +97,7 @@ window.LUGARES={
 },
 "Ratificación del Tratado de Guadalupe Hidalgo (1848)": {
 "k": "Acontecimiento",
-"t": "Se firmó el 2 de febrero de 1848 en la villa de Guadalupe Hidalgo, al norte de la capital, y el Congreso lo ratificó en Querétaro, adonde se había trasladado el gobierno. México reconoció el Río Bravo como frontera con Texas y cedió Nuevo México y Alta California. Perdió más de la mitad de su territorio y recibió 15 millones de dólares. Se cuenta con más detalle en «La pérdida de territorio»."
+"t": "Se firmó el 2 de febrero de 1848 en la villa de Guadalupe Hidalgo, al norte de la capital, y el Congreso lo ratificó en Querétaro, adonde se había trasladado el gobierno. México reconoció el Río Bravo como frontera con Texas y cedió Nuevo México y Alta California. Perdió alrededor de la mitad de su territorio y recibió 15 millones de dólares. Se cuenta con más detalle en «La pérdida de territorio»."
 },
 "Guerra de Castas (1847)": {
 "k": "Acontecimiento",

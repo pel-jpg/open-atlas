@@ -65,11 +65,11 @@ window.LUGARES={
 },
 "Tzintzuntzan": {
 "k": "Ciudad",
-"t": "Centro del pueblo purépecha, en el lago de Pátzcuaro (Michoacán), que fue la capital del reino purépecha o tarasco, sobre todo en el siglo XV. Sus yácatas son bases piramidales semicirculares. Los purépechas resistieron a los mexicas y no fueron conquistados por ellos; el reino cayó ante los españoles en 1530."
+"t": "Centro del pueblo purépecha, en el lago de Pátzcuaro (Michoacán), que fue la capital del reino purépecha o tarasco, sobre todo en el siglo XV. Sus yácatas son bases piramidales semicirculares. Los purépechas resistieron a los mexicas y no fueron conquistados por ellos; el reino se sometió a los españoles hacia 1522, y en 1530 su último gobernante fue ejecutado."
 },
 "Tenochtitlan": {
 "k": "Ciudad",
-"t": "Capital mexica, fundada en 1325 en un islote del lago de Texcoco y unida a la orilla por calzadas. Tenía el Templo Mayor, palacios, mercados y barrios con canales y chinampas. En 1519 contaba con entre 200 000 y 250 000 habitantes. Fue tomada por Cortés y sus aliados en 1521, y sobre sus ruinas se levantó la Ciudad de México."
+"t": "Capital mexica, fundada en 1325 en un islote del lago de Texcoco y unida a la orilla por calzadas. Tenía el Templo Mayor, palacios, mercados y barrios con canales y chinampas. En 1519 contaba, según muchas estimaciones, con entre 200 000 y 250 000 habitantes. Fue tomada por Cortés y sus aliados en 1521, y sobre sus ruinas se levantó la Ciudad de México."
 },
 "Texcoco": {
 "k": "Ciudad",

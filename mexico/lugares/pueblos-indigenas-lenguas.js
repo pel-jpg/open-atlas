@@ -25,7 +25,7 @@ window.LUGARES={
 },
 "Náhuatl (Sierra Norte de Puebla)": {
 "k": "Yuto-nahua",
-"t": "En las montañas del norte de Puebla se habla náhuatl desde hace siglos. Es la lengua de los mexicas, y el español tomó de ella palabras como chocolate, tomate, aguacate y chile."
+"t": "En las montañas del norte de Puebla se habla náhuatl desde hace siglos. Fue también la lengua de los mexicas, y el español tomó de ella palabras como chocolate, tomate, aguacate y chile."
 },
 "Náhuatl (Guerrero)": {
 "k": "Yuto-nahua",

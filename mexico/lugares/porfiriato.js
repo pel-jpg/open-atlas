@@ -69,6 +69,6 @@ window.LUGARES={
 },
 "Fiestas del Centenario (1910)": {
 "k": "Acontecimiento",
-"t": "En septiembre de 1910 Díaz celebró el centenario del Grito de Dolores con desfiles, inauguraciones y visitas de delegaciones extranjeras. Se inauguró el Ángel de la Independencia. Pocas semanas después comenzó la crisis política."
+"t": "En septiembre de 1910 Díaz celebró el centenario del Grito de Dolores con desfiles, inauguraciones y visitas de delegaciones extranjeras. Se inauguró el Ángel de la Independencia. Pocas semanas después empezó la Revolución."
 }
 };

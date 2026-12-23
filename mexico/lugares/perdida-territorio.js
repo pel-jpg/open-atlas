@@ -57,11 +57,11 @@ window.LUGARES={
 },
 "Matamoros": {
 "k": "Ciudad",
-"t": "Ciudad mexicana en el río Bravo. En abril de 1846, cuando el ejército de Taylor llegó a la orilla opuesta, comenzó la guerra. Taylor la ocupó en mayo, tras las batallas de Palo Alto y Resaca de la Palma."
+"t": "Ciudad mexicana en el río Bravo. A fines de marzo de 1846 el ejército de Taylor llegó a la orilla opuesta y en abril hubo los primeros choques armados: así comenzó la guerra. Taylor la ocupó en mayo, tras las batallas de Palo Alto y Resaca de la Palma."
 },
 "Monterrey": {
 "k": "Ciudad",
-"t": "Ciudad del noreste, que defendió el ejército mexicano de Pedro de Ampudia. Taylor la tomó en septiembre de 1846 tras cuatro días de combates."
+"t": "Ciudad del noreste, que defendió el ejército mexicano de Pedro de Ampudia. Taylor la tomó tras combates del 21 al 24 de septiembre de 1846."
 },
 "Palo Alto y Resaca de la Palma (1846)": {
 "k": "Batalla",
@@ -97,7 +97,7 @@ window.LUGARES={
 },
 "Tratado de Guadalupe Hidalgo (1848)": {
 "k": "Acontecimiento",
-"t": "Firmado el 2 de febrero de 1848 por los comisionados Nicolás Trist, de Estados Unidos, y los representantes de México. Fijó la nueva frontera: el río Bravo y una línea hasta el Pacífico, al sur de San Diego. México cedió más de 1,3 millones de km², recibió 15 millones de dólares y el tratado reconoció derechos a los habitantes de los territorios cedidos."
+"t": "Firmado el 2 de febrero de 1848 por los comisionados Nicolás Trist, de Estados Unidos, y los representantes de México. Fijó la nueva frontera: el río Bravo y una línea hasta el Pacífico, al sur de San Diego. México cedió más de 1.3 millones de km², recibió 15 millones de dólares y el tratado reconoció derechos a los habitantes de los territorios cedidos."
 },
 "Tucson": {
 "k": "Ciudad",

@@ -137,7 +137,7 @@ window.LUGARES={
 },
 "Cuernavaca": {
 "k": "Ciudad",
-"t": "Ciudad del sur del valle de México por la que pasaron las fuerzas trigarantes en su camino a la capital."
+"t": "Ciudad al sur del valle de México por la que pasaron las fuerzas trigarantes en su camino a la capital."
 },
 "Puebla": {
 "k": "Ciudad",
@@ -145,11 +145,11 @@ window.LUGARES={
 },
 "Córdoba": {
 "k": "Ciudad",
-"t": "En esta villa veracruzana se firmaron el 24 de agosto de 1821 los Tratados de Córdoba entre Iturbide y el último virrey, Juan O’Donojú. Reconocían la independencia del Imperio Mexicano, aunque el gobierno español nunca los aceptó."
+"t": "En esta villa veracruzana se firmaron el 24 de agosto de 1821 los Tratados de Córdoba entre Iturbide y Juan O’Donojú, considerado el último virrey. Reconocían la independencia del Imperio Mexicano, aunque el gobierno español nunca los aceptó."
 },
 "Tratados de Córdoba (24 agosto 1821)": {
 "k": "Acontecimiento",
-"t": "Acuerdo entre Agustín de Iturbide y Juan O’Donojú, último representante del rey. Reconocía la independencia de México y confirmaba el Plan de Iguala. España nunca lo aceptó, y solo reconoció a México en 1836."
+"t": "Acuerdo entre Agustín de Iturbide y Juan O’Donojú, considerado el último virrey. Reconocía la independencia de México y confirmaba el Plan de Iguala. España nunca lo aceptó, y solo reconoció a México en 1836."
 },
 "Entrada del Ejército Trigarante (27 sept. 1821)": {
 "k": "Acontecimiento",

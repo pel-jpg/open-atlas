@@ -169,7 +169,7 @@ window.LUGARES={
 },
 "Oaxaca": {
 "k": "Ciudad colonial",
-"t": "Capital del estado del mismo nombre. Su centro histórico y la zona arqueológica de Monte Albán son Patrimonio de la Humanidad. Es famosa por su gastronomía y sus pueblos indígenas."
+"t": "Capital del estado del mismo nombre. Su centro histórico y la zona arqueológica de Monte Albán son Patrimonio de la Humanidad. Es famosa por su gastronomía y su diversidad cultural."
 },
 "Zacatecas": {
 "k": "Ciudad colonial",

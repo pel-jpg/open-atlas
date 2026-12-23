@@ -59,7 +59,7 @@ window.QUIZ={
 {
 "s": 3,
 "f": "¿Qué es un sitio Patrimonio de la Humanidad?",
-"b": "Un lugar que la UNESCO protege por su valor para toda la humanidad."
+"b": "Un lugar que la UNESCO reconoce por su valor para toda la humanidad."
 },
 {
 "s": 3,

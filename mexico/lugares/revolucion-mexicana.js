@@ -45,7 +45,7 @@ window.LUGARES={
 },
 "Plan de Ayala (1911)": {
 "k": "Acontecimiento",
-"t": "Documento redactado en Ayoxustla, Puebla, y firmado el 28 de noviembre de 1911, que acusaba a Madero de traicionar la Revolución y pedía devolver las tierras, los montes y las aguas que las haciendas habían quitado a los pueblos."
+"t": "Documento redactado en Ayoxustla, Puebla, y firmado el 28 de noviembre de 1911 (la estrella marca Villa de Ayala, en Morelos, de donde toma su nombre), que acusaba a Madero de traicionar la Revolución y pedía devolver las tierras, los montes y las aguas que las haciendas habían quitado a los pueblos."
 },
 "Torreón": {
 "k": "Ciudad",

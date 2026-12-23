@@ -19,7 +19,7 @@ window.QUIZ={
 {
 "s": 1,
 "f": "¿Dónde fue derrotado y capturado Santa Anna?",
-"b": "En San Jacinto, el 21 de abril de 1836."
+"b": "En San Jacinto: fue derrotado el 21 de abril de 1836 y capturado al día siguiente."
 },
 {
 "s": 1,
@@ -44,7 +44,7 @@ window.QUIZ={
 {
 "s": 2,
 "f": "¿Cómo se recuerda en México la guerra de 1846–1848?",
-"b": "Como la intervención norteamericana."
+"b": "Como la intervención norteamericana o la invasión estadounidense."
 },
 {
 "s": 3,

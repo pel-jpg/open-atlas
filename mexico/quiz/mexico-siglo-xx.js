@@ -14,7 +14,7 @@ window.QUIZ={
 {
 "s": 0,
 "f": "¿Qué ocurrió el 18 de marzo de 1938?",
-"b": "Lázaro Cárdenas expropió el petróleo, y se creó Pemex."
+"b": "Lázaro Cárdenas expropió el petróleo; Pemex se creó en junio de ese año."
 },
 {
 "s": 0,
@@ -29,7 +29,7 @@ window.QUIZ={
 {
 "s": 1,
 "f": "¿Qué pasó en Tlatelolco el 2 de octubre de 1968?",
-"b": "Fuerzas del Estado dispararon contra un mitin del movimiento estudiantil."
+"b": "Fuerzas del Estado dispararon contra un mitin del movimiento estudiantil: la masacre de Tlatelolco."
 },
 {
 "s": 1,

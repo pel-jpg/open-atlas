@@ -109,7 +109,7 @@ window.LUGARES={
 },
 "Puebla": {
 "k": "Ciudad",
-"t": "Capital del estado de Puebla, con casi dos millones de habitantes en la ciudad, al este del Popocatépetl. Cuando el volcán lanza ceniza, el viento la lleva con frecuencia a la ciudad."
+"t": "Capital del estado de Puebla, con cerca de 1.7 millones de habitantes en el municipio, al este del Popocatépetl. Cuando el volcán lanza ceniza, el viento la lleva con frecuencia a la ciudad."
 },
 "Amecameca": {
 "k": "Pueblo",

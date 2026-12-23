@@ -14,7 +14,7 @@ window.QUIZ={
 {
 "s": 0,
 "f": "¿Cuándo cayó Tenochtitlan?",
-"b": "El 13 de agosto de 1521, cuando Cuauhtémoc se rindió tras un sitio de unos tres meses."
+"b": "El 13 de agosto de 1521, cuando Cuauhtémoc fue capturado tras un sitio de unos tres meses."
 },
 {
 "s": 0,

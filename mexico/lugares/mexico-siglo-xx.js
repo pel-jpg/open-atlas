@@ -25,7 +25,7 @@ window.LUGARES={
 },
 "Movimiento estudiantil y Tlatelolco (1968)": {
 "k": "Acontecimiento",
-"t": "Entre julio y octubre de 1968 hubo un movimiento de estudiantes que pedía libertades y el fin de la represión. El 2 de octubre, diez días antes de los Juegos Olímpicos, fuerzas del Estado dispararon contra un mitin en la Plaza de las Tres Culturas, en Tlatelolco, y murió mucha gente. La cifra sigue en discusión: la oficial fue de unas 20 personas, y otras fuentes hablan de cientos. Los Juegos Olímpicos se celebraron del 12 al 27 de octubre en la Ciudad de México."
+"t": "Entre julio y octubre de 1968 hubo un movimiento de estudiantes que pedía libertades y el fin de la represión. El 2 de octubre, diez días antes de los Juegos Olímpicos, fuerzas del Estado dispararon contra un mitin en la Plaza de las Tres Culturas, en Tlatelolco. Es la masacre de Tlatelolco. La cifra de muertos sigue en discusión: la oficial fue de unas 20 personas, y otras fuentes hablan de cientos. Los Juegos Olímpicos se celebraron del 12 al 27 de octubre en la Ciudad de México."
 },
 "Monterrey: industria": {
 "k": "Acontecimiento",
@@ -49,7 +49,7 @@ window.LUGARES={
 },
 "Terremoto de 1985": {
 "k": "Acontecimiento",
-"t": "El 19 de septiembre de 1985 un sismo de magnitud 8.1, con epicentro frente a la costa de Michoacán, destruyó edificios en la capital. Murieron miles de personas, y la sociedad civil se organizó para ayudar, ante la lentitud del gobierno."
+"t": "El 19 de septiembre de 1985 un sismo de magnitud 8.1, con epicentro frente a la costa de Michoacán, destruyó edificios en la capital. Murieron miles de personas, y la sociedad civil se organizó para ayudar, cuando la respuesta oficial tardó en llegar."
 },
 "Levantamiento zapatista (1994)": {
 "k": "Acontecimiento",

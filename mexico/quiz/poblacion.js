@@ -13,7 +13,7 @@ window.QUIZ={
 },
 {
 "s": 0,
-"f": "¿En qué parte del país vive la mayoría de la población?",
+"f": "¿Dónde se concentra más la población del país?",
 "b": "En el centro, alrededor del valle de México."
 },
 {
