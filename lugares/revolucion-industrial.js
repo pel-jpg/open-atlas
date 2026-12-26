@@ -168,6 +168,7 @@ window.LUGARES={
 "t": "Principal cuenca de carbón de España, en los valles del Nalón y el Caudal, que abastecía a la siderurgia."
 },
 "Watt: máquina de vapor (1769-76)": {
+"img": {"src": "img/revolucion-industrial/watt-maquina-de-vapor-1769-76.jpg", "alt": "Watt: máquina de vapor (1769-76)", "cap": "Watt: máquina de vapor. James Eckford Lauder (1811 - 1869) (Scottish).", "url": "https://commons.wikimedia.org/wiki/File:James_Eckford_Lauder_-_James_Watt_and_the_Steam_Engine-_the_Dawn_of_the_Nineteenth_Century_-_Google_Art_Project.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En 1769 James Watt patentó un condensador separado que mejoraba mucho la máquina de vapor de Newcomen. Con el empresario Matthew Boulton fabricó máquinas en Birmingham desde 1775, y las primeras funcionaron en 1776."
 },
@@ -180,6 +181,7 @@ window.LUGARES={
 "t": "Terminado en 1779 sobre el río Severn, es el primer gran puente de hierro fundido del mundo. Se levantó en Coalbrookdale, donde Abraham Darby ya fundía hierro con coque desde 1709."
 },
 "Stockton-Darlington (1825)": {
+"img": {"src": "img/revolucion-industrial/stockton-darlington-1825.jpg", "alt": "Stockton-Darlington (1825)", "cap": "Stockton-Darlington. Gillett's Crossing from Bristol, United Kingdom.", "url": "https://commons.wikimedia.org/wiki/File:Stockton_%26_Darlington_Railway_0-4-0_No._1_%27Locomotion%27_(1825)_Head_of_Steam,_Darlington_30.06.2009_P6300119_(10192855826).jpg", "lic": "CC BY 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Abierta en septiembre de 1825, fue el primer ferrocarril público del mundo con locomotoras de vapor, pensado sobre todo para transportar carbón."
 },
@@ -212,6 +214,7 @@ window.LUGARES={
 "t": "La Gran Exposición de Londres de 1851 se celebró en el Palacio de Cristal, de hierro y vidrio, en Hyde Park. Recibió más de seis millones de visitas y mostró el poderío industrial británico."
 },
 "Barcelona-Mataró (1848)": {
+"img": {"src": "img/revolucion-industrial/barcelona-mataro-1848.jpg", "alt": "Barcelona-Mataró (1848)", "cap": "Barcelona-Mataró. Konkordia.", "url": "https://commons.wikimedia.org/wiki/File:Memoria_Junta_d%27accionistes_Barcelona-Matar%C3%B3.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Abierta en 1848, de unos 28 km, fue la primera línea de ferrocarril de la España peninsular."
 },

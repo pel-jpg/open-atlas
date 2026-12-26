@@ -48,6 +48,7 @@ window.LUGARES={
 "t": "El jefe del Estado Mayor alemán, Falkenhayn, quería «desangrar a Francia» atacando una posición que no podía abandonar por razones de prestigio. Comenzó el 21 de febrero con un bombardeo de más de un millón de proyectiles. Los franceses, a las órdenes de Pétain, defendieron la «Vía Sagrada», la carretera para abastecer el frente. La batalla duró diez meses y causó unos 700.000 bajas entre muertos y heridos. Los franceses recuperaron casi todo el terreno."
 },
 "Somme (1916)": {
+"img": {"src": "img/primera-guerra-mundial/somme-1916.jpg", "alt": "Somme (1916)", "cap": "Somme. John Warwick Brooke.", "url": "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 1 de julio, tras una semana de bombardeos, el ejército británico atacó a lo largo del río Somme. Los alemanes, en refugios profundos, sobrevivieron al bombardeo. Murieron unos 20.000 británicos en un solo día, el peor de su historia. La batalla duró hasta noviembre, con más de un millón de bajas en total y un avance de unos diez kilómetros. En septiembre se utilizaron por primera vez los carros de combate."
 },

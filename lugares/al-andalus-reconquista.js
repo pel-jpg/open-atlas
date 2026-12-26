@@ -80,10 +80,12 @@ window.LUGARES={
 "t": "Gran puerto y centro comercial de Al-Ándalus, con industria de seda, y sede de un reino taifa. Entre 1147 y 1157 la ocuparon los cristianos. Pasó a ser nazarí. Los Reyes Católicos, tras tomar Baza, recibieron la rendición de Almería en diciembre de 1489, de la mano de El Zagal, que había gobernado el reino."
 },
 "Guadalete (711)": {
+"img": {"src": "img/al-andalus-reconquista/guadalete-711.jpg", "alt": "Guadalete (711)", "cap": "Guadalete. Bernardo Blanco y Pérez.", "url": "https://commons.wikimedia.org/wiki/File:El_rey_Don_Rodrigo_arengando_a_sus_tropas_en_la_batalla_de_Guadalete_(Museo_del_Prado).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tariq ibn Ziyad desembarcó en el peñón que luego llevó su nombre, Gibraltar, y derrotó a Rodrigo, último rey visigodo. El reino estaba debilitado por luchas internas entre nobles. Al año siguiente llegó Musa ibn Nusayr, gobernador del norte de África, con un segundo ejército. En menos de una década, los musulmanes habían ocupado casi toda la península, salvo las montañas del norte."
 },
 "Covadonga (722)": {
+"img": {"src": "img/al-andalus-reconquista/covadonga-722.jpg", "alt": "Covadonga (722)", "cap": "Covadonga. Luis de Madrazo.", "url": "https://commons.wikimedia.org/wiki/File:El_rey_Don_Pelayo_en_Covadonga_(Museo_del_Prado).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Según las crónicas, Pelayo, un noble visigodo, se refugió en las montañas asturianas con sus seguidores y derrotó a un destacamento musulmán. Los estudiosos creen que el combate fue pequeño. Pelayo fue elegido jefe, y sus sucesores crearon el reino de Asturias. La tradición posterior lo convirtió en el punto de partida de la Reconquista."
 },
@@ -96,6 +98,7 @@ window.LUGARES={
 "t": "Tras la muerte del rey Al-Mamún, la taifa de Toledo cayó en luchas internas, y su rey Al-Qadir pidió ayuda a Alfonso VI de León y Castilla. El rey cristiano, que ya había recibido tributos, cercó la ciudad y la ocupó el 25 de mayo mediante un pacto que respetaba a los musulmanes. Con ello, la frontera pasó del Duero al Tajo. Los reinos de taifas pidieron ayuda a los almorávides."
 },
 "Las Navas de Tolosa (1212)": {
+"img": {"src": "img/al-andalus-reconquista/las-navas-de-tolosa-1212.jpg", "alt": "Las Navas de Tolosa (1212)", "cap": "Las Navas de Tolosa. Francisco de Paula Van Halen.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El califa almohade Muhammad al-Nasir invadió Castilla y tomó varias fortalezas. El papa Inocencio III proclamó una cruzada y acudieron Alfonso VIII de Castilla, Pedro II de Aragón y Sancho VII de Navarra. Un pastor local mostró un paso por la sierra que permitió rodear a los almohades. La batalla, el 16 de julio, fue una gran victoria cristiana y desde entonces el poder almohade se hundió."
 },

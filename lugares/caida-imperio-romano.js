@@ -44,6 +44,7 @@ window.LUGARES={
 "t": "Los godos, refugiados en territorio romano huyendo de los hunos, fueron maltratados por los funcionarios y se rebelaron. El emperador Valente marchó contra ellos sin esperar a su sobrino Graciano y fue derrotado cerca de Adrianópolis. Los historiadores calculan que murieron unos dos tercios del ejército. Teodosio llegó a un pacto con los godos, a quienes se permitió asentarse como federados dentro del Imperio."
 },
 "Saqueo de Roma por Alarico (410)": {
+"img": {"src": "img/caida-imperio-romano/saqueo-de-roma-por-alarico-410.jpg", "alt": "Saqueo de Roma por Alarico (410)", "cap": "Saqueo de Roma por Alarico. Eduard Bendemann.", "url": "https://commons.wikimedia.org/wiki/File:Alaric_deposed_Attalus_from_the_throne,_410_(E._Bendemann).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Alarico, rey de los visigodos, pedía tierras y dinero. Tras no conseguir un acuerdo con Honorio, que vivía en Rávena, cercó Roma y entró el 24 de agosto por la Puerta Salaria. El saqueo duró tres días, aunque las iglesias fueron respetadas. Tuvo un enorme efecto psicológico: san Agustín escribió «La ciudad de Dios» en respuesta a las acusaciones contra los cristianos."
 },

@@ -92,6 +92,7 @@ window.LUGARES={
 "t": "En abril de 1915, Obregón derrotó allí a la División del Norte, en varias batallas, usando trincheras y alambre de púas contra la caballería de Villa."
 },
 "Batalla de Celaya (1915)": {
+"img": {"src": "img/revolucion-mexicana/batalla-de-celaya-1915.jpg", "alt": "Batalla de Celaya (1915)", "cap": "Batalla de Celaya. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_celaya.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "Entre el 6 y el 15 de abril de 1915, el ejército de Obregón detuvo con ametralladoras y trincheras las cargas de caballería de Villa. Fue la derrota más importante de Villa y le hizo perder la iniciativa."
 },

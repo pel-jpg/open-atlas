@@ -60,6 +60,7 @@ window.LUGARES={
 "t": "Ciudad de Cuyo, al pie de los Andes, base del Ejército de los Andes de San Martín, gobernador de Cuyo desde 1814. Allí preparó, con ayuda de frailes, mujeres y vecinos, un ejército de unos 5.000 hombres, con armas, mulas y ropa. En enero de 1817 cruzó la cordillera por varios pasos, a unos 4.000 metros, un hecho considerado una proeza militar."
 },
 "Llegada de la corte portuguesa a Río (1808)": {
+"img": {"src": "img/independencia-hispanoamerica/llegada-de-la-corte-portuguesa-a-rio-180.jpg", "alt": "Llegada de la corte portuguesa a Río (1808)", "cap": "Llegada de la corte portuguesa a Río. Miranda Júnior.", "url": "https://commons.wikimedia.org/wiki/File:Chegada_da_Corte_1808.jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Cuando las tropas de Napoleón se acercaban a Lisboa, en noviembre de 1807, el príncipe regente Juan y unas 15.000 personas de la corte huyeron a Brasil, escoltados por la flota británica. Llegaron a Río en 1808. Juan abrió los puertos brasileños al comercio mundial y en 1815 elevó Brasil a reino unido a Portugal. Por esa razón, Brasil se independizó sin una guerra larga, con un príncipe de la propia dinastía."
 },
@@ -76,6 +77,7 @@ window.LUGARES={
 "t": "Un Congreso reunido en Caracas declaró la independencia el 5 de julio de 1811, la primera de Hispanoamérica. Se estableció una república con constitución federal. Un terremoto en 1812, que destruyó varias ciudades republicanas, fue interpretado por el clero como castigo divino. Miranda, el jefe militar, capituló y fue entregado a los españoles. Bolívar emprendió entonces la campaña que llegó a ser la Guerra a Muerte."
 },
 "Primera Junta de Chile (1810)": {
+"img": {"src": "img/independencia-hispanoamerica/primera-junta-de-chile-1810.jpg", "alt": "Primera Junta de Chile (1810)", "cap": "Primera Junta de Chile. Pedro Subercaseaux.", "url": "https://commons.wikimedia.org/wiki/File:Cabildo_Abierto_-_Pedro_Subercaseaux.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 18 de septiembre de 1810, los criollos de Santiago formaron una junta de gobierno ante la crisis de la monarquía. Gobernaba formalmente en nombre de Fernando VII, pero se tomaron decisiones como abrir los puertos al comercio y crear un congreso. La fecha se celebra hoy como el día de la independencia chilena. Fue el comienzo de la «Patria Vieja»."
 },
@@ -112,6 +114,7 @@ window.LUGARES={
 "t": "Bolívar cruzó los Andes con unos 2.500 hombres, de los llanos de Venezuela a Nueva Granada, por el páramo de Pisba, en la estación de lluvias, entre junio y julio de 1819. Sorprendió al ejército realista, y tras Pantano de Vargas ganó en Boyacá el 7 de agosto. Entró en Bogotá tres días después. Era el golpe más importante contra el dominio español en el norte de Sudamérica."
 },
 "Carabobo (1821)": {
+"img": {"src": "img/independencia-hispanoamerica/carabobo-1821.jpg", "alt": "Carabobo (1821)", "cap": "Carabobo. Martin Tovar y Tovar.", "url": "https://commons.wikimedia.org/wiki/File:Boceto_para_la_Batalla_de_Carabobo_by_Mart%C3%ADn_Tovar_y_Tovar.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 24 de junio de 1821 Bolívar derrotó al ejército de Miguel de la Torre en la sabana de Carabobo, cerca de Valencia. La Legión Británica y el batallón Apure, de José Antonio Páez, tuvieron un papel destacado. Venezuela quedó libre, aunque Puerto Cabello resistió hasta 1823. Poco después, Bolívar volvió a Bogotá y dirigió la guerra hacia el sur."
 },
@@ -128,6 +131,7 @@ window.LUGARES={
 "t": "El 15 de septiembre de 1821, los notables de Guatemala firmaron un acta de independencia, de forma pacífica, al saber que México había proclamado la suya. En 1822 se anexionaron al Imperio mexicano de Iturbide, y, tras su caída, formaron en 1823 las Provincias Unidas de Centroamérica, que se disolvieron en 1838-1840 por las rivalidades locales."
 },
 "Pichincha (1822)": {
+"img": {"src": "img/independencia-hispanoamerica/pichincha-1822.jpg", "alt": "Pichincha (1822)", "cap": "Pichincha. Antonio Salas.", "url": "https://commons.wikimedia.org/wiki/File:Armisticio_de_la_batalla_de_Pichincha_-_Antonio_Salas_(siglo_XIX).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El mariscal Antonio José de Sucre, enviado por Bolívar, avanzó desde Guayaquil por la sierra. El 24 de mayo de 1822, en las laderas del volcán Pichincha, cerca de Quito, derrotó a las tropas del realista Aymerich, en una batalla a 3.000 metros de altitud. Quito quedó libre y se integró en la Gran Colombia."
 },

@@ -48,6 +48,7 @@ window.LUGARES={
 "t": "En 1976 se confirmó el descubrimiento de yacimientos gigantes frente a Campeche. Cantarell, que se empezó a explotar en 1979, llegó a ser uno de los mayores campos petroleros del mundo. El petróleo sostuvo la economía hasta la caída de los precios, en 1981–1982."
 },
 "Terremoto de 1985": {
+"img": {"src": "img/mexico-siglo-xx/terremoto-de-1985.jpg", "alt": "Terremoto de 1985", "cap": "Terremoto de 1985. Roberto Esquivel Sánchez.", "url": "https://commons.wikimedia.org/wiki/File:Sismo_1985_Ciudad_de_M%C3%A9xico_35.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 19 de septiembre de 1985 un sismo de magnitud 8.1, con epicentro frente a la costa de Michoacán, destruyó edificios en la capital. Murieron miles de personas, y la sociedad civil se organizó para ayudar, cuando la respuesta oficial tardó en llegar."
 },

@@ -56,6 +56,7 @@ window.LUGARES={
 "t": "Ciudad de la actual Bélgica, anexionada por Francia en 1795. Al sur de Bruselas, en Waterloo, el 18 de junio de 1815, Wellington y Blücher derrotaron a Napoleón, durante los Cien Días, con unos 190.000 hombres en total. Fue la derrota final, y Napoleón fue enviado a Santa Elena, donde murió en 1821."
 },
 "Golpe de Brumario (1799)": {
+"img": {"src": "img/napoleon-congreso-viena/golpe-de-brumario-1799.jpg", "alt": "Golpe de Brumario (1799)", "cap": "Golpe de Brumario. François Bouchot.", "url": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los directores, desprestigiados por la corrupción y las derrotas, buscaron un general. Sieyès preparó un golpe con Napoleón, que acababa de volver de Egipto. El 9 de noviembre (18 de brumario) las Cámaras fueron trasladadas a Saint-Cloud. Al día siguiente Napoleón entró con soldados y fue recibido con gritos en el Consejo de los Quinientos. Su hermano Luciano lo salvó. Se creó un Consulado, con Napoleón como Primer Cónsul."
 },
@@ -92,6 +93,7 @@ window.LUGARES={
 "t": "Prusia había declarado la guerra a Francia. El 14 de octubre de 1806, Napoleón derrotó a una parte del ejército prusiano en Jena, y el mariscal Davout, con una fuerza menor, venció al grueso en Auerstedt. Napoleón entró en Berlín el 27 de octubre. Prusia perdió la mitad de su territorio en Tilsit y quedó muy debilitada, lo que llevó a reformas militares y administrativas."
 },
 "Friedland (1807)": {
+"img": {"src": "img/napoleon-congreso-viena/friedland-1807.jpg", "alt": "Friedland (1807)", "cap": "Friedland. Horace Vernet.", "url": "https://commons.wikimedia.org/wiki/File:Napoleon_friedland.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En junio de 1807, Napoleón atacó a los rusos del general Bennigsen, que cruzaban el río Alle, en Prusia Oriental, y los derrotó, el 14 de junio. Fue una victoria en el aniversario de Marengo. El zar Alejandro I pidió negociar. Se reunieron en una balsa en el río Niemen, en Tilsit. Francia y Rusia se aliaron brevemente."
 },
@@ -128,6 +130,7 @@ window.LUGARES={
 "t": "El 24 de junio de 1812, la Grande Armée, con unos 600.000 soldados de Francia y sus aliados, cruzó el Niemen e invadió Rusia. Napoleón quería forzar al zar a aceptar el bloqueo continental. Los rusos se retiraron hacia el interior sin presentar una gran batalla. Con el calor, las enfermedades y el hambre, el ejército perdió miles de hombres antes de la primera gran batalla."
 },
 "Borodino (1812)": {
+"img": {"src": "img/napoleon-congreso-viena/borodino-1812.jpg", "alt": "Borodino (1812)", "cap": "Borodino. George Jones.", "url": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_Battle_of_Borodino_-_N00391_-_National_Gallery.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 7 de septiembre de 1812, Napoleón y el general ruso Kutúzov se enfrentaron cerca de Moscú. Murieron o fueron heridos unos 70.000 hombres en un día. Los franceses tomaron las posiciones rusas, pero Napoleón no usó a la Guardia Imperial para rematar. Kutúzov se retiró en orden. Tolstói describió la batalla en «Guerra y paz»."
 },
@@ -144,6 +147,7 @@ window.LUGARES={
 "t": "La «batalla de las Naciones», del 16 al 19 de octubre de 1813, reunió a más de 500.000 soldados de Rusia, Prusia, Austria y Suecia contra Napoleón y sus aliados. Fue la mayor batalla hasta la Primera Guerra Mundial. Los sajones pasaron al bando aliado en pleno combate. Napoleón se retiró y perdió Alemania. La Confederación del Rin se disolvió."
 },
 "Vitoria (1813)": {
+"img": {"src": "img/napoleon-congreso-viena/vitoria-1813.jpg", "alt": "Vitoria (1813)", "cap": "Vitoria. George Jones.", "url": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_The_Battle_of_Vitoria,_21_June_1813_-_485064_-_National_Trust.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 21 de junio de 1813, Wellington derrotó cerca de Vitoria al ejército de José Bonaparte y Jourdan. Los franceses abandonaron su equipaje, la caja y gran parte del botín español, y los soldados aliados se dedicaron al saqueo. Fue la derrota final de José I, que dejó España. Beethoven compuso «La victoria de Wellington» sobre la batalla."
 },

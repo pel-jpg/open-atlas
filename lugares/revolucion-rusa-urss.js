@@ -104,6 +104,7 @@ window.LUGARES={
 "t": "Capital de Irán. En agosto de 1941 la URSS y Gran Bretaña invadieron el país para asegurar el petróleo y la ruta de suministros, y forzaron la abdicación de Reza Shah. Entre el 28 de noviembre y el 1 de diciembre de 1943 se celebró la Conferencia de Teherán, la primera reunión de Stalin, Roosevelt y Churchill, donde se acordó abrir un segundo frente en Francia."
 },
 "Domingo Sangriento (1905)": {
+"img": {"src": "img/revolucion-rusa-urss/domingo-sangriento-1905.jpg", "alt": "Domingo Sangriento (1905)", "cap": "Domingo Sangriento. Wojciech Kossak.", "url": "https://commons.wikimedia.org/wiki/File:Bloody_Sunday_in_1905_by_Wojciech_Kossak.png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 22 de enero (9 en el calendario ruso), el sacerdote Gapón guió a miles de obreros hasta el Palacio de Invierno para entregar al zar una petición de mejoras y libertades. Las tropas dispararon y murieron cientos de personas. La matanza destruyó la imagen paternal del zar Nicolás II y desencadenó la revolución de 1905, que lo obligó a aceptar una Duma."
 },
@@ -164,6 +165,7 @@ window.LUGARES={
 "t": "El barón Wrangel reorganizó los restos de los blancos en Crimea, pero en noviembre de 1920 el Ejército Rojo, tras acabar con los polacos, cruzó el istmo de Perekop. Entre el 14 y el 16 de noviembre, unos 150.000 militares y civiles salieron en barcos desde Sebastopol y otros puertos hacia Estambul. Terminó la guerra civil en el oeste y empezó la emigración blanca."
 },
 "Kronstadt (1921)": {
+"img": {"src": "img/revolucion-rusa-urss/kronstadt-1921.jpg", "alt": "Kronstadt (1921)", "cap": "Kronstadt. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Kronstadt_attack.JPG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los marinos de Kronstadt, que habían sido el orgullo de la revolución en 1917, se sublevaron en marzo de 1921 contra el comunismo de guerra. Pedían sóviets libres, libertad de prensa y fin de las requisas. Trotski y Tujachevski enviaron al ejército y tomaron la fortaleza sobre el hielo del golfo de Finlandia. Murieron miles. Poco después Lenin impuso la NEP, pero reforzó el control del partido."
 },

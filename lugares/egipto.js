@@ -48,6 +48,7 @@ window.LUGARES={
 "t": "Ciudad de Canaán, y después capital del reino de Israel, con David y Salomón. Hacia 925 a. C., el faraón Sheshonq I (el Sisac de la Biblia), fundador de la dinastía XXII, realizó una campaña en Palestina, tras la muerte de Salomón, con el reino dividido. Reclamó un tributo del templo y del palacio, según el libro de los Reyes."
 },
 "Guiza": {
+"img": {"src": "img/egipto/guiza.jpg", "alt": "Guiza", "cap": "Guiza. David Roberts.", "url": "https://commons.wikimedia.org/wiki/File:The_Great_Sphinx,_Pyramids_of_Gizeh-1839)_by_David_Roberts,_RA.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Necrópolis del Reino Antiguo, junto a Menfis, con las tres grandes pirámides: Keops, de 146 metros, la única de las siete maravillas que sigue en pie, Kefrén y Micerinos. Las construyeron hacia 2600-2500 a. C. Junto a ellas está la Gran Esfinge, con rostro posiblemente de Kefrén. Las pirámides eran tumbas reales y no las construyeron esclavos, sino trabajadores egipcios."
 },
@@ -72,10 +73,12 @@ window.LUGARES={
 "t": "Zona minera de turquesa, en el Sinaí, desde el Reino Antiguo, donde los egipcios construyeron un templo a Hathor, «la dama de la turquesa». Allí se han hallado inscripciones protosinaíticas, de hacia 1800-1500 a. C., consideradas de uno de los primeros alfabetos, hechas por trabajadores cananeos a partir de jeroglíficos egipcios."
 },
 "Unificación del reino por Narmer (c. 3100 a. C.)": {
+"img": {"src": "img/egipto/unificacion-del-reino-por-narmer-c-3100-.jpg", "alt": "Unificación del reino por Narmer (c. 3100 a. C.)", "cap": "Unificación del reino por Narmer. Heagy1.", "url": "https://commons.wikimedia.org/wiki/File:Narmer_Palette_(verso).jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Hacia 3100 a. C. un rey del Alto Egipto, llamado Narmer, y a quien algunos identifican con Menes, unificó el valle y el delta. La famosa paleta de Narmer lo muestra con la corona blanca del sur y la roja del norte. Fundó Menfis en el punto de unión de las dos tierras. A partir de entonces los reyes se titularon «Señores de las Dos Tierras»."
 },
 "Pirámide de Keops, en Guiza (c. 2560 a. C.)": {
+"img": {"src": "img/egipto/piramide-de-keops-en-guiza-c-2560-a-c.jpg", "alt": "Pirámide de Keops, en Guiza (c. 2560 a. C.)", "cap": "Pirámide de Keops, en Guiza. Petar Milošević.", "url": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Keops, segundo rey de la dinastía IV, hizo construir la Gran Pirámide con unos 2,3 millones de bloques de piedra, entre ellos algunos de granito traído de Asuán. Fue la construcción más alta del mundo durante casi cuatro mil años. Los obreros, que eran campesinos y artesanos, no esclavos, vivían en un poblado cerca. Cada lado de su base mide unos 230 metros."
 },
@@ -84,6 +87,7 @@ window.LUGARES={
 "t": "Tras la caída del Reino Antiguo, Egipto se dividió en nomos con jefes locales. Los príncipes de Heracleópolis, en el norte, y de Tebas, en el sur, se enfrentaron. Mentuhotep II, de Tebas, conquistó el norte hacia 2050 a. C. y reunificó el país. Construyó su templo funerario en Deir el-Bahari. Se le considera el fundador del Reino Medio, época de gran literatura."
 },
 "Batalla de Megido (c. 1457 a. C.)": {
+"img": {"src": "img/egipto/batalla-de-megido-c-1457-a-c.jpg", "alt": "Batalla de Megido (c. 1457 a. C.)", "cap": "Batalla de Megido. en:User:Markh.", "url": "https://commons.wikimedia.org/wiki/File:Thutmose_III_at_Karnak.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras la muerte de Hatshepsut, los príncipes de Canaán y Siria, dirigidos por el rey de Kadesh, se sublevaron. Tutmosis III cruzó con su ejército el paso estrecho de Aruna, por el que sus consejeros no querían ir, y sorprendió a los cananeos. Tras un asedio de siete meses, Megido se rindió. Sus anales, grabados en Karnak, son uno de los primeros relatos de una batalla."
 },

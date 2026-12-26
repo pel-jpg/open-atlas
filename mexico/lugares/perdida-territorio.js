@@ -28,6 +28,7 @@ window.LUGARES={
 "t": "Allí, en la misión de El Álamo, un grupo de unos 200 colonos y texanos resistió desde el 23 de febrero de 1836 el asedio del ejército de Santa Anna, que tomó el fuerte el 6 de marzo. Murieron casi todos los defensores, entre ellos William Travis, James Bowie y David Crockett."
 },
 "El Álamo (1836)": {
+"img": {"src": "img/perdida-territorio/el-alamo-1836.jpg", "alt": "El Álamo (1836)", "cap": "El Álamo. Moran, Percy, 1862-1935, artist.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Alamo_-_Percy_Moran._LCCN92515472.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "Combate del 6 de marzo de 1836 en una antigua misión convertida en fuerte, en el que las tropas mexicanas, al mando de Santa Anna, vencieron a los rebeldes de Texas. La derrota se convirtió en símbolo de la causa texana, con el grito «¡Recuerden El Álamo!»."
 },
@@ -40,6 +41,7 @@ window.LUGARES={
 "t": "El 21 de abril de 1836 Sam Houston atacó por sorpresa el campamento de Santa Anna junto al río San Jacinto y lo derrotó en pocos minutos. Santa Anna fue capturado y obligado a firmar los Tratados de Velasco, que México no reconoció."
 },
 "Batalla de San Jacinto (1836)": {
+"img": {"src": "img/perdida-territorio/batalla-de-san-jacinto-1836.jpg", "alt": "Batalla de San Jacinto (1836)", "cap": "Batalla de San Jacinto. Henry Arthur McArdle.", "url": "https://commons.wikimedia.org/wiki/File:The_Battle_of_San_Jacinto_(1895).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "Victoria texana decisiva sobre Santa Anna, que aseguró la independencia de hecho de Texas. El presidente mexicano, prisionero, firmó la retirada de las tropas mexicanas al sur del río Bravo. El gobierno de México no aceptó estos acuerdos, hechos bajo presión."
 },
@@ -64,6 +66,7 @@ window.LUGARES={
 "t": "Ciudad del noreste, que defendió el ejército mexicano de Pedro de Ampudia. Taylor la tomó tras combates del 21 al 24 de septiembre de 1846."
 },
 "Palo Alto y Resaca de la Palma (1846)": {
+"img": {"src": "img/perdida-territorio/palo-alto-y-resaca-de-la-palma-1846.jpg", "alt": "Palo Alto y Resaca de la Palma (1846)", "cap": "Palo Alto y Resaca de la Palma. Pollard, C. J., lithographer.; Magee, John L., artist.", "url": "https://commons.wikimedia.org/wiki/File:At_the_Battle_of_Palo_Alto,_the_Americans_greatly_distinguished_themselves_..._LCCN2003690751.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "Primeras grandes batallas de la guerra, los días 8 y 9 de mayo de 1846, cerca de Matamoros. La artillería de Taylor venció al ejército mexicano de Mariano Arista, que tuvo que retirarse al sur del río Bravo."
 },
@@ -80,6 +83,7 @@ window.LUGARES={
 "t": "El 9 de marzo de 1847 desembarcó cerca de Veracruz un ejército de unos 10 000 hombres, al mando de Winfield Scott, la mayor operación anfibia de la historia de Estados Unidos hasta entonces. El puerto resistió un asedio con bombardeos de cuatro días, y se rindió el 29 de marzo."
 },
 "Desembarco de Scott (1847)": {
+"img": {"src": "img/perdida-territorio/desembarco-de-scott-1847.jpg", "alt": "Desembarco de Scott (1847)", "cap": "Desembarco de Scott. N. Currier (Firm).", "url": "https://commons.wikimedia.org/wiki/File:Landing_of_the_American_forces_under_Genl._Scott,_at_Vera_Cruz,_March_9th,_1847_LCCN94505112.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Después del desembarco, Scott cercó la ciudad y la bombardeó. El puerto y la fortaleza de San Juan de Ulúa se rindieron el 29 de marzo. Desde allí, el ejército siguió por el camino a la capital, con una victoria en Cerro Gordo."
 },

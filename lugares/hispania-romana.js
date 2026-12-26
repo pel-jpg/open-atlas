@@ -108,10 +108,12 @@ window.LUGARES={
 "t": "Escipión se enfrentó cerca de Ilipa, en el Guadalquivir, a un ejército cartaginés superior. Colocó a sus mejores tropas en los flancos y a los aliados ibéricos en el centro, al contrario de lo habitual, y los cartagineses fueron rodeados. Tras esta victoria, Cartago perdió Hispania. Gadir se rindió ese mismo año y Escipión regresó a Roma para ser elegido cónsul."
 },
 "Viriato lidera la resistencia lusitana (147–139 a. C.)": {
+"img": {"src": "img/hispania-romana/viriato-lidera-la-resistencia-lusitana-1.jpg", "alt": "Viriato lidera la resistencia lusitana (147–139 a. C.)", "cap": "Viriato lidera la resistencia lusitana. José de Madrazo y Agudo.", "url": "https://commons.wikimedia.org/wiki/File:Madrazo_Viriatus_HighRes.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Viriato, un pastor o cazador lusitano, escapó de una matanza traicionera del gobernador Galba y reunió una banda que creció hasta convertirse en un ejército. Con emboscadas derrotó a varios pretores y cónsules. Roma pactó con él, pero rompió el tratado. Finalmente, el cónsul Cepión sobornó a tres lusitanos de su entorno, que lo mataron mientras dormía. Su pueblo se rindió poco después."
 },
 "Caída de Numancia (133 a. C.)": {
+"img": {"src": "img/hispania-romana/caida-de-numancia-133-a-c.jpg", "alt": "Caída de Numancia (133 a. C.)", "cap": "Caída de Numancia. Alejo Vera.", "url": "https://commons.wikimedia.org/wiki/File:Numancia_Alejo_Vera_Estaca_1881.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Numancia resistió casi veinte años a los ejércitos romanos. Escipión Emiliano, tras reorganizar un ejército indisciplinado, rodeó la ciudad con un muro de unos nueve kilómetros, siete campamentos y torres. Los numantinos, hambrientos, comieron cadáveres según las fuentes antiguas, y al final muchos se quitaron la vida. La ciudad fue arrasada y su caída puso fin a las guerras celtibéricas."
 },

@@ -1,0 +1,35 @@
+[
+ {
+  "estrella": "Tlaxcala",
+  "src": "img/nueva-espana/tlaxcala.jpg",
+  "alt": "La Malinche y Hernán Cortés en el Lienzo de Tlaxcala",
+  "cap": "La Malinche y Cortés, Lienzo de Tlaxcala (h. 1585).",
+  "autor": "Autor desconocido",
+  "fecha": "2006-05-13 22:39:03",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala.jpg",
+  "archivo": "Malinche Tlaxcala.jpg"
+ },
+ {
+  "estrella": "Cholula",
+  "src": "img/nueva-espana/cholula.jpg",
+  "alt": "Matanza de Cholula según el Lienzo de Tlaxcala",
+  "cap": "Matanza de Cholula, Lienzo de Tlaxcala (siglo XVI).",
+  "autor": "ALEXIS MARIN A.",
+  "fecha": "1552",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Matanza_de_Cholula_-_Lienzo_de_Tlaxcala.jpg",
+  "archivo": "Matanza de Cholula - Lienzo de Tlaxcala.jpg"
+ },
+ {
+  "estrella": "Noche Triste (1520)",
+  "src": "img/nueva-espana/noche-triste-1520.jpg",
+  "alt": "Noche Triste (1520)",
+  "cap": "After the death of Moctezuma, Cortés and his forces leave Tenochtitlán.  The Mexica spot them and fiercely attack the Spanish and their alli. Unknown authorUnknown author.",
+  "autor": "Unknown authorUnknown author",
+  "fecha": "second half of 17th century",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Sad_Night_(Noche_Triste)_(Conquest_of_Mexico)_Painting.jpg",
+  "archivo": "The Sad Night (Noche Triste) (Conquest of Mexico) Painting.jpg"
+ }
+]

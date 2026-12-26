@@ -96,6 +96,7 @@ window.LUGARES={
 "t": "En agosto de 2008 Rusia y Georgia combatieron durante cinco días por Osetia del Sur y Abjasia, dos regiones separatistas. Rusia las reconoció como independientes, algo que casi ningún otro país acepta."
 },
 "Revolución Naranja (2004)": {
+"img": {"src": "img/mundo-globalizado/revolucion-naranja-2004.jpg", "alt": "Revolución Naranja (2004)", "cap": "Revolución Naranja. Ввласенко.", "url": "https://commons.wikimedia.org/wiki/File:Orange_Revolution,_2004.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Las protestas masivas en Kiev tras unas elecciones presidenciales fraudulentas obligaron en 2004 a repetirlas y llevaron al poder a Víktor Yúshchenko. Marcó el inicio del giro de Ucrania hacia Occidente."
 },

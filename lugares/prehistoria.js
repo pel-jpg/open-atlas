@@ -1,5 +1,6 @@
 window.LUGARES={
 "Toumaï (Chad), 7 M de años": {
+"img": {"src": "img/prehistoria/toumai-chad-7-m-de-anos.jpg", "alt": "Toumaï (Chad), 7 M de años", "cap": "Toumaï, 7 M de años. Didier Descouens.", "url": "https://commons.wikimedia.org/wiki/File:Sahelanthropus_tchadensis_-_TM_266-01-060-1.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Cráneo de Sahelanthropus tchadensis, hallado en 2001 en el desierto de Djurab por una misión francochadiana. Tiene entre 6 y 7 millones de años y mezcla rasgos de simio y de humano. Se discute si caminaba erguido, por la posición del agujero occipital, y si es un homínido o un antepasado de los simios. «Toumaï» significa «esperanza de vida»."
 },
@@ -20,6 +21,7 @@ window.LUGARES={
 "t": "Región del lago Turkana, en Kenia, con importantes yacimientos de Koobi Fora y Nariokotome. En 1984 se halló el «niño de Turkana», un esqueleto casi completo de un Homo ergaster de unos 1,6 millones de años, de 8 o 12 años, con una altura estimada de 1,6 metros de adulto. Muestra un cuerpo ya muy similar al humano."
 },
 "Dmanisi, 1,8 M": {
+"img": {"src": "img/prehistoria/dmanisi-1-8-m.jpg", "alt": "Dmanisi, 1,8 M", "cap": "Dmanisi, 1,8 M. Guy Bar-Oz.", "url": "https://commons.wikimedia.org/wiki/File:Skull_in_dmanisi_archaeological_site.JPG", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Yacimiento de Georgia, en el Cáucaso, con cráneos de homininos de hace 1,8 millones de años, de los primeros fuera de África, de Homo erectus georgicus. Muestran que salieron de África antes de lo que se creía, con cerebros pequeños. Uno de los cráneos pertenecía a un individuo sin dientes, que sobrevivió años, lo que sugiere cuidado."
 },
@@ -60,6 +62,7 @@ window.LUGARES={
 "t": "Asentamiento en el valle del Jordán, con una muralla de piedra y una torre de unos 8 metros, de hacia 8000 a. C., la etapa del Neolítico precerámico. Tenía unos 2.000 habitantes, y vivía de la agricultura, con un manantial. Es una de las ciudades más antiguas conocidas, aunque no es una ciudad con administración."
 },
 "Çatalhöyük": {
+"img": {"src": "img/prehistoria/catalhoyuk.jpg", "alt": "Çatalhöyük", "cap": "Çatalhöyük. Omar Hoftun.", "url": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk_excavations_..jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Gran asentamiento neolítico de Anatolia central, de 7100 a 5700 a. C., con hasta 8.000 personas. Las casas de adobe estaban pegadas, y se entraba por el techo con una escalera. Tenía pinturas murales de toros y de buitres, y los muertos se enterraban bajo el suelo de las casas. No tenía calles. Es Patrimonio de la Humanidad."
 },
@@ -80,6 +83,7 @@ window.LUGARES={
 "t": "Capital del Egipto unificado, que según la tradición fundó Menes, hacia 3100-3000 a. C., al unir el Alto y el Bajo Egipto. Marca el inicio de la civilización egipcia: un Estado con un faraón divino, escritura jeroglífica y administración. Estaba junto al Nilo, donde se unen el valle y el delta. Sus necrópolis son Saqqara y las pirámides."
 },
 "Mohenjo-Daro, 2600 a. C.": {
+"img": {"src": "img/prehistoria/mohenjo-daro-2600-a-c.jpg", "alt": "Mohenjo-Daro, 2600 a. C.", "cap": "Mohenjo-Daro, 2600 a. C.. Saqib Qayyum.", "url": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Ciudad de la civilización del Indo, hoy en Pakistán, con 30.000-40.000 habitantes. Tenía calles en cuadrícula, casas de ladrillo cocido, con baños, un sistema de desagües y pozos, y una ciudadela con el Gran Baño. Se han hallado sellos con una escritura que no se ha descifrado. La civilización declinó hacia 1900 a. C."
 },
@@ -100,6 +104,7 @@ window.LUGARES={
 "t": "Región del suroeste de Inglaterra con minas de estaño, necesario para hacer bronce, mezclándolo con cobre, ya que el estaño es escaso. Fue explotado desde la Edad del Bronce y comerciado por mar con el Mediterráneo, con fenicios y griegos, que llamaron «Casitérides» a las islas del estaño. Siguió explotándose hasta el siglo XX."
 },
 "Carnac (menhires)": {
+"img": {"src": "img/prehistoria/carnac-menhires.jpg", "alt": "Carnac (menhires)", "cap": "Carnac. JLPC.", "url": "https://commons.wikimedia.org/wiki/File:Carnac_56_Alignement_du_M%C3%A9nec_2013.JPG", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Más de 3.000 menhires alineados en Bretaña, levantados entre 4500 y 3300 a. C., en hileras de hasta 1 km. Su función no se conoce: podrían ser astronómicos, rituales o funerarios. Hay también túmulos, como el de Saint-Michel. Los megalitos son construcciones de grandes piedras (mega, grande; lithos, piedra)."
 },

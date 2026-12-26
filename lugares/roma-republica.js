@@ -56,10 +56,12 @@ window.LUGARES={
 "t": "Actual Cagliari, fundada por fenicios en el sur de Cerdeña y luego conquistada por Cartago. Tras la Primera Guerra Púnica, Cartago, debilitada por una rebelión de mercenarios, perdió Cerdeña: Roma la ocupó en 238 a. C. y, con Córcega, formó una provincia en 227 a. C. Fue una de las principales ciudades romanas de la isla."
 },
 "Fundación de Roma (753 a. C., según la tradición)": {
+"img": {"src": "img/roma-republica/fundacion-de-roma-753-a-c-segun-la-tradi.jpg", "alt": "Fundación de Roma (753 a. C., según la tradición)", "cap": "Fundación de Roma. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Lupa_Capitolina,_Rome.jpg", "lic": "CC0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La fecha procede del erudito Varrón, en el siglo I a. C. La leyenda hace a Rómulo y Remo descendientes del troyano Eneas, criados por una loba. Los arqueólogos han hallado cabañas del siglo VIII a. C. en el Palatino. Roma se desarrolló junto a un vado del Tíber, en la ruta de la sal, y fue gobernada por reyes, algunos etruscos, hasta hacia 509 a. C."
 },
 "Samnitas vencen a Roma en las Horcas Caudinas (321 a. C.)": {
+"img": {"src": "img/roma-republica/samnitas-vencen-a-roma-en-las-horcas-cau.jpg", "alt": "Samnitas vencen a Roma en las Horcas Caudinas (321 a. C.)", "cap": "Samnitas vencen a Roma en las Horcas Caudinas. The original uploader was Bmrbarre at English Wikipedia.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Caudine_Forks.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Durante la Segunda Guerra Samnita, un ejército consular fue atraído a un desfiladero cerca de Caudio y quedó atrapado sin lucha. Los samnitas lo dejaron marchar tras obligar a los soldados a pasar bajo el yugo, un gesto de humillación, y a firmar un tratado. El Senado lo rechazó, entregó a los jefes y reanudó la guerra, que terminó con la victoria romana."
 },

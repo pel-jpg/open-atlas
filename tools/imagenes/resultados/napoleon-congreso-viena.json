@@ -1,0 +1,46 @@
+[
+ {
+  "estrella": "Borodino (1812)",
+  "src": "img/napoleon-congreso-viena/borodino-1812.jpg",
+  "alt": "Borodino (1812)",
+  "cap": ". George Jones.",
+  "autor": "George Jones",
+  "fecha": "1829",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_Battle_of_Borodino_-_N00391_-_National_Gallery.jpg",
+  "archivo": "George Jones (1786-1869) - Battle of Borodino - N00391 - National Gallery.jpg"
+ },
+ {
+  "estrella": "Friedland (1807)",
+  "src": "img/napoleon-congreso-viena/friedland-1807.jpg",
+  "alt": "Friedland (1807)",
+  "cap": "Napoleon at the en:Battle of Friedland (de:Schlacht bei Friedland) (1807). The Emperor is depicted giving instructions to general Nicolas Ou. Horace Vernet.",
+  "autor": "Horace Vernet",
+  "fecha": "1835date QS:P571,+1835-00-00T00:00:00Z/9",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Napoleon_friedland.jpg",
+  "archivo": "Napoleon friedland.jpg"
+ },
+ {
+  "estrella": "Vitoria (1813)",
+  "src": "img/napoleon-congreso-viena/vitoria-1813.jpg",
+  "alt": "Vitoria (1813)",
+  "cap": ". George Jones.",
+  "autor": "George Jones",
+  "fecha": "1827",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:George_Jones_(1786-1869)_-_The_Battle_of_Vitoria,_21_June_1813_-_485064_-_National_Trust.jpg",
+  "archivo": "George Jones (1786-1869) - The Battle of Vitoria, 21 June 1813 - 485064 - National Trust.jpg"
+ },
+ {
+  "estrella": "Golpe de Brumario (1799)",
+  "src": "img/napoleon-congreso-viena/golpe-de-brumario-1799.jpg",
+  "alt": "Golpe de Brumario (1799)",
+  "cap": ". François Bouchot.",
+  "autor": "François Bouchot",
+  "fecha": "9 November 1799",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Bouchot_-_Le_general_Bonaparte_au_Conseil_des_Cinq-Cents.jpg",
+  "archivo": "Bouchot - Le general Bonaparte au Conseil des Cinq-Cents.jpg"
+ }
+]

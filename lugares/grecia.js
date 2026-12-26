@@ -88,10 +88,12 @@ window.LUGARES={
 "t": "Los persas desembarcaron en la costa del Ática, a unos 40 kilómetros de Atenas. Los atenienses, con 1.000 hombres de Platea, no esperaron a los espartanos y atacaron en la llanura. Milcíades reforzó las alas de su formación y los persas fueron rodeados. Murieron 192 atenienses y unos 6.400 persas, según Heródoto. Los atenienses fueron enterrados en un túmulo que aún se conserva."
 },
 "Termópilas (480 a. C.)": {
+"img": {"src": "img/grecia/termopilas-480-a-c.jpg", "alt": "Termópilas (480 a. C.)", "cap": "Termópilas. Jacques-Louis David.", "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Leonidas_at_Thermopylae_(detail)_-_WGA6096.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El rey Leónidas defendió el paso estrecho entre el monte Calídromo y el golfo Maliaco. Tras dos días de combates, un traidor, Efialtes, mostró un sendero a los persas. Leónidas despidió a los aliados, y se quedó con los 300 espartanos y unos 700 tespios, que murieron. Se grabó un epitafio famoso: «Extranjero, anuncia a los lacedemonios que aquí yacemos, obedientes a sus leyes»."
 },
 "Salamina (480 a. C.)": {
+"img": {"src": "img/grecia/salamina-480-a-c.jpg", "alt": "Salamina (480 a. C.)", "cap": "Salamina. Szilas in München.", "url": "https://commons.wikimedia.org/wiki/File:Kaulbach_-_The_Battle_of_Salamis_-_with_frame.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras la toma de Atenas por Jerjes, la flota griega se refugió en el estrecho entre la isla de Salamina y el continente. Temístocles envió un mensaje falso a Jerjes para que atacara. Los barcos persas, más numerosos, se estorbaron en un espacio reducido. Los griegos, con unos 370 trirremes, ganaron. Atenas se consolidó como potencia naval."
 },
@@ -104,6 +106,7 @@ window.LUGARES={
 "t": "Los griegos, a las órdenes del rey espartano Leotíquidas, atacaron la flota persa en la costa cerca de Mícale. Desembarcaron y asaltaron el campamento. Los jonios que servían a los persas se unieron a los griegos. Esta victoria llevó a la liberación de las ciudades jonias y a la creación de la Liga de Delos en 478 a. C., dirigida por Atenas."
 },
 "Queronea (338 a. C.)": {
+"img": {"src": "img/grecia/queronea-338-a-c.jpg", "alt": "Queronea (338 a. C.)", "cap": "Queronea. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Lion_of_Chaeronea_1914.JPG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Filipo II reunió a unos 30.000 hombres frente a los de Atenas y Tebas, unos 35.000. Fingió una retirada con su ala derecha para romper la formación griega. Su hijo Alejandro destruyó con la caballería el Batallón Sagrado de Tebas. Después se creó la Liga de Corinto, con Filipo como jefe de la expedición contra Persia. En Queronea hay un monumento, el León de Queronea."
 },

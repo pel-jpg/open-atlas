@@ -80,6 +80,7 @@ window.LUGARES={
 "t": "Isla fortificada, ahora península, en la costa de Marruecos, usada por piratas. Pedro Navarro la conquistó en 1508 para los Reyes Católicos. Los españoles la perdieron en 1522 y García de Toledo la recuperó en 1564, tras una expedición de unas 100 naves. Sigue siendo española, como plaza de soberanía."
 },
 "Elección imperial de Carlos (1519)": {
+"img": {"src": "img/carlos-v-felipe-ii/eleccion-imperial-de-carlos-1519.jpg", "alt": "Elección imperial de Carlos (1519)", "cap": "Elección imperial de Carlos. Titian.", "url": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Al morir Maximiliano I, lo reclamaron Carlos de Gante, nieto del emperador, y Francisco I de Francia. Los siete electores recibieron sobornos de ambos. Los banqueros Fugger prestaron a Carlos una gran suma de dinero. Fue elegido el 28 de junio de 1519 y adoptó el título de Carlos V. Su imperio reunía Castilla, Aragón, los Países Bajos, el Franco Condado, los dominios austríacos y América."
 },
@@ -88,6 +89,7 @@ window.LUGARES={
 "t": "Lutero, un fraile agustino y profesor de teología, criticó la venta de indulgencias, que servía para financiar la basílica de San Pedro. Sus noventa y cinco tesis circularon por Alemania gracias a la imprenta. Rompió con Roma en 1520-21 y, en 1521, fue condenado en la Dieta de Worms. Protegido por el elector de Sajonia, tradujo la Biblia al alemán. Carlos V no pudo evitar la expansión de la Reforma."
 },
 "Comuneros: Villalar (1521)": {
+"img": {"src": "img/carlos-v-felipe-ii/comuneros-villalar-1521.jpg", "alt": "Comuneros: Villalar (1521)", "cap": "Comuneros: Villalar. Antonio Gisbert.", "url": "https://commons.wikimedia.org/wiki/File:Los_comuneros_Padilla,_Bravo_y_Maldonado_en_el_pat%C3%ADbulo_por_Antonio_Gisbert.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Las ciudades castellanas se sublevaron contra los impuestos y contra el gobierno de los consejeros flamencos de Carlos V. Juan de Padilla, Juan Bravo y Francisco Maldonado dirigieron la revuelta. Los nobles, preocupados por el movimiento popular, apoyaron al rey. El 23 de abril de 1521 los comuneros fueron derrotados en Villalar. Los tres jefes fueron decapitados al día siguiente. María Pacheco defendió Toledo hasta febrero de 1522."
 },
@@ -100,6 +102,7 @@ window.LUGARES={
 "t": "Un ejército imperial de unos 20.000 hombres, entre lansquenetes alemanes, españoles e italianos, sin cobrar y con el mando perdido tras la muerte del duque de Borbón, entró en Roma el 6 de mayo. Hubo miles de muertos, saqueo de iglesias y palacios. El papa Clemente VII, aliado de Francia, se refugió en el castillo de Sant'Angelo. Carlos V lamentó los hechos, pero se benefició políticamente."
 },
 "Viena resiste (1529)": {
+"img": {"src": "img/carlos-v-felipe-ii/viena-resiste-1529.jpg", "alt": "Viena resiste (1529)", "cap": "Viena resiste. Bartholomäus Beham.", "url": "https://commons.wikimedia.org/wiki/File:Siegeofvienna-1529.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Solimán el Magnífico, que había vencido a los húngaros en Mohács, llegó a Viena con unos 120.000 hombres. La ciudad tenía unos 20.000 defensores. Las lluvias dificultaron el transporte de la artillería, y los turcos se retiraron tras tres semanas, a mediados de octubre. Fue el primer gran fracaso otomano en el centro de Europa. Volvieron en 1532, pero Carlos V reunió un gran ejército."
 },
