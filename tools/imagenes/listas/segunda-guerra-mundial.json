@@ -1,0 +1,25 @@
+{
+ "mapa": "segunda-guerra-mundial",
+ "imagenes": [
+  {
+   "estrella": "Pearl Harbor (7 dic. 1941)",
+   "search": "Attack on Pearl Harbor 1941 photograph",
+   "alt": "Pearl Harbor (7 dic. 1941)"
+  },
+  {
+   "estrella": "Stalingrado (1942-43)",
+   "search": "Battle of Stalingrad photograph 1942",
+   "alt": "Stalingrado (1942-43)"
+  },
+  {
+   "estrella": "Okinawa (1945)",
+   "search": "Battle of Okinawa 1945 photograph",
+   "alt": "Okinawa (1945)"
+  },
+  {
+   "estrella": "Renania remilitarizada (1936)",
+   "search": "Remilitarization of the Rhineland 1936",
+   "alt": "Renania remilitarizada (1936)"
+  }
+ ]
+}

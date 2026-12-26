@@ -1,0 +1,30 @@
+{
+ "mapa": "mesoamerica",
+ "imagenes": [
+  {
+   "estrella": "San Lorenzo",
+   "search": "Olmec colossal head San Lorenzo",
+   "alt": "San Lorenzo"
+  },
+  {
+   "estrella": "La Venta",
+   "search": "Olmec colossal head La Venta",
+   "alt": "La Venta"
+  },
+  {
+   "estrella": "Cuicuilco",
+   "search": "Cuicuilco pyramid",
+   "alt": "Cuicuilco"
+  },
+  {
+   "estrella": "Paquimé (Casas Grandes)",
+   "search": "Paquimé Casas Grandes ruins",
+   "alt": "Paquimé (Casas Grandes)"
+  },
+  {
+   "estrella": "Fundación de Tenochtitlan (1325)",
+   "search": "Founding of Tenochtitlan Codex Mendoza",
+   "alt": "Fundación de Tenochtitlan (1325)"
+  }
+ ]
+}

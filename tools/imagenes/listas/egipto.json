@@ -1,0 +1,25 @@
+{
+ "mapa": "egipto",
+ "imagenes": [
+  {
+   "estrella": "Guiza",
+   "search": "Giza pyramids Sphinx",
+   "alt": "Guiza"
+  },
+  {
+   "estrella": "Pirámide de Keops, en Guiza (c. 2560 a. C.)",
+   "search": "Great Pyramid of Giza",
+   "alt": "Pirámide de Keops, en Guiza (c. 2560 a. C.)"
+  },
+  {
+   "estrella": "Batalla de Megido (c. 1457 a. C.)",
+   "search": "Battle of Megiddo Thutmose III relief",
+   "alt": "Batalla de Megido (c. 1457 a. C.)"
+  },
+  {
+   "estrella": "Unificación del reino por Narmer (c. 3100 a. C.)",
+   "search": "Narmer Palette",
+   "alt": "Unificación del reino por Narmer (c. 3100 a. C.)"
+  }
+ ]
+}

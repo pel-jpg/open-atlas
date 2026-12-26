@@ -1,0 +1,30 @@
+{
+ "mapa": "napoleon-congreso-viena",
+ "imagenes": [
+  {
+   "estrella": "Bailén (1808)",
+   "search": "Batalla de Bailén Casado del Alisal painting",
+   "alt": "Bailén (1808)"
+  },
+  {
+   "estrella": "Borodino (1812)",
+   "search": "Battle of Borodino painting",
+   "alt": "Borodino (1812)"
+  },
+  {
+   "estrella": "Friedland (1807)",
+   "search": "Battle of Friedland Vernet painting",
+   "alt": "Friedland (1807)"
+  },
+  {
+   "estrella": "Vitoria (1813)",
+   "search": "Battle of Vitoria 1813 painting",
+   "alt": "Vitoria (1813)"
+  },
+  {
+   "estrella": "Golpe de Brumario (1799)",
+   "search": "Coup of 18 Brumaire Bouchot painting",
+   "alt": "Golpe de Brumario (1799)"
+  }
+ ]
+}

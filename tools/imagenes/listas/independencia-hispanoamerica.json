@@ -1,0 +1,25 @@
+{
+ "mapa": "independencia-hispanoamerica",
+ "imagenes": [
+  {
+   "estrella": "Carabobo (1821)",
+   "search": "Batalla de Carabobo Tovar y Tovar painting",
+   "alt": "Carabobo (1821)"
+  },
+  {
+   "estrella": "Pichincha (1822)",
+   "search": "Batalla de Pichincha painting",
+   "alt": "Pichincha (1822)"
+  },
+  {
+   "estrella": "Primera Junta de Chile (1810)",
+   "search": "Cabildo abierto 1810 Chile painting",
+   "alt": "Primera Junta de Chile (1810)"
+  },
+  {
+   "estrella": "Llegada de la corte portuguesa a Río (1808)",
+   "search": "Chegada da corte portuguesa Rio de Janeiro 1808",
+   "alt": "Llegada de la corte portuguesa a Río (1808)"
+  }
+ ]
+}

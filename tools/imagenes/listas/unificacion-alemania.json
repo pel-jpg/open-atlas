@@ -1,0 +1,25 @@
+{
+ "mapa": "unificacion-alemania",
+ "imagenes": [
+  {
+   "estrella": "Sedán (1 sep. 1870)",
+   "search": "Battle of Sedan 1870 painting",
+   "alt": "Sedán (1 sep. 1870)"
+  },
+  {
+   "estrella": "Versalles: se proclama el Imperio (18 ene. 1871)",
+   "search": "Proclamation of the German Empire Anton von Werner",
+   "alt": "Versalles: se proclama el Imperio (18 ene. 1871)"
+  },
+  {
+   "estrella": "Dybbøl (abr. 1864)",
+   "search": "Battle of Dybbøl 1864 painting",
+   "alt": "Dybbøl (abr. 1864)"
+  },
+  {
+   "estrella": "Congreso de Viena (1814-15)",
+   "search": "Congress of Vienna Isabey painting",
+   "alt": "Congreso de Viena (1814-15)"
+  }
+ ]
+}

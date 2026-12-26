@@ -1,0 +1,25 @@
+{
+ "mapa": "porfiriato",
+ "imagenes": [
+  {
+   "estrella": "Díaz entra en la capital (1876)",
+   "search": "Porfirio Díaz portrait 1876",
+   "alt": "Díaz entra en la capital (1876)"
+  },
+  {
+   "estrella": "Fundidora de Monterrey (1900)",
+   "search": "Fundidora de Monterrey",
+   "alt": "Fundidora de Monterrey (1900)"
+  },
+  {
+   "estrella": "Huelga de Cananea (1906)",
+   "search": "Huelga de Cananea 1906",
+   "alt": "Huelga de Cananea (1906)"
+  },
+  {
+   "estrella": "Plan de San Luis (1910)",
+   "search": "Francisco I. Madero Plan de San Luis",
+   "alt": "Plan de San Luis (1910)"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "mapa": "independencia",
+ "imagenes": [
+  {
+   "estrella": "Grito de Dolores (16 de septiembre de 1810)",
+   "search": "Grito de Dolores Hidalgo painting",
+   "alt": "Grito de Dolores (16 de septiembre de 1810)"
+  },
+  {
+   "estrella": "Batalla del Monte de las Cruces (30 oct. 1810)",
+   "search": "Batalla del Monte de las Cruces 1810 painting",
+   "alt": "Batalla del Monte de las Cruces (30 oct. 1810)"
+  },
+  {
+   "estrella": "Captura de Hidalgo en Acatita de Baján (1811)",
+   "search": "Captura de Hidalgo Acatita de Baján painting",
+   "alt": "Captura de Hidalgo en Acatita de Baján (1811)"
+  },
+  {
+   "estrella": "Constitución de Apatzingán (1814)",
+   "search": "Constitución de Apatzingán 1814",
+   "alt": "Constitución de Apatzingán (1814)"
+  },
+  {
+   "estrella": "Plan de Iguala (24 febrero 1821)",
+   "search": "Abrazo de Acatempan painting",
+   "alt": "Plan de Iguala (24 febrero 1821)"
+  },
+  {
+   "estrella": "Entrada del Ejército Trigarante (27 sept. 1821)",
+   "search": "Entrada del Ejército Trigarante 1821 painting",
+   "alt": "Entrada del Ejército Trigarante (27 sept. 1821)"
+  }
+ ]
+}

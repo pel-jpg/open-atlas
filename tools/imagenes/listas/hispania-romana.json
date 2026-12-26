@@ -1,0 +1,25 @@
+{
+ "mapa": "hispania-romana",
+ "imagenes": [
+  {
+   "estrella": "Aníbal toma Sagunto (219 a. C.)",
+   "search": "Hannibal Saguntum painting",
+   "alt": "Aníbal toma Sagunto (219 a. C.)"
+  },
+  {
+   "estrella": "Caída de Numancia (133 a. C.)",
+   "search": "Numancia Alejo Vera painting",
+   "alt": "Caída de Numancia (133 a. C.)"
+  },
+  {
+   "estrella": "Viriato lidera la resistencia lusitana (147–139 a. C.)",
+   "search": "Muerte de Viriato Madrazo painting",
+   "alt": "Viriato lidera la resistencia lusitana (147–139 a. C.)"
+  },
+  {
+   "estrella": "Escipión toma Cartago Nova (209 a. C.)",
+   "search": "Scipio Cartagena Nova painting",
+   "alt": "Escipión toma Cartago Nova (209 a. C.)"
+  }
+ ]
+}

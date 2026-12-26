@@ -1,0 +1,20 @@
+{
+ "mapa": "guerra-civil-espanola",
+ "imagenes": [
+  {
+   "estrella": "Defensa de Madrid (nov. 1936)",
+   "search": "Defensa de Madrid 1936 Brigadas Internacionales fotografía",
+   "alt": "Defensa de Madrid (nov. 1936)"
+  },
+  {
+   "estrella": "Guadalajara (mar. 1937)",
+   "search": "Batalla de Guadalajara 1937",
+   "alt": "Guadalajara (mar. 1937)"
+  },
+  {
+   "estrella": "Figueras: últimas Cortes (feb. 1939)",
+   "search": "Cortes de la República Figueres 1939",
+   "alt": "Figueras: últimas Cortes (feb. 1939)"
+  }
+ ]
+}

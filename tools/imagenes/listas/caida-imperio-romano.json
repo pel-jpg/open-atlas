@@ -1,0 +1,25 @@
+{
+ "mapa": "caida-imperio-romano",
+ "imagenes": [
+  {
+   "estrella": "Saqueo de Roma por Alarico (410)",
+   "search": "Sack of Rome 410 Alaric painting",
+   "alt": "Saqueo de Roma por Alarico (410)"
+  },
+  {
+   "estrella": "Campos Cataláunicos: Atila es frenado (451)",
+   "search": "Battle of the Catalaunian Plains Attila painting",
+   "alt": "Campos Cataláunicos: Atila es frenado (451)"
+  },
+  {
+   "estrella": "Odoacro depone a Rómulo Augústulo (476)",
+   "search": "Odoacer Romulus Augustulus painting",
+   "alt": "Odoacro depone a Rómulo Augústulo (476)"
+  },
+  {
+   "estrella": "Adrianópolis (378 d. C.)",
+   "search": "Battle of Adrianople 378 painting",
+   "alt": "Adrianópolis (378 d. C.)"
+  }
+ ]
+}

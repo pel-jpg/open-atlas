@@ -1,0 +1,20 @@
+{
+ "mapa": "mundo-globalizado",
+ "imagenes": [
+  {
+   "estrella": "Cae el Muro de Berlín (1989)",
+   "search": "Fall of the Berlin Wall 1989",
+   "alt": "Cae el Muro de Berlín (1989)"
+  },
+  {
+   "estrella": "Nace el euro (1999)",
+   "search": "Euro banknotes coins 2002",
+   "alt": "Nace el euro (1999)"
+  },
+  {
+   "estrella": "Revolución Naranja (2004)",
+   "search": "Orange Revolution Kyiv 2004",
+   "alt": "Revolución Naranja (2004)"
+  }
+ ]
+}

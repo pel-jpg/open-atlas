@@ -1,0 +1,25 @@
+{
+ "mapa": "roma-republica",
+ "imagenes": [
+  {
+   "estrella": "Fundación de Roma (753 a. C., según la tradición)",
+   "search": "Romulus and Remus Capitoline Wolf",
+   "alt": "Fundación de Roma (753 a. C., según la tradición)"
+  },
+  {
+   "estrella": "Cannas (216 a. C.)",
+   "search": "Battle of Cannae painting",
+   "alt": "Cannas (216 a. C.)"
+  },
+  {
+   "estrella": "Cartago destruida (146 a. C.)",
+   "search": "Destruction of Carthage painting",
+   "alt": "Cartago destruida (146 a. C.)"
+  },
+  {
+   "estrella": "Samnitas vencen a Roma en las Horcas Caudinas (321 a. C.)",
+   "search": "Caudine Forks painting",
+   "alt": "Samnitas vencen a Roma en las Horcas Caudinas (321 a. C.)"
+  }
+ ]
+}

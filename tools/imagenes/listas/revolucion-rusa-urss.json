@@ -1,0 +1,20 @@
+{
+ "mapa": "revolucion-rusa-urss",
+ "imagenes": [
+  {
+   "estrella": "Domingo Sangriento (1905)",
+   "search": "Bloody Sunday 1905 painting",
+   "alt": "Domingo Sangriento (1905)"
+  },
+  {
+   "estrella": "Brest-Litovsk (marzo 1918)",
+   "search": "Brest-Litovsk treaty 1918 delegations",
+   "alt": "Brest-Litovsk (marzo 1918)"
+  },
+  {
+   "estrella": "Kronstadt (1921)",
+   "search": "Kronstadt rebellion 1921",
+   "alt": "Kronstadt (1921)"
+  }
+ ]
+}

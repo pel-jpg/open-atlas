@@ -1,0 +1,30 @@
+{
+ "mapa": "revolucion-industrial",
+ "imagenes": [
+  {
+   "estrella": "Watt: máquina de vapor (1769-76)",
+   "search": "James Watt steam engine",
+   "alt": "Watt: máquina de vapor (1769-76)"
+  },
+  {
+   "estrella": "Stockton-Darlington (1825)",
+   "search": "Locomotion No 1 Stockton Darlington",
+   "alt": "Stockton-Darlington (1825)"
+  },
+  {
+   "estrella": "Barcelona-Mataró (1848)",
+   "search": "Ferrocarril Barcelona Mataró 1848",
+   "alt": "Barcelona-Mataró (1848)"
+  },
+  {
+   "estrella": "Silesia: tejedores (1844)",
+   "search": "Weavers Revolt 1844 Silesia",
+   "alt": "Silesia: tejedores (1844)"
+  },
+  {
+   "estrella": "Altos Hornos de Vizcaya (1902)",
+   "search": "Altos Hornos de Vizcaya Barakaldo",
+   "alt": "Altos Hornos de Vizcaya (1902)"
+  }
+ ]
+}

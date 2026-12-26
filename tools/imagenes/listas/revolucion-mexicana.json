@@ -1,0 +1,30 @@
+{
+ "mapa": "revolucion-mexicana",
+ "imagenes": [
+  {
+   "estrella": "Plan de San Luis (1910)",
+   "search": "Francisco I. Madero Plan de San Luis",
+   "alt": "Plan de San Luis (1910)"
+  },
+  {
+   "estrella": "Toma de Zacatecas (1914)",
+   "search": "Toma de Zacatecas 1914 photograph",
+   "alt": "Toma de Zacatecas (1914)"
+  },
+  {
+   "estrella": "Batalla de Celaya (1915)",
+   "search": "Batalla de Celaya 1915",
+   "alt": "Batalla de Celaya (1915)"
+  },
+  {
+   "estrella": "Ataque de Villa a Columbus (1916)",
+   "search": "Pancho Villa raid Columbus 1916 photograph",
+   "alt": "Ataque de Villa a Columbus (1916)"
+  },
+  {
+   "estrella": "Plan de Ayala (1911)",
+   "search": "Emiliano Zapata Plan de Ayala",
+   "alt": "Plan de Ayala (1911)"
+  }
+ ]
+}

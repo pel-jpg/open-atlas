@@ -1,0 +1,30 @@
+{
+ "mapa": "imperialismo-siglo-xix",
+ "imagenes": [
+  {
+   "estrella": "Conquista de Argelia (1830)",
+   "search": "Prise d'Alger 1830 painting",
+   "alt": "Conquista de Argelia (1830)"
+  },
+  {
+   "estrella": "Guerras del Opio (1839–1860)",
+   "search": "First Opium War Nemesis painting",
+   "alt": "Guerras del Opio (1839–1860)"
+  },
+  {
+   "estrella": "Apertura de Japón (1853)",
+   "search": "Commodore Perry Black Ships Japan 1853",
+   "alt": "Apertura de Japón (1853)"
+  },
+  {
+   "estrella": "Adua (1896)",
+   "search": "Battle of Adwa painting",
+   "alt": "Adua (1896)"
+  },
+  {
+   "estrella": "Guerra ruso-japonesa (1904–05)",
+   "search": "Battle of Tsushima 1905 painting",
+   "alt": "Guerra ruso-japonesa (1904–05)"
+  }
+ ]
+}

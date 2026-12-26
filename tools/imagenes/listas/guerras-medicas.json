@@ -1,0 +1,30 @@
+{
+ "mapa": "guerras-medicas",
+ "imagenes": [
+  {
+   "estrella": "Maratón (490 a. C.)",
+   "search": "Battle of Marathon painting",
+   "alt": "Maratón (490 a. C.)"
+  },
+  {
+   "estrella": "Termópilas y Artemisio",
+   "search": "Leonidas at Thermopylae David painting",
+   "alt": "Termópilas y Artemisio"
+  },
+  {
+   "estrella": "Platea (479 a. C.)",
+   "search": "Battle of Plataea painting",
+   "alt": "Platea (479 a. C.)"
+  },
+  {
+   "estrella": "Puente de barcas sobre el Helesponto",
+   "search": "Xerxes bridge Hellespont painting",
+   "alt": "Puente de barcas sobre el Helesponto"
+  },
+  {
+   "estrella": "Sardes",
+   "search": "Sardis temple of Artemis",
+   "alt": "Sardes"
+  }
+ ]
+}

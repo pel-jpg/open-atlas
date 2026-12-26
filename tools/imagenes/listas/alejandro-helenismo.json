@@ -1,0 +1,25 @@
+{
+ "mapa": "alejandro-helenismo",
+ "imagenes": [
+  {
+   "estrella": "Gaugamela (331)",
+   "search": "Battle of Gaugamela painting Alexander",
+   "alt": "Gaugamela (331)"
+  },
+  {
+   "estrella": "Gránico (334)",
+   "search": "Battle of the Granicus Le Brun painting",
+   "alt": "Gránico (334)"
+  },
+  {
+   "estrella": "Incendio de Persépolis (330)",
+   "search": "Burning of Persepolis painting",
+   "alt": "Incendio de Persépolis (330)"
+  },
+  {
+   "estrella": "Muerte de Alejandro en Babilonia (323)",
+   "search": "Death of Alexander the Great painting",
+   "alt": "Muerte de Alejandro en Babilonia (323)"
+  }
+ ]
+}

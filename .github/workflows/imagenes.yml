@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       lista:
-        description: "Nombre de la lista en tools/imagenes/listas (sin .json)"
+        description: "Nombre de la lista (sin .json) o «todas»"
         required: true
         default: "nueva-espana"
 permissions:
@@ -17,12 +17,19 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pillow requests
-      - run: python3 tools/imagenes/bajar_imagenes.py "tools/imagenes/listas/${{ github.event.inputs.lista }}.json"
+      - name: Descargar
+        run: |
+          if [ "${{ github.event.inputs.lista }}" = "todas" ]; then
+            for f in tools/imagenes/listas/*.json; do python3 tools/imagenes/bajar_imagenes.py "$f" || true; done
+          else
+            python3 tools/imagenes/bajar_imagenes.py "tools/imagenes/listas/${{ github.event.inputs.lista }}.json"
+          fi
+          python3 tools/imagenes/revision.py
       - name: Guardar en una rama aparte (no toca main)
         run: |
           git config user.name "Atlas Abierto bot"
           git config user.email "noreply@github.com"
           git checkout -B "imagenes-${{ github.event.inputs.lista }}"
-          git add img tools/imagenes/resultados
+          git add img tools/imagenes/resultados tools/imagenes/revision.html
           git commit -m "Imágenes libres descargadas: ${{ github.event.inputs.lista }}" || echo "Nada nuevo"
           git push -f origin "imagenes-${{ github.event.inputs.lista }}"

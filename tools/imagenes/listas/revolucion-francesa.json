@@ -1,0 +1,25 @@
+{
+ "mapa": "revolucion-francesa",
+ "imagenes": [
+  {
+   "estrella": "Toma de la Bastilla (14 jul. 1789)",
+   "search": "Prise de la Bastille Houël painting",
+   "alt": "Toma de la Bastilla (14 jul. 1789)"
+  },
+  {
+   "estrella": "Constitución de 1791",
+   "search": "Constitution de 1791 painting",
+   "alt": "Constitución de 1791"
+  },
+  {
+   "estrella": "París: caída del rey (1792) y ejecución (1793)",
+   "search": "Prise des Tuileries 10 août 1792 painting",
+   "alt": "París: caída del rey (1792) y ejecución (1793)"
+  },
+  {
+   "estrella": "Tolón: sitio de Napoleón (1793)",
+   "search": "Siege of Toulon 1793 painting",
+   "alt": "Tolón: sitio de Napoleón (1793)"
+  }
+ ]
+}

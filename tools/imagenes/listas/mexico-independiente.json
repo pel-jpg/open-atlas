@@ -1,0 +1,20 @@
+{
+ "mapa": "mexico-independiente",
+ "imagenes": [
+  {
+   "estrella": "Fusilamiento de Iturbide (1824)",
+   "search": "Fusilamiento de Iturbide 1824 painting",
+   "alt": "Fusilamiento de Iturbide (1824)"
+  },
+  {
+   "estrella": "San Jacinto: captura de Santa Anna (1836)",
+   "search": "Battle of San Jacinto painting Santa Anna captured",
+   "alt": "San Jacinto: captura de Santa Anna (1836)"
+  },
+  {
+   "estrella": "Ratificación del Tratado de Guadalupe Hidalgo (1848)",
+   "search": "Treaty of Guadalupe Hidalgo document",
+   "alt": "Ratificación del Tratado de Guadalupe Hidalgo (1848)"
+  }
+ ]
+}

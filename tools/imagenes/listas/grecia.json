@@ -1,0 +1,25 @@
+{
+ "mapa": "grecia",
+ "imagenes": [
+  {
+   "estrella": "Maratón (490 a. C.)",
+   "search": "Battle of Marathon painting",
+   "alt": "Maratón (490 a. C.)"
+  },
+  {
+   "estrella": "Termópilas (480 a. C.)",
+   "search": "Leonidas at Thermopylae David painting",
+   "alt": "Termópilas (480 a. C.)"
+  },
+  {
+   "estrella": "Salamina (480 a. C.)",
+   "search": "Battle of Salamis Kaulbach painting",
+   "alt": "Salamina (480 a. C.)"
+  },
+  {
+   "estrella": "Queronea (338 a. C.)",
+   "search": "Lion of Chaeronea",
+   "alt": "Queronea (338 a. C.)"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "mapa": "guerra-fria",
+ "imagenes": [
+  {
+   "estrella": "Yalta (feb. 1945)",
+   "search": "Yalta Conference 1945 Churchill Roosevelt Stalin",
+   "alt": "Yalta (feb. 1945)"
+  },
+  {
+   "estrella": "Guerra de Corea (1950–53)",
+   "search": "Korean War 1950 photograph",
+   "alt": "Guerra de Corea (1950–53)"
+  },
+  {
+   "estrella": "Conferencia de Bandung (1955)",
+   "search": "Bandung Conference 1955",
+   "alt": "Conferencia de Bandung (1955)"
+  },
+  {
+   "estrella": "Solidaridad, Gdansk (1980)",
+   "search": "Solidarity Gdańsk 1980 strike",
+   "alt": "Solidaridad, Gdansk (1980)"
+  }
+ ]
+}

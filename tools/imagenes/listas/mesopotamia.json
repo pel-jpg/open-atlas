@@ -1,0 +1,30 @@
+{
+ "mapa": "mesopotamia",
+ "imagenes": [
+  {
+   "estrella": "Código de Hammurabi (c. 1754 a. C.)",
+   "search": "Code of Hammurabi stele Louvre",
+   "alt": "Código de Hammurabi (c. 1754 a. C.)"
+  },
+  {
+   "estrella": "Primera escritura cuneiforme (c. 3300 a. C.)",
+   "search": "Cuneiform tablet Uruk",
+   "alt": "Primera escritura cuneiforme (c. 3300 a. C.)"
+  },
+  {
+   "estrella": "Biblioteca de Asurbanipal (siglo VII a. C.)",
+   "search": "Library of Ashurbanipal tablet",
+   "alt": "Biblioteca de Asurbanipal (siglo VII a. C.)"
+  },
+  {
+   "estrella": "Ciro conquista Babilonia (539 a. C.)",
+   "search": "Cyrus Cylinder",
+   "alt": "Ciro conquista Babilonia (539 a. C.)"
+  },
+  {
+   "estrella": "Nabucodonosor destruye Jerusalén (586 a. C.)",
+   "search": "Destruction of Jerusalem Nebuchadnezzar painting",
+   "alt": "Nabucodonosor destruye Jerusalén (586 a. C.)"
+  }
+ ]
+}

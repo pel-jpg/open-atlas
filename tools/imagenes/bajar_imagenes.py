@@ -24,14 +24,15 @@ def info(title):
     if "imageinfo" not in pg: return None
     ii=pg["imageinfo"][0]; m=ii["extmetadata"]
     lic=clean(m.get("LicenseShortName",{}).get("value"))
-    return dict(file=pg["title"][5:],lic=lic,url=ii.get("thumburl") or ii["url"],
+    return dict(file=pg["title"][5:],lic=lic,desc=clean(m.get("ImageDescription",{}).get("value")),url=ii.get("thumburl") or ii["url"],
         author=clean(m.get("Artist",{}).get("value")) or "Autor desconocido",
         date=clean(m.get("DateTimeOriginal",{}).get("value")) or clean(m.get("DateTime",{}).get("value")),
         page=ii["descriptionurl"])
 def libre(i): return bool(i) and bool(OK.search(i["lic"])) and not NO.search(i["lic"])
 def buscar(q):
-    d=api(action="query",list="search",srsearch=q,srnamespace=6,srlimit=6)
-    return [x["title"][5:] for x in d["query"]["search"]]
+    d=api(action="query",list="search",srsearch=q,srnamespace=6,srlimit=10)
+    t=[x["title"][5:] for x in d["query"]["search"]]
+    return [x for x in t if x.lower().endswith((".jpg",".jpeg",".png"))][:4]
 def bajar(i,dest):
     time.sleep(2); r=requests.get(i["url"],headers=UA,timeout=90); r.raise_for_status()
     im=Image.open(io.BytesIO(r.content)).convert("RGB"); im.thumbnail((900,900))
@@ -57,7 +58,8 @@ for e in lista["imagenes"]:
         if libre(i): elegido=i; break
     if not elegido: print("SIN IMAGEN LIBRE:",e["estrella"]); continue
     dest=slug(e["estrella"])+".jpg"; bajar(elegido,os.path.join(imgdir,dest))
-    res.append(dict(estrella=e["estrella"],src=f"img/{mapa}/{dest}",alt=e["alt"],cap=e["cap"],
+    cap=e.get("cap") or (elegido["desc"][:140].rstrip(" .,;")+". "+elegido["author"][:60]+".")
+    res.append(dict(estrella=e["estrella"],src=f"img/{mapa}/{dest}",alt=e.get("alt") or e["estrella"],cap=cap,
         autor=elegido["author"],fecha=elegido["date"],lic=elegido["lic"],url=elegido["page"],archivo=elegido["file"]))
     print("OK",e["estrella"],"→",elegido["file"],"|",elegido["lic"])
 json.dump(res,open(resf,"w",encoding="utf-8"),ensure_ascii=False,indent=1)

@@ -1,0 +1,30 @@
+{
+ "mapa": "carolingio",
+ "imagenes": [
+  {
+   "estrella": "Poitiers (732)",
+   "search": "Battle of Tours 732 Steuben painting",
+   "alt": "Poitiers (732)"
+  },
+  {
+   "estrella": "Roncesvalles (778)",
+   "search": "Roncesvalles 778 Roland battle painting",
+   "alt": "Roncesvalles (778)"
+  },
+  {
+   "estrella": "Coronación imperial (800)",
+   "search": "Coronation of Charlemagne 800 painting",
+   "alt": "Coronación imperial (800)"
+  },
+  {
+   "estrella": "Tratado de Verdún (843)",
+   "search": "Treaty of Verdun 843 map",
+   "alt": "Tratado de Verdún (843)"
+  },
+  {
+   "estrella": "Clodoveo se bautiza en Reims (496)",
+   "search": "Baptism of Clovis painting",
+   "alt": "Clodoveo se bautiza en Reims (496)"
+  }
+ ]
+}

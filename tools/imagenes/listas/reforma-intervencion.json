@@ -1,0 +1,20 @@
+{
+ "mapa": "reforma-intervencion",
+ "imagenes": [
+  {
+   "estrella": "Constitución de 1857",
+   "search": "Constitución de 1857 jura Congreso painting",
+   "alt": "Constitución de 1857"
+  },
+  {
+   "estrella": "Maximiliano llega a México (1864)",
+   "search": "Maximilian arrival Veracruz 1864 painting",
+   "alt": "Maximiliano llega a México (1864)"
+  },
+  {
+   "estrella": "Veracruz: desembarco europeo (1861–1862)",
+   "search": "Intervención francesa Veracruz 1862",
+   "alt": "Veracruz: desembarco europeo (1861–1862)"
+  }
+ ]
+}

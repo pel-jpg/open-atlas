@@ -1,0 +1,25 @@
+{
+ "mapa": "cruzadas",
+ "imagenes": [
+  {
+   "estrella": "Concilio de Clermont (1095)",
+   "search": "Council of Clermont Urban II painting",
+   "alt": "Concilio de Clermont (1095)"
+  },
+  {
+   "estrella": "Toma de Jerusalén (1099)",
+   "search": "Siege of Jerusalem 1099 painting",
+   "alt": "Toma de Jerusalén (1099)"
+  },
+  {
+   "estrella": "Hattin (1187)",
+   "search": "Battle of Hattin 1187 painting",
+   "alt": "Hattin (1187)"
+  },
+  {
+   "estrella": "Saqueo de Constantinopla (1204)",
+   "search": "Sack of Constantinople 1204 Delacroix",
+   "alt": "Saqueo de Constantinopla (1204)"
+  }
+ ]
+}

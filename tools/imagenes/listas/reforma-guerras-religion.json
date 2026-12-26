@@ -1,0 +1,30 @@
+{
+ "mapa": "reforma-guerras-religion",
+ "imagenes": [
+  {
+   "estrella": "Wittenberg: 95 tesis (1517)",
+   "search": "Luther 95 Theses Wittenberg painting",
+   "alt": "Wittenberg: 95 tesis (1517)"
+  },
+  {
+   "estrella": "Edicto de Nantes (1598)",
+   "search": "Edict of Nantes 1598",
+   "alt": "Edicto de Nantes (1598)"
+  },
+  {
+   "estrella": "Breitenfeld (1631)",
+   "search": "Battle of Breitenfeld 1631 painting",
+   "alt": "Breitenfeld (1631)"
+  },
+  {
+   "estrella": "Acta de Supremacía (1534)",
+   "search": "Henry VIII portrait Holbein",
+   "alt": "Acta de Supremacía (1534)"
+  },
+  {
+   "estrella": "Isabel I y la Iglesia anglicana (1559)",
+   "search": "Elizabeth I Armada portrait",
+   "alt": "Isabel I y la Iglesia anglicana (1559)"
+  }
+ ]
+}

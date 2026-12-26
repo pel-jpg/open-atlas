@@ -1,0 +1,25 @@
+{
+ "mapa": "carlos-v-felipe-ii",
+ "imagenes": [
+  {
+   "estrella": "Comuneros: Villalar (1521)",
+   "search": "Comuneros Villalar painting Gisbert",
+   "alt": "Comuneros: Villalar (1521)"
+  },
+  {
+   "estrella": "Viena resiste (1529)",
+   "search": "Siege of Vienna 1529 engraving",
+   "alt": "Viena resiste (1529)"
+  },
+  {
+   "estrella": "Elección imperial de Carlos (1519)",
+   "search": "Charles V Titian portrait emperor",
+   "alt": "Elección imperial de Carlos (1519)"
+  },
+  {
+   "estrella": "San Quintín (1557)",
+   "search": "Battle of St. Quentin 1557 painting",
+   "alt": "San Quintín (1557)"
+  }
+ ]
+}

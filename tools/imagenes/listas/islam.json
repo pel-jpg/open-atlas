@@ -1,0 +1,20 @@
+{
+ "mapa": "islam",
+ "imagenes": [
+  {
+   "estrella": "Hégira: Mahoma llega a Medina (622)",
+   "search": "Hijra Muhammad Medina miniature",
+   "alt": "Hégira: Mahoma llega a Medina (622)"
+  },
+  {
+   "estrella": "Yarmuk (636)",
+   "search": "Battle of Yarmouk miniature",
+   "alt": "Yarmuk (636)"
+  },
+  {
+   "estrella": "Asedio de Constantinopla (717)",
+   "search": "Siege of Constantinople 717 miniature",
+   "alt": "Asedio de Constantinopla (717)"
+  }
+ ]
+}

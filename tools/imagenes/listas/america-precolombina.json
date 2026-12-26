@@ -1,0 +1,30 @@
+{
+ "mapa": "america-precolombina",
+ "imagenes": [
+  {
+   "estrella": "La Venta",
+   "search": "Olmec colossal head La Venta",
+   "alt": "La Venta"
+  },
+  {
+   "estrella": "Tiwanaku",
+   "search": "Puerta del Sol Tiwanaku",
+   "alt": "Tiwanaku"
+  },
+  {
+   "estrella": "Auge de Teotihuacan (siglo V)",
+   "search": "Teotihuacan Pyramid of the Sun",
+   "alt": "Auge de Teotihuacan (siglo V)"
+  },
+  {
+   "estrella": "Auge de Chichén Itzá (siglos X–XII)",
+   "search": "El Castillo Chichen Itza",
+   "alt": "Auge de Chichén Itzá (siglos X–XII)"
+  },
+  {
+   "estrella": "Prisión de Atahualpa en Cajamarca (1532)",
+   "search": "Captura de Atahualpa Cajamarca painting",
+   "alt": "Prisión de Atahualpa en Cajamarca (1532)"
+  }
+ ]
+}

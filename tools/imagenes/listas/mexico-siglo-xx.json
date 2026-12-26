@@ -1,0 +1,20 @@
+{
+ "mapa": "mexico-siglo-xx",
+ "imagenes": [
+  {
+   "estrella": "Constitución de 1917",
+   "search": "Constitución de 1917 Querétaro Carranza",
+   "alt": "Constitución de 1917"
+  },
+  {
+   "estrella": "Expropiación petrolera (1938)",
+   "search": "Lázaro Cárdenas expropiación petrolera 1938",
+   "alt": "Expropiación petrolera (1938)"
+  },
+  {
+   "estrella": "Terremoto de 1985",
+   "search": "Terremoto de 1985 Ciudad de México",
+   "alt": "Terremoto de 1985"
+  }
+ ]
+}

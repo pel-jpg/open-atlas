@@ -1,0 +1,25 @@
+{
+ "mapa": "al-andalus-reconquista",
+ "imagenes": [
+  {
+   "estrella": "Covadonga (722)",
+   "search": "Battle of Covadonga Pelayo painting",
+   "alt": "Covadonga (722)"
+  },
+  {
+   "estrella": "Las Navas de Tolosa (1212)",
+   "search": "Batalla de las Navas de Tolosa painting",
+   "alt": "Las Navas de Tolosa (1212)"
+  },
+  {
+   "estrella": "Guadalete (711)",
+   "search": "Batalla de Guadalete Rodrigo painting",
+   "alt": "Guadalete (711)"
+  },
+  {
+   "estrella": "Sevilla (1248)",
+   "search": "Conquista de Sevilla Fernando III painting",
+   "alt": "Sevilla (1248)"
+  }
+ ]
+}

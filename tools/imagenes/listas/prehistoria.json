@@ -1,0 +1,35 @@
+{
+ "mapa": "prehistoria",
+ "imagenes": [
+  {
+   "estrella": "Neandertal",
+   "search": "Neanderthal skeleton La Chapelle-aux-Saints",
+   "alt": "Neandertal"
+  },
+  {
+   "estrella": "Çatalhöyük",
+   "search": "Çatalhöyük excavation",
+   "alt": "Çatalhöyük"
+  },
+  {
+   "estrella": "Carnac (menhires)",
+   "search": "Carnac stones alignments",
+   "alt": "Carnac (menhires)"
+  },
+  {
+   "estrella": "Mohenjo-Daro, 2600 a. C.",
+   "search": "Mohenjo-daro Great Bath",
+   "alt": "Mohenjo-Daro, 2600 a. C."
+  },
+  {
+   "estrella": "Toumaï (Chad), 7 M de años",
+   "search": "Sahelanthropus tchadensis skull",
+   "alt": "Toumaï (Chad), 7 M de años"
+  },
+  {
+   "estrella": "Dmanisi, 1,8 M",
+   "search": "Dmanisi skull",
+   "alt": "Dmanisi, 1,8 M"
+  }
+ ]
+}

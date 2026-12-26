@@ -1,0 +1,25 @@
+{
+ "mapa": "imperio-mongol",
+ "imagenes": [
+  {
+   "estrella": "Kurultai: Temüjin, Gengis Kan (1206)",
+   "search": "Genghis Khan proclaimed Kurultai miniature",
+   "alt": "Kurultai: Temüjin, Gengis Kan (1206)"
+  },
+  {
+   "estrella": "Legnica (1241)",
+   "search": "Battle of Legnica 1241 miniature",
+   "alt": "Legnica (1241)"
+  },
+  {
+   "estrella": "Ain Yalut: derrota ante los mamelucos (1260)",
+   "search": "Battle of Ain Jalut",
+   "alt": "Ain Yalut: derrota ante los mamelucos (1260)"
+  },
+  {
+   "estrella": "Zhongdu (Pekín) tomada (1215)",
+   "search": "Mongol siege of Zhongdu",
+   "alt": "Zhongdu (Pekín) tomada (1215)"
+  }
+ ]
+}

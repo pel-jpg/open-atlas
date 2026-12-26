@@ -1,0 +1,30 @@
+{
+ "mapa": "perdida-territorio",
+ "imagenes": [
+  {
+   "estrella": "El Álamo (1836)",
+   "search": "Battle of the Alamo painting",
+   "alt": "El Álamo (1836)"
+  },
+  {
+   "estrella": "Batalla de San Jacinto (1836)",
+   "search": "Battle of San Jacinto painting",
+   "alt": "Batalla de San Jacinto (1836)"
+  },
+  {
+   "estrella": "Palo Alto y Resaca de la Palma (1846)",
+   "search": "Battle of Palo Alto 1846 lithograph",
+   "alt": "Palo Alto y Resaca de la Palma (1846)"
+  },
+  {
+   "estrella": "Desembarco de Scott (1847)",
+   "search": "Scott landing Veracruz 1847 lithograph",
+   "alt": "Desembarco de Scott (1847)"
+  },
+  {
+   "estrella": "Tratado de Guadalupe Hidalgo (1848)",
+   "search": "Treaty of Guadalupe Hidalgo document",
+   "alt": "Tratado de Guadalupe Hidalgo (1848)"
+  }
+ ]
+}

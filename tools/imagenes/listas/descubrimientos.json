@@ -1,0 +1,30 @@
+{
+ "mapa": "descubrimientos",
+ "imagenes": [
+  {
+   "estrella": "Colón llega a América (1492)",
+   "search": "Columbus landing 1492 painting",
+   "alt": "Colón llega a América (1492)"
+  },
+  {
+   "estrella": "Caída de Constantinopla (1453)",
+   "search": "Fall of Constantinople 1453 painting Dubois",
+   "alt": "Caída de Constantinopla (1453)"
+  },
+  {
+   "estrella": "Muerte de Magallanes (1521)",
+   "search": "Death of Magellan Mactan painting",
+   "alt": "Muerte de Magallanes (1521)"
+  },
+  {
+   "estrella": "Cabo de Buena Esperanza (1488)",
+   "search": "Bartolomeu Dias Cape of Good Hope painting",
+   "alt": "Cabo de Buena Esperanza (1488)"
+  },
+  {
+   "estrella": "Brasil (1500)",
+   "search": "Cabral discovery of Brazil painting",
+   "alt": "Brasil (1500)"
+  }
+ ]
+}
