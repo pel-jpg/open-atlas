@@ -1,0 +1,28 @@
+name: Descargar imágenes libres para las fichas
+on:
+  workflow_dispatch:
+    inputs:
+      lista:
+        description: "Nombre de la lista en tools/imagenes/listas (sin .json)"
+        required: true
+        default: "nueva-espana"
+permissions:
+  contents: write
+jobs:
+  imagenes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow requests
+      - run: python3 tools/imagenes/bajar_imagenes.py "tools/imagenes/listas/${{ github.event.inputs.lista }}.json"
+      - name: Guardar en una rama aparte (no toca main)
+        run: |
+          git config user.name "Atlas Abierto bot"
+          git config user.email "noreply@github.com"
+          git checkout -B "imagenes-${{ github.event.inputs.lista }}"
+          git add img tools/imagenes/resultados
+          git commit -m "Imágenes libres descargadas: ${{ github.event.inputs.lista }}" || echo "Nada nuevo"
+          git push -f origin "imagenes-${{ github.event.inputs.lista }}"

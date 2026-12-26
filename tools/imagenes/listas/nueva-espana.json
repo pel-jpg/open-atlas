@@ -1,0 +1,8 @@
+{
+ "mapa": "nueva-espana",
+ "imagenes": [
+  {"estrella": "Tlaxcala", "file": "Malinche Tlaxcala.jpg", "alt": "La Malinche y Hernán Cortés en el Lienzo de Tlaxcala", "cap": "La Malinche y Cortés, Lienzo de Tlaxcala (h. 1585)."},
+  {"estrella": "Cholula", "search": "Massacre of Cholula Lienzo de Tlaxcala", "alt": "Matanza de Cholula según el Lienzo de Tlaxcala", "cap": "Matanza de Cholula, Lienzo de Tlaxcala (siglo XVI)."},
+  {"estrella": "Tenochtitlan", "search": "Plano de Tenochtitlan 1524 Nuremberg Praeclara Ferdinandi Cortesii", "alt": "Plano de Tenochtitlan impreso en Núremberg en 1524", "cap": "Plano de Tenochtitlan, Núremberg, 1524."}
+ ]
+}
