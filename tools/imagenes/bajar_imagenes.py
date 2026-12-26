@@ -14,9 +14,13 @@ def api(**p):
     p.update(format="json"); time.sleep(2)
     for i in range(4):
         r=requests.get(API,params=p,headers=UA,timeout=40)
-        if r.status_code==200: return r.json()
+        if r.status_code==200:
+            try:
+                j=r.json()
+                if "error" not in j and ("query" in j): return j
+            except ValueError: pass
         time.sleep(10*(i+1))
-    r.raise_for_status()
+    raise RuntimeError('Commons no responde con datos')
 def clean(s): return html.unescape(re.sub(r"<[^>]+>","",s or "")).strip()
 def info(title):
     d=api(action="query",titles="File:"+title,prop="imageinfo",iiprop="url|extmetadata|size",iiurlwidth=1100)
@@ -28,6 +32,12 @@ def info(title):
         author=clean(m.get("Artist",{}).get("value")) or "Autor desconocido",
         date=clean(m.get("DateTimeOriginal",{}).get("value")) or clean(m.get("DateTime",{}).get("value")),
         page=ii["descriptionurl"])
+STOP={"painting","photograph","engraving","miniature","portrait","document","illustration","lithograph","relief","picture","drawing"}
+def relevante(q,i):
+    if not i: return False
+    ws=[w for w in re.findall(r"\w+",q.lower()) if len(w)>4 and w not in STOP]
+    txt=(i["file"]+" "+i["desc"]).lower()
+    return (not ws) or any(w in txt for w in ws)
 def libre(i): return bool(i) and bool(OK.search(i["lic"])) and not NO.search(i["lic"])
 def buscar(q):
     d=api(action="query",list="search",srsearch=q,srnamespace=6,srlimit=10)
@@ -48,19 +58,23 @@ imgdir=os.path.join("img",mapa); os.makedirs(imgdir,exist_ok=True); os.makedirs(
 resf=f"tools/imagenes/resultados/{mapa}.json"
 res=json.load(open(resf,encoding="utf-8")) if os.path.exists(resf) else []
 hechas={r["estrella"] for r in res}; log=[]
+def guardar(): json.dump(res,open(resf,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 for e in lista["imagenes"]:
+  try:
     if e["estrella"] in hechas: continue
     cand=[e["file"]] if "file" in e else buscar(e["search"])
     elegido=None
     for c in cand:
         i=info(c)
         log.append(f'{e["estrella"]} | {c} | {i["lic"] if i else "NO ENCONTRADO"}')
-        if libre(i): elegido=i; break
+        if libre(i) and ('file' in e or relevante(e['search'],i)): elegido=i; break
     if not elegido: print("SIN IMAGEN LIBRE:",e["estrella"]); continue
     dest=slug(e["estrella"])+".jpg"; bajar(elegido,os.path.join(imgdir,dest))
     cap=e.get("cap") or (elegido["desc"][:140].rstrip(" .,;")+". "+elegido["author"][:60]+".")
     res.append(dict(estrella=e["estrella"],src=f"img/{mapa}/{dest}",alt=e.get("alt") or e["estrella"],cap=cap,
         autor=elegido["author"],fecha=elegido["date"],lic=elegido["lic"],url=elegido["page"],archivo=elegido["file"]))
-    print("OK",e["estrella"],"→",elegido["file"],"|",elegido["lic"])
+    print("OK",e["estrella"],"→",elegido["file"],"|",elegido["lic"]); guardar()
+  except Exception as ex:
+    print("ERROR en",e["estrella"],":",repr(ex)[:150]); log.append(f'{e["estrella"]} | ERROR {ex!r}'[:200])
 json.dump(res,open(resf,"w",encoding="utf-8"),ensure_ascii=False,indent=1)
 open(f"tools/imagenes/resultados/{mapa}.registro.txt","a",encoding="utf-8").write("\n".join(log)+"\n")
