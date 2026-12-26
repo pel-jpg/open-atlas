@@ -30,6 +30,131 @@
    "estrella": "Dmanisi, 1,8 M",
    "search": "Dmanisi skull",
    "alt": "Dmanisi, 1,8 M"
+  },
+  {
+   "estrella": "Hadar: «Lucy», 3,2 M",
+   "search": "Lucy skeleton Australopithecus afarensis",
+   "alt": "Hadar: «Lucy», 3,2 M"
+  },
+  {
+   "estrella": "Olduvai: Homo habilis",
+   "search": "Olduvai Gorge Homo habilis",
+   "alt": "Olduvai: Homo habilis"
+  },
+  {
+   "estrella": "Sterkfontein",
+   "search": "Sterkfontein Mrs Ples skull",
+   "alt": "Sterkfontein"
+  },
+  {
+   "estrella": "Turkana",
+   "search": "Turkana Boy skeleton",
+   "alt": "Turkana"
+  },
+  {
+   "estrella": "Atapuerca, más de 1 M",
+   "search": "Sima de los Huesos Atapuerca Cráneo 5",
+   "alt": "Atapuerca, más de 1 M"
+  },
+  {
+   "estrella": "Java",
+   "search": "Java Man Homo erectus Trinil",
+   "alt": "Java"
+  },
+  {
+   "estrella": "Zhoukoudian",
+   "search": "Peking Man Zhoukoudian skull",
+   "alt": "Zhoukoudian"
+  },
+  {
+   "estrella": "Jebel Irhoud, 300 000 años",
+   "search": "Jebel Irhoud skull",
+   "alt": "Jebel Irhoud, 300 000 años"
+  },
+  {
+   "estrella": "Altamira",
+   "search": "Cueva de Altamira bisonte policromo",
+   "alt": "Altamira"
+  },
+  {
+   "estrella": "Madjedbebe, 65 000 años",
+   "search": "Madjedbebe rock shelter Arnhem Land",
+   "alt": "Madjedbebe, 65 000 años"
+  },
+  {
+   "estrella": "Monte Verde, 14 500 años",
+   "search": "Monte Verde Chile archaeological site",
+   "alt": "Monte Verde, 14 500 años"
+  },
+  {
+   "estrella": "Jericó",
+   "search": "Jericho Neolithic tower Tell es-Sultan",
+   "alt": "Jericó"
+  },
+  {
+   "estrella": "Göbekli Tepe",
+   "search": "Göbekli Tepe pillars",
+   "alt": "Göbekli Tepe"
+  },
+  {
+   "estrella": "Mehrgarh",
+   "search": "Mehrgarh archaeological site",
+   "alt": "Mehrgarh"
+  },
+  {
+   "estrella": "Uruk, 3500 a. C.",
+   "search": "Uruk Warka Vase",
+   "alt": "Uruk, 3500 a. C."
+  },
+  {
+   "estrella": "Menfis, 3000 a. C.",
+   "search": "Memphis Egypt Colossus Ramses II",
+   "alt": "Menfis, 3000 a. C."
+  },
+  {
+   "estrella": "Chipre (cobre)",
+   "search": "Chalcolithic copper Cyprus Erimi",
+   "alt": "Chipre (cobre)"
+  },
+  {
+   "estrella": "Vinča (cobre), 5000 a. C.",
+   "search": "Vinča culture figurine",
+   "alt": "Vinča (cobre), 5000 a. C."
+  },
+  {
+   "estrella": "Los Millares y El Argar",
+   "search": "Los Millares Almería yacimiento",
+   "alt": "Los Millares y El Argar"
+  },
+  {
+   "estrella": "Cornualles (estaño)",
+   "search": "Cornwall tin mining Botallack",
+   "alt": "Cornualles (estaño)"
+  },
+  {
+   "estrella": "Stonehenge (crómlech)",
+   "search": "Stonehenge",
+   "alt": "Stonehenge (crómlech)"
+  },
+  {
+   "estrella": "Newgrange (túmulo)",
+   "search": "Newgrange passage tomb",
+   "alt": "Newgrange (túmulo)"
+  },
+  {
+   "estrella": "Antequera (dólmenes)",
+   "search": "Dolmen de Menga Antequera",
+   "alt": "Antequera (dólmenes)"
+  },
+  {
+   "estrella": "Malta (templos)",
+   "search": "Ħaġar Qim megalithic temple Malta",
+   "alt": "Malta (templos)"
+  },
+  {
+   "estrella": "Almendres (crómlech)",
+   "search": "Cromeleque dos Almendres Évora",
+   "alt": "Almendres (crómlech)"
   }
  ]
 }

@@ -2,11 +2,6 @@
  "mapa": "grecia",
  "imagenes": [
   {
-   "estrella": "Maratón (490 a. C.)",
-   "search": "Battle of Marathon painting",
-   "alt": "Maratón (490 a. C.)"
-  },
-  {
    "estrella": "Termópilas (480 a. C.)",
    "search": "Leonidas at Thermopylae David painting",
    "alt": "Termópilas (480 a. C.)"
@@ -20,6 +15,21 @@
    "estrella": "Queronea (338 a. C.)",
    "search": "Lion of Chaeronea",
    "alt": "Queronea (338 a. C.)"
+  },
+  {
+   "estrella": "Platea (479 a. C.)",
+   "search": "Battle of Plataea painting",
+   "alt": "Platea (479 a. C.)"
+  },
+  {
+   "estrella": "Mícale (479 a. C.)",
+   "search": "Battle of Mycale",
+   "alt": "Mícale (479 a. C.)"
+  },
+  {
+   "estrella": "Guerra de Troya (según la tradición)",
+   "search": "Trojan Horse painting Tiepolo",
+   "alt": "Guerra de Troya (según la tradición)"
   }
  ]
 }

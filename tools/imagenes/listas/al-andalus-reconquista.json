@@ -17,9 +17,24 @@
    "alt": "Guadalete (711)"
   },
   {
-   "estrella": "Sevilla (1248)",
-   "search": "Conquista de Sevilla Fernando III painting",
-   "alt": "Sevilla (1248)"
+   "estrella": "Simancas (939)",
+   "search": "Battle of Simancas 939 Ramiro II",
+   "alt": "Simancas (939)"
+  },
+  {
+   "estrella": "Toledo (1085)",
+   "search": "Alfonso VI conquest of Toledo 1085",
+   "alt": "Toledo (1085)"
+  },
+  {
+   "estrella": "Granada (1492)",
+   "search": "Rendición de Granada Pradilla painting",
+   "alt": "Granada (1492)"
+  },
+  {
+   "estrella": "Córdoba (1236)",
+   "search": "Fernando III conquista de Córdoba",
+   "alt": "Córdoba (1236)"
   }
  ]
 }

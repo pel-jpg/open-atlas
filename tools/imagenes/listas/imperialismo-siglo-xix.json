@@ -2,19 +2,9 @@
  "mapa": "imperialismo-siglo-xix",
  "imagenes": [
   {
-   "estrella": "Conquista de Argelia (1830)",
-   "search": "Prise d'Alger 1830 painting",
-   "alt": "Conquista de Argelia (1830)"
-  },
-  {
    "estrella": "Guerras del Opio (1839–1860)",
    "search": "First Opium War Nemesis painting",
    "alt": "Guerras del Opio (1839–1860)"
-  },
-  {
-   "estrella": "Apertura de Japón (1853)",
-   "search": "Commodore Perry Black Ships Japan 1853",
-   "alt": "Apertura de Japón (1853)"
   },
   {
    "estrella": "Adua (1896)",
@@ -25,6 +15,51 @@
    "estrella": "Guerra ruso-japonesa (1904–05)",
    "search": "Battle of Tsushima 1905 painting",
    "alt": "Guerra ruso-japonesa (1904–05)"
+  },
+  {
+   "estrella": "Apertura del canal de Suez (1869)",
+   "search": "Opening of the Suez Canal 1869 painting",
+   "alt": "Apertura del canal de Suez (1869)"
+  },
+  {
+   "estrella": "Rebelión de los cipayos (1857)",
+   "search": "Indian Rebellion 1857 painting siege Delhi",
+   "alt": "Rebelión de los cipayos (1857)"
+  },
+  {
+   "estrella": "Ocupación británica de Egipto (1882)",
+   "search": "Battle of Tel el-Kebir 1882 painting",
+   "alt": "Ocupación británica de Egipto (1882)"
+  },
+  {
+   "estrella": "Fachoda (1898)",
+   "search": "Fashoda Incident Marchand Kitchener",
+   "alt": "Fachoda (1898)"
+  },
+  {
+   "estrella": "Guerra de los bóers (1899–1902)",
+   "search": "Second Boer War 1899 photograph",
+   "alt": "Guerra de los bóers (1899–1902)"
+  },
+  {
+   "estrella": "Crisis de Marruecos (1905 y 1911)",
+   "search": "Moroccan Crisis 1905 Kaiser Wilhelm Tangier",
+   "alt": "Crisis de Marruecos (1905 y 1911)"
+  },
+  {
+   "estrella": "Congo de Leopoldo II (1885)",
+   "search": "Congo Free State Leopold II atrocities photograph",
+   "alt": "Congo de Leopoldo II (1885)"
+  },
+  {
+   "estrella": "Filipinas pasan a EE. UU. (1898)",
+   "search": "Treaty of Paris 1898 Philippines Dewey Manila Bay",
+   "alt": "Filipinas pasan a EE. UU. (1898)"
+  },
+  {
+   "estrella": "Corea anexionada por Japón (1910)",
+   "search": "Annexation of Korea 1910 Japan",
+   "alt": "Corea anexionada por Japón (1910)"
   }
  ]
 }

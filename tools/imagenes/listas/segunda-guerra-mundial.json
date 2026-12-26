@@ -12,14 +12,179 @@
    "alt": "Stalingrado (1942-43)"
   },
   {
-   "estrella": "Okinawa (1945)",
-   "search": "Battle of Okinawa 1945 photograph",
-   "alt": "Okinawa (1945)"
+   "estrella": "Midway (jun. 1942)",
+   "search": "Battle of Midway 1942 photograph",
+   "alt": "Midway (jun. 1942)"
   },
   {
-   "estrella": "Renania remilitarizada (1936)",
-   "search": "Remilitarization of the Rhineland 1936",
-   "alt": "Renania remilitarizada (1936)"
+   "estrella": "Tarawa (1943)",
+   "search": "Battle of Tarawa 1943 photograph",
+   "alt": "Tarawa (1943)"
+  },
+  {
+   "estrella": "Guadalcanal (1942-43)",
+   "search": "Guadalcanal campaign 1942 photograph",
+   "alt": "Guadalcanal (1942-43)"
+  },
+  {
+   "estrella": "Saipán (1944)",
+   "search": "Battle of Saipan 1944 photograph",
+   "alt": "Saipán (1944)"
+  },
+  {
+   "estrella": "Leyte (oct. 1944)",
+   "search": "MacArthur Leyte landing 1944 photograph",
+   "alt": "Leyte (oct. 1944)"
+  },
+  {
+   "estrella": "Iwo Jima (1945)",
+   "search": "Raising the Flag on Iwo Jima 1945",
+   "alt": "Iwo Jima (1945)"
+  },
+  {
+   "estrella": "Hiroshima (6 ago. 1945)",
+   "search": "Hiroshima atomic bombing 1945 mushroom cloud",
+   "alt": "Hiroshima (6 ago. 1945)"
+  },
+  {
+   "estrella": "Nagasaki (9 ago. 1945)",
+   "search": "Nagasaki atomic bombing 1945 mushroom cloud",
+   "alt": "Nagasaki (9 ago. 1945)"
+  },
+  {
+   "estrella": "Anschluss (marzo de 1938)",
+   "search": "Anschluss 1938 Hitler Vienna Heldenplatz",
+   "alt": "Anschluss (marzo de 1938)"
+  },
+  {
+   "estrella": "Praga (marzo de 1939)",
+   "search": "German occupation of Prague 1939 photograph",
+   "alt": "Praga (marzo de 1939)"
+  },
+  {
+   "estrella": "Sudetes (oct. 1938)",
+   "search": "Munich Agreement 1938 Chamberlain Hitler",
+   "alt": "Sudetes (oct. 1938)"
+  },
+  {
+   "estrella": "París cae (14 jun. 1940)",
+   "search": "German troops Arc de Triomphe Paris 1940",
+   "alt": "París cae (14 jun. 1940)"
+  },
+  {
+   "estrella": "Sitio de Leningrado (1941-44)",
+   "search": "Siege of Leningrad 1942 photograph",
+   "alt": "Sitio de Leningrado (1941-44)"
+  },
+  {
+   "estrella": "El Alamein (1942)",
+   "search": "Second Battle of El Alamein 1942 photograph",
+   "alt": "El Alamein (1942)"
+  },
+  {
+   "estrella": "Kursk (1943)",
+   "search": "Battle of Kursk 1943 photograph",
+   "alt": "Kursk (1943)"
+  },
+  {
+   "estrella": "Desembarco de Normandía (6 jun. 1944)",
+   "search": "Omaha Beach D-Day 1944 Into the Jaws of Death",
+   "alt": "Desembarco de Normandía (6 jun. 1944)"
+  },
+  {
+   "estrella": "Berlín cae (2 mayo 1945)",
+   "search": "Battle of Berlin 1945 photograph Reichstag",
+   "alt": "Berlín cae (2 mayo 1945)"
+  },
+  {
+   "estrella": "Auschwitz-Birkenau",
+   "search": "Auschwitz-Birkenau gate Arbeit macht frei",
+   "alt": "Auschwitz-Birkenau"
+  },
+  {
+   "estrella": "Treblinka",
+   "search": "Treblinka memorial",
+   "alt": "Treblinka"
+  },
+  {
+   "estrella": "Dachau",
+   "search": "Dachau concentration camp liberation 1945",
+   "alt": "Dachau"
+  },
+  {
+   "estrella": "Buchenwald",
+   "search": "Buchenwald liberation 1945 photograph",
+   "alt": "Buchenwald"
+  },
+  {
+   "estrella": "Mauthausen",
+   "search": "Mauthausen concentration camp liberation 1945",
+   "alt": "Mauthausen"
+  },
+  {
+   "estrella": "Bergen-Belsen",
+   "search": "Bergen-Belsen liberation 1945 photograph",
+   "alt": "Bergen-Belsen"
+  },
+  {
+   "estrella": "Gueto de Varsovia",
+   "search": "Warsaw Ghetto Uprising 1943 Stroop Report",
+   "alt": "Gueto de Varsovia"
+  },
+  {
+   "estrella": "Invasión de Polonia (1 sep. 1939)",
+   "search": "Invasion of Poland 1939 photograph",
+   "alt": "Invasión de Polonia (1 sep. 1939)"
+  },
+  {
+   "estrella": "Pacto Mólotov-Ribbentrop: reparto de Polonia (23 ago. 1939)",
+   "search": "Molotov Ribbentrop Pact signing Stalin 1939",
+   "alt": "Pacto Mólotov-Ribbentrop: reparto de Polonia (23 ago. 1939)"
+  },
+  {
+   "estrella": "Dinamarca y Noruega (abril de 1940)",
+   "search": "German invasion of Norway 1940 photograph",
+   "alt": "Dinamarca y Noruega (abril de 1940)"
+  },
+  {
+   "estrella": "Ofensiva en el Oeste (mayo-junio de 1940)",
+   "search": "Battle of France 1940 photograph",
+   "alt": "Ofensiva en el Oeste (mayo-junio de 1940)"
+  },
+  {
+   "estrella": "Afrika Korps (1941)",
+   "search": "Afrika Korps Rommel 1941 photograph",
+   "alt": "Afrika Korps (1941)"
+  },
+  {
+   "estrella": "Operación Torch (nov. 1942)",
+   "search": "Operation Torch 1942 landing photograph",
+   "alt": "Operación Torch (nov. 1942)"
+  },
+  {
+   "estrella": "Hong Kong (dic. 1941)",
+   "search": "Battle of Hong Kong 1941 photograph",
+   "alt": "Hong Kong (dic. 1941)"
+  },
+  {
+   "estrella": "Caída de Singapur (feb. 1942)",
+   "search": "Surrender of Singapore 1942 Percival photograph",
+   "alt": "Caída de Singapur (feb. 1942)"
+  },
+  {
+   "estrella": "Mar del Coral (mayo 1942)",
+   "search": "Battle of the Coral Sea 1942 Lexington photograph",
+   "alt": "Mar del Coral (mayo 1942)"
+  },
+  {
+   "estrella": "Matanza de Nankín (1937)",
+   "search": "Nanjing Massacre 1937 photograph",
+   "alt": "Matanza de Nankín (1937)"
+  },
+  {
+   "estrella": "Ataque soviético (ago. 1945)",
+   "search": "Soviet invasion of Manchuria 1945",
+   "alt": "Ataque soviético (ago. 1945)"
   }
  ]
 }
