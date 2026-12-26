@@ -1,0 +1,4 @@
+Toma de la Bastilla (14 jul. 1789) | ERROR RuntimeError('Commons no responde con datos')
+Constitución de 1791 | Konstytucja 3 Maja.jpg | Public domain
+París: caída del rey (1792) y ejecución (1793) | ERROR RuntimeError('Commons no responde con datos')
+Tolón: sitio de Napoleón (1793) | Napoleon à Toulon par Edouard Detaille.jpg | Public domain

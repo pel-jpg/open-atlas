@@ -1,0 +1,46 @@
+[
+ {
+  "estrella": "Maratón (490 a. C.)",
+  "src": "img/grecia/maraton-490-a-c.jpg",
+  "alt": "Maratón (490 a. C.)",
+  "cap": "reconstruction of the ancient painting \"the battle of Marathon\" by Polygnotus. Polygnotus of Thasos.",
+  "autor": "Polygnotus of Thasos",
+  "fecha": "1895date QS:P571,+1895-00-00T00:00:00Z/9",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_battle_of_Marathon_by_Polygnotos.jpg",
+  "archivo": "Reconstruction of the battle of Marathon by Polygnotos.jpg"
+ },
+ {
+  "estrella": "Termópilas (480 a. C.)",
+  "src": "img/grecia/termopilas-480-a-c.jpg",
+  "alt": "Termópilas (480 a. C.)",
+  "cap": ". Jacques-Louis David.",
+  "autor": "Jacques-Louis David",
+  "fecha": "1814date QS:P571,+1814-00-00T00:00:00Z/9",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Leonidas_at_Thermopylae_(detail)_-_WGA6096.jpg",
+  "archivo": "Jacques-Louis David - Leonidas at Thermopylae (detail) - WGA6096.jpg"
+ },
+ {
+  "estrella": "Salamina (480 a. C.)",
+  "src": "img/grecia/salamina-480-a-c.jpg",
+  "alt": "Salamina (480 a. C.)",
+  "cap": ". Photo by Szilas in München.",
+  "autor": "Photo by Szilas in München",
+  "fecha": "Taken on 6 November 2009",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kaulbach_-_The_Battle_of_Salamis_-_with_frame.jpg",
+  "archivo": "Kaulbach - The Battle of Salamis - with frame.jpg"
+ },
+ {
+  "estrella": "Queronea (338 a. C.)",
+  "src": "img/grecia/queronea-338-a-c.jpg",
+  "alt": "Queronea (338 a. C.)",
+  "cap": "Photograph of the Lion of Chaeronea . It was erected by the Thebans in memory of their dead after the battle of Chaeronea. Excavation of the. Unknown authorUnknown author.",
+  "autor": "Unknown authorUnknown author",
+  "fecha": "1914",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Lion_of_Chaeronea_1914.JPG",
+  "archivo": "Lion of Chaeronea 1914.JPG"
+ }
+]

@@ -1,0 +1,6 @@
+San Lorenzo | ERROR RuntimeError('Commons no responde con datos')
+La Venta | ERROR RuntimeError('Commons no responde con datos')
+Cuicuilco | Western side of the circular pyramid at Cuicuilco. (32961693441).jpg | CC BY-SA 2.0
+Paquimé (Casas Grandes) | Personal narrative of explorations and incidents in Texas, New Mexico, California, Sonora, and Chihuahua - connected with the United States and Mexican Boundary Commission, during the years 1850, '51, (14770710161).jpg | No restrictions
+Paquimé (Casas Grandes) | Personal narrative of explorations and incidents in Texas, New Mexico, California, Sonora, and Chihuahua - connected with the United States and Mexican Boundary Commission, during the years 1850, '51, (14773573782).jpg | No restrictions
+Fundación de Tenochtitlan (1325) | CodexMendoza01.jpg | Public domain

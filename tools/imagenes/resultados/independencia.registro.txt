@@ -1,0 +1,4 @@
+Grito de Dolores (16 de septiembre de 1810) | ERROR RuntimeError('Commons no responde con datos')
+Constitución de Apatzingán (1814) | Const apatzingan.jpg | Public domain
+Plan de Iguala (24 febrero 1821) | ERROR RuntimeError('Commons no responde con datos')
+Entrada del Ejército Trigarante (27 sept. 1821) | Entrada del Trigarante.JPG | CC BY-SA 4.0
