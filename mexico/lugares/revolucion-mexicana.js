@@ -32,6 +32,7 @@ window.LUGARES={
 "t": "Ciudad fronteriza, frente a El Paso. Fue tomada por los maderistas en mayo de 1911, después de una batalla en la que participaron Orozco y Villa. Allí se firmaron los tratados que pusieron fin al gobierno de Díaz."
 },
 "Toma de Ciudad Juárez (1911)": {
+"img": {"src": "img/revolucion-mexicana/toma-de-ciudad-juarez-1911.jpg", "alt": "Toma de Ciudad Juárez (1911)", "cap": "Toma de Ciudad Juárez. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Toma_de_Juarez.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Orozco y Villa atacaron Ciudad Juárez, sin que Madero lo hubiera ordenado, y la tomaron entre el 8 y el 10 de mayo de 1911, lo que obligó a Madero a negociar. La victoria llevó a la renuncia de Díaz, que salió al exilio en mayo."
 },
@@ -52,6 +53,7 @@ window.LUGARES={
 "t": "Importante nudo ferroviario en la Comarca Lagunera. Villa la tomó en abril de 1914. Era la clave para avanzar hacia el centro."
 },
 "Decena Trágica (febrero de 1913)": {
+"img": {"src": "img/revolucion-mexicana/decena-tragica-febrero-de-1913.jpg", "alt": "Decena Trágica (febrero de 1913)", "cap": "Decena Trágica. Osuna.", "url": "https://commons.wikimedia.org/wiki/File:Decena_tr%C3%A1gica.JPG", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Del 9 al 19 de febrero de 1913, combates en la Ciudad de México entre los rebeldes de Félix Díaz y Manuel Mondragón y las tropas leales de Madero, dirigidas por Huerta. Huerta pactó con los rebeldes en la embajada de Estados Unidos (Pacto de la Embajada) y arrestó a Madero."
 },
@@ -105,6 +107,7 @@ window.LUGARES={
 "t": "Puerto ocupado por marinos de Estados Unidos del 21 de abril al 23 de noviembre de 1914, tras un incidente en Tampico. Carranza fijó allí su gobierno entre 1914 y 1915, y desde allí promulgó leyes agrarias y laborales."
 },
 "Ocupación estadounidense de Veracruz (1914)": {
+"img": {"src": "img/revolucion-mexicana/ocupacion-estadounidense-de-veracruz-191.jpg", "alt": "Ocupación estadounidense de Veracruz (1914)", "cap": "Ocupación estadounidense de Veracruz. Hadsell taken during the U.S. occupation of Veracruz, 1914.", "url": "https://commons.wikimedia.org/wiki/File:1914_Occupation_of_Veracruz.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El presidente Woodrow Wilson ordenó ocupar el puerto para impedir la llegada de un barco con armas para Huerta. Murieron más de cien mexicanos y 19 estadounidenses. Carranza protestó, pues consideró que era una intervención en su soberanía."
 },

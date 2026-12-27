@@ -57,6 +57,7 @@ window.LUGARES={
 "t": "Ciudad sagrada de Osiris, dios de la muerte y la resurrección, a la que acudían peregrinos. Allí se enterró a los primeros reyes de Egipto, hacia 3100 a. C. Seti I construyó un templo con la Lista de Abidos, un relieve con los nombres de 76 faraones anteriores. Su hijo Ramsés II hizo otro templo, y se creía que allí estaba la cabeza de Osiris."
 },
 "Abu Simbel": {
+"img": {"src": "img/egipto/abu-simbel.jpg", "alt": "Abu Simbel", "cap": "Abu Simbel. Diego Delso.", "url": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_26-28_HDR.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Dos templos excavados en roca, en Nubia, que Ramsés II construyó hacia 1264-1244 a. C. El grande tiene cuatro colosos de 20 metros, y está orientado para que el sol ilumine la cámara interior dos días al año. Ante el riesgo de quedar bajo el agua de la presa de Asuán, la UNESCO los trasladó, cortados en bloques, entre 1964 y 1968."
 },
@@ -83,6 +84,7 @@ window.LUGARES={
 "t": "Keops, segundo rey de la dinastía IV, hizo construir la Gran Pirámide con unos 2,3 millones de bloques de piedra, entre ellos algunos de granito traído de Asuán. Fue la construcción más alta del mundo durante casi cuatro mil años. Los obreros, que eran campesinos y artesanos, no esclavos, vivían en un poblado cerca. Cada lado de su base mide unos 230 metros."
 },
 "Mentuhotep II reunifica Egipto (c. 2050 a. C.)": {
+"img": {"src": "img/egipto/mentuhotep-ii-reunifica-egipto-c-2050-a-.jpg", "alt": "Mentuhotep II reunifica Egipto (c. 2050 a. C.)", "cap": "Mentuhotep II reunifica Egipto. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Nebhepetre_Mentuhotep_II_in_the_Jubilee_Garment_MET_DP302395.jpg", "lic": "CC0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras la caída del Reino Antiguo, Egipto se dividió en nomos con jefes locales. Los príncipes de Heracleópolis, en el norte, y de Tebas, en el sur, se enfrentaron. Mentuhotep II, de Tebas, conquistó el norte hacia 2050 a. C. y reunificó el país. Construyó su templo funerario en Deir el-Bahari. Se le considera el fundador del Reino Medio, época de gran literatura."
 },

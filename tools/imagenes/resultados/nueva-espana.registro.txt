@@ -1,3 +1,5 @@
 Tlaxcala | Malinche Tlaxcala.jpg | Public domain
 Cholula | Matanza de Cholula - Lienzo de Tlaxcala.jpg | Public domain
 Noche Triste (1520) | The Sad Night (Noche Triste) (Conquest of Mexico) Painting.jpg | Public domain
+Primera misión de California (1697) | ERROR RuntimeError('Commons no responde con datos')
+Misiones de California (desde 1769) | Fray Junipero Serra.jpg | CC BY-SA 2.0

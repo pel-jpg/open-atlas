@@ -66,6 +66,7 @@ window.LUGARES={
 "t": "Durante la Segunda Guerra Samnita, un ejército consular fue atraído a un desfiladero cerca de Caudio y quedó atrapado sin lucha. Los samnitas lo dejaron marchar tras obligar a los soldados a pasar bajo el yugo, un gesto de humillación, y a firmar un tratado. El Senado lo rechazó, entregó a los jefes y reanudó la guerra, que terminó con la victoria romana."
 },
 "Pirro es vencido en Benevento (275 a. C.)": {
+"img": {"src": "img/roma-republica/pirro-es-vencido-en-benevento-275-a-c.jpg", "alt": "Pirro es vencido en Benevento (275 a. C.)", "cap": "Pirro es vencido en Benevento. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Panic_of_the_elephants_during_the_battle_of_Beneventum_(1854_engraving).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El rey de Epiro había vencido a los romanos en Heraclea y Ascoli con tantas pérdidas que se habla de «victoria pírrica». Después luchó en Sicilia contra los cartagineses sin éxito. En Benevento, el cónsul Curio Dentato le infligió una derrota, y Pirro regresó a Grecia. Tarento cayó en 272 y Roma controló el sur de Italia."
 },
@@ -78,6 +79,7 @@ window.LUGARES={
 "t": "Aníbal asedió Sagunto durante unos ocho meses, y la ciudad resistió hasta casi el final. Cuando cayó, sus habitantes quemaron sus bienes y muchos se suicidaron. Roma envió embajadores a Cartago para exigir la entrega de Aníbal y, ante la negativa, declaró la guerra. Aníbal ya estaba preparando su marcha a Italia por los Alpes."
 },
 "Cannas (216 a. C.)": {
+"img": {"src": "img/roma-republica/cannas-216-a-c.jpg", "alt": "Cannas (216 a. C.)", "cap": "Cannas. John Trumbull.", "url": "https://commons.wikimedia.org/wiki/File:John_Trumbull_-_The_Death_of_Paulus_Aemilius_at_the_Battle_of_Cannae_-_1832.100_-_Yale_University_Art_Gallery.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los romanos reunieron cerca de 80.000 hombres. Aníbal dispuso su centro adelantado y débil, que fue retrocediendo mientras la caballería cartaginesa atacaba por los flancos y la retaguardia. Los romanos quedaron rodeados y murieron decenas de miles. Varios aliados de Roma en el sur de Italia, como Capua, se pasaron a Aníbal, pero Roma no negoció y siguió resistiendo."
 },
@@ -86,6 +88,7 @@ window.LUGARES={
 "t": "Aníbal ocultó a su ejército en las colinas que bordean el lago, entre la niebla de la mañana. Cuando la columna romana del cónsul Flaminio avanzaba en fila por la orilla, la atacó por todos lados y la empujó al agua. Murieron unos 15.000 romanos, entre ellos el cónsul. Aníbal liberó a los prisioneros aliados para ganarse su apoyo."
 },
 "Zama (202 a. C.)": {
+"img": {"src": "img/roma-republica/zama-202-a-c.jpg", "alt": "Zama (202 a. C.)", "cap": "Zama. Cort, Cornelis, 1533?-1578.", "url": "https://commons.wikimedia.org/wiki/File:The_battle_of_Zama_LCCN2012645609.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Escipión había llevado la guerra a África, donde sus aliados númidas, mandados por Masinisa, le dieron la caballería que no tenía. Aníbal desplegó sus elefantes, pero los romanos abrieron pasillos y los desviaron. La caballería romana volvió y atacó por detrás a la infantería cartaginesa. Cartago perdió su flota, sus posesiones fuera de África y pagó una fuerte indemnización."
 },

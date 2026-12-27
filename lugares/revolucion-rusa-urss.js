@@ -133,6 +133,7 @@ window.LUGARES={
 "t": "En marzo de 1918, el gobierno de Lenin se trasladó de Petrogrado a Moscú, por la cercanía del frente alemán y por la agitación de la ciudad. Se instaló en el Kremlin, antigua fortaleza de los zares. Moscú pasó a ser de nuevo capital, tras dos siglos de capitalidad de San Petersburgo, y se convirtió en el centro del poder soviético y luego de la URSS."
 },
 "Brest-Litovsk (marzo 1918)": {
+"img": {"src": "img/revolucion-rusa-urss/brest-litovsk-marzo-1918.jpg", "alt": "Brest-Litovsk (marzo 1918)", "cap": "Brest-Litovsk. United States War Department.", "url": "https://commons.wikimedia.org/wiki/File:At_the_Peace_Conference_in_Brest-Litovsk_(arrival_of_the_Russian_delegation).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Lenin consideraba que el ejército no podía seguir luchando y que la revolución mundial no llegaba. Tras la negativa a firmar y una nueva ofensiva alemana, el 3 de marzo de 1918 aceptó una paz muy dura. Rusia perdió Polonia, los países bálticos, Ucrania y Finlandia, con un tercio de su población. Algunos bolcheviques, como Bujarin, y los socialrevolucionarios de izquierda se opusieron."
 },
@@ -153,14 +154,17 @@ window.LUGARES={
 "t": "En octubre de 1919, el ejército blanco del noroeste, con apoyo británico y desde Estonia, avanzó hasta unos 15 km de Petrogrado. Lenin dudó, pero Trotski organizó la defensa casa por casa, y movilizó a obreros y reservas. Los blancos, sin recibir los refuerzos esperados, tuvieron que retroceder y se refugiaron en Estonia, donde fueron desarmados."
 },
 "Denikin llega a Orel (oct. 1919)": {
+"img": {"src": "img/revolucion-rusa-urss/denikin-llega-a-orel-oct-1919.jpg", "alt": "Denikin llega a Orel (oct. 1919)", "cap": "Denikin llega a Orel. Photographe inconnu. Armée française ? French Army ?.", "url": "https://commons.wikimedia.org/wiki/File:Char_Renault_et_soldats_fran%C3%A7ais_a_Odessa_1918_1919.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El ejército voluntario de Denikin, desde el sur, avanzó con rapidez en el verano de 1919 por Ucrania y tomó Kursk y Orel, a unos 400 km de Moscú. Era el punto más cercano a Moscú de los blancos. Las líneas se alargaron demasiado, los campesinos ucranianos, con Majnó, hostigaron la retaguardia, y la contraofensiva roja los obligó a retirarse hacia Crimea."
 },
 "Guerra ruso-polaca (1920)": {
+"img": {"src": "img/revolucion-rusa-urss/guerra-ruso-polaca-1920.jpg", "alt": "Guerra ruso-polaca (1920)", "cap": "Guerra ruso-polaca. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Polish-soviet_war_1920_Aftermath_of_Battle_of_Warsaw.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Polonia de Piłsudski, aliada con los ucranianos de Petliura, ocupó Kiev en mayo de 1920. El Ejército Rojo contraatacó y llegó a las puertas de Varsovia, con la esperanza de llevar la revolución a Europa occidental. En agosto, el «Milagro del Vístula» permitió a los polacos derrotarlos. La paz de Riga, en 1921, dejó a Polonia territorios en Ucrania y Bielorrusia."
 },
 "Wrangel evacua Crimea (1920)": {
+"img": {"src": "img/revolucion-rusa-urss/wrangel-evacua-crimea-1920.jpg", "alt": "Wrangel evacua Crimea (1920)", "cap": "Wrangel evacua Crimea. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Crimea_evacuation_general_Wrangel_in_Sevastopol.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El barón Wrangel reorganizó los restos de los blancos en Crimea, pero en noviembre de 1920 el Ejército Rojo, tras acabar con los polacos, cruzó el istmo de Perekop. Entre el 14 y el 16 de noviembre, unos 150.000 militares y civiles salieron en barcos desde Sebastopol y otros puertos hacia Estambul. Terminó la guerra civil en el oeste y empezó la emigración blanca."
 },
@@ -178,10 +182,12 @@ window.LUGARES={
 "t": "El 30 de diciembre de 1922, el Congreso de los Sóviets aprobó el tratado por el que Rusia, Ucrania, Bielorrusia y Transcaucasia formaban la Unión de Repúblicas Socialistas Soviéticas. Lenin, que defendía un estado federal y respeto a las nacionalidades, discutió con Stalin, partidario de la autonomía subordinada a Rusia. En la práctica, el Partido Comunista centralizó el poder. Pronto se añadieron otras repúblicas."
 },
 "Magnitogorsk": {
+"img": {"src": "img/revolucion-rusa-urss/magnitogorsk.jpg", "alt": "Magnitogorsk", "cap": "Magnitogorsk. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Magnitogorsk_steel_production_facility_1930s.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Se fundó en 1929 en los Urales, al pie de una montaña de mineral de hierro, para un enorme complejo siderúrgico, modelo del primer Plan Quinquenal. Miles de obreros, campesinos y prisioneros vivían en barracones y tiendas con temperaturas muy bajas. Sus altos hornos, diseñados con ayuda de ingenieros estadounidenses, fueron decisivos en la Segunda Guerra Mundial para producir blindados."
 },
 "Presa del Dniéper (1932)": {
+"img": {"src": "img/revolucion-rusa-urss/presa-del-dnieper-1932.jpg", "alt": "Presa del Dniéper (1932)", "cap": "Presa del Dniéper. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:DneproGES_1947.JPG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La central hidroeléctrica de Dniprogues, cerca de Zaporiyia, fue inaugurada en 1932 y era una de las mayores del mundo. Se construyó con ingenieros e inversión estadounidenses, y simbolizaba la fórmula de Lenin: «el comunismo es el poder de los sóviets más la electrificación». Los alemanes la volaron en 1941 durante su retirada y se reconstruyó después de la guerra."
 },
@@ -190,10 +196,12 @@ window.LUGARES={
 "t": "La colectivización de la tierra y las cuotas de grano muy altas, con requisas violentas, provocaron una hambruna en Ucrania, el sur de Rusia y Kazajistán. Murieron entre 5 y 8 millones de personas, de ellos unos 3,5 millones en Ucrania, donde se conoce como Holodomor. Las fronteras de Ucrania se cerraron y el régimen negó la crisis. Varios países la reconocen como genocidio."
 },
 "Gulag: Vorkutá": {
+"img": {"src": "img/revolucion-rusa-urss/gulag-vorkuta.jpg", "alt": "Gulag: Vorkutá", "cap": "Gulag: Vorkutá. Russian State Archive, Moscow, Moscow (Російський Державний архів, Мос.", "url": "https://commons.wikimedia.org/wiki/File:Vorkuta.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Vorkutá, fundada en 1932 sobre un yacimiento de carbón, más allá del Círculo Polar, fue uno de los mayores campos del Gulag. Los presos, entre ellos muchos presos políticos, trabajaban en las minas con temperaturas de -40 °C. Pasaron por el complejo cientos de miles de personas. Hubo una huelga y revuelta de presos en 1953, tras la muerte de Stalin. Muchos se quedaron a vivir en la ciudad."
 },
 "Canal Mar Blanco–Báltico": {
+"img": {"src": "img/revolucion-rusa-urss/canal-mar-blancobaltico.jpg", "alt": "Canal Mar Blanco–Báltico", "cap": "Canal Mar Blanco–Báltico. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:19320700-firin_construction_site_5th_lock_white_sea_balic_canal.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Es un canal de 227 km entre el mar Blanco y el lago Onega, construido en 20 meses entre 1931 y 1933 por unos 100.000 presos del Gulag, con herramientas manuales. Murieron decenas de miles. Fue el primer gran proyecto del Gulag, y la propaganda lo presentó como un éxito de «reeducación». Era demasiado poco profundo para los barcos grandes y fue poco útil."
 },
@@ -202,6 +210,7 @@ window.LUGARES={
 "t": "El Turkestán-Siberia unió Semirechie y Taskent con el Transiberiano en Novosibirsk, con 1.442 km. Se terminó en 1930, antes de lo previsto, con trabajo de miles de campesinos, y fue celebrado por la propaganda, como en la película de Viktor Turin. Permitió llevar algodón de Asia Central a las fábricas rusas y trigo a Asia Central, donde se redujo el cultivo de cereal."
 },
 "Pacto Mólotov-Ribbentrop (1939)": {
+"img": {"src": "img/revolucion-rusa-urss/pacto-molotov-ribbentrop-1939.jpg", "alt": "Pacto Mólotov-Ribbentrop (1939)", "cap": "Pacto Mólotov-Ribbentrop. Template:Helmut Laux.", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H27337,_Moskau,_Stalin_und_Ribbentrop_im_Kreml.jpg", "lic": "CC BY-SA 3.0 de · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 23 de agosto de 1939, los ministros de Exteriores de la URSS y de Alemania firmaron en Moscú un pacto de no agresión. Un protocolo secreto repartía Europa oriental: Alemania ocuparía el oeste de Polonia, y la URSS el este, Letonia, Estonia, Finlandia y Besarabia, y luego Lituania. Permitió a Hitler invadir Polonia sin riesgo de guerra en dos frentes. Duró hasta junio de 1941."
 },
@@ -210,10 +219,12 @@ window.LUGARES={
 "t": "El 22 de junio de 1941, tres millones de soldados alemanes y aliados atacaron la URSS en un frente de 3.000 km, en tres grupos de ejércitos: Norte (Leningrado), Centro (Moscú) y Sur (Ucrania). Stalin no había creído los avisos. La Luftwaffe destruyó muchos aviones soviéticos en tierra. Los alemanes llegaron a las afueras de Moscú en diciembre, pero la resistencia y el invierno los detuvieron."
 },
 "Guerra de Invierno (1939–40)": {
+"img": {"src": "img/revolucion-rusa-urss/guerra-de-invierno-193940.jpg", "alt": "Guerra de Invierno (1939–40)", "cap": "Guerra de Invierno. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:A_Finnish_Maxim_M-32_machine_gun_nest_during_the_Winter_War.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras rechazar Finlandia un intercambio de territorios, la URSS la atacó el 30 de noviembre de 1939. Los finlandeses, pocos pero bien adaptados a la nieve y a los bosques, con tácticas como el esquí y los cócteles molotov, frenaron el avance con la línea Mannerheim. La URSS tuvo más de 120.000 muertos. En marzo de 1940, Finlandia cedió Carelia y mantuvo su independencia."
 },
 "Sitio de Leningrado (1941–44)": {
+"img": {"src": "img/revolucion-rusa-urss/sitio-de-leningrado-194144.jpg", "alt": "Sitio de Leningrado (1941–44)", "cap": "Sitio de Leningrado. Главархив Москвы.", "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Leningrad_by_mos.ru_04.jpg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Desde septiembre de 1941 el ejército alemán y el finlandés cercaron la ciudad. Durante 872 días, el único contacto fue por el lago Ladoga, la «Carretera de la Vida». El primer invierno hubo 100-125 gramos de pan al día y se llegó a comer cuero y cola. Murieron entre 600.000 y un millón de civiles, la mayoría de hambre. La ciudad se liberó en enero de 1944."
 },
@@ -226,14 +237,17 @@ window.LUGARES={
 "t": "En julio de 1943, Alemania lanzó la operación Ciudadela contra un saliente soviético en Kursk, con unos 2.700 carros. Los soviéticos, avisados, habían preparado seis cinturones de defensa con minas y artillería. La batalla de carros de Projórovka, el 12 de julio, es considerada la mayor de la historia. Los alemanes fracasaron y, desde entonces, el Ejército Rojo mantuvo la iniciativa hasta Berlín."
 },
 "Berlín (mayo 1945)": {
+"img": {"src": "img/revolucion-rusa-urss/berlin-mayo-1945.jpg", "alt": "Berlín (mayo 1945)", "cap": "Berlín. No 5 Army Film & Photographic Unit, Hewitt (Sgt).", "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Reichstag_in_Berlin,_3_June_1945._BU8573.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Desde abril de 1945, más de 2,5 millones de soldados soviéticos, a las órdenes de Zhúkov y Kónev, atacaron Berlín, defendida por viejos, jóvenes y restos del ejército. Hubo unos 80.000 soviéticos muertos. Hitler se suicidó el 30 de abril, y el 2 de mayo la guarnición se rindió. La bandera roja se izó en el Reichstag. Alemania firmó su capitulación en la noche del 8 al 9 de mayo."
 },
 "Yalta (feb. 1945)": {
+"img": {"src": "img/revolucion-rusa-urss/yalta-feb-1945.jpg", "alt": "Yalta (feb. 1945)", "cap": "Yalta. Photograph from the Army Signal Corps Collection in the U.S. National.", "url": "https://commons.wikimedia.org/wiki/File:Yalta_summit_1945_with_Churchill,_Roosevelt,_Stalin.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Del 4 al 11 de febrero de 1945, Stalin, Roosevelt y Churchill se reunieron en el palacio de Livadia, en Crimea. Acordaron la división de Alemania en zonas de ocupación, la entrada de la URSS en la guerra contra Japón y la creación de la ONU. Se prometieron elecciones libres en Europa oriental, pero en la práctica la presencia del Ejército Rojo permitió a Stalin imponer gobiernos comunistas."
 },
 "Berlín: bloqueo (1948) y Muro (1961)": {
+"img": {"src": "img/revolucion-rusa-urss/berlin-bloqueo-1948-y-muro-1961.jpg", "alt": "Berlín: bloqueo (1948) y Muro (1961)", "cap": "Berlín: bloqueo y Muro. Peter Heinz Junge.", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg", "lic": "CC BY-SA 3.0 de · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En 1948, tras crear los aliados occidentales una moneda común en sus zonas, Stalin cortó las comunicaciones terrestres con Berlín Oeste. Los occidentales lo abastecieron con un puente aéreo durante 11 meses. En agosto de 1961, la RDA, para detener la emigración masiva de sus ciudadanos, levantó un muro de 155 km. Hasta 1989 murieron al menos 140 personas intentando cruzarlo."
 },
@@ -242,10 +256,12 @@ window.LUGARES={
 "t": "Tras la desestalinización, estudiantes húngaros salieron a la calle el 23 de octubre de 1956 para pedir libertad. Imre Nagy formó gobierno, anunció elecciones libres y la salida del Pacto de Varsovia. El 4 de noviembre, 1.000 tanques soviéticos entraron en Budapest. Murieron unos 2.500 húngaros y 700 soviéticos, y unos 200.000 huyeron. Nagy fue ejecutado en 1958 y Occidente no intervino."
 },
 "Praga (1968)": {
+"img": {"src": "img/revolucion-rusa-urss/praga-1968.jpg", "alt": "Praga (1968)", "cap": "Praga. Published via Swiss embassy in Prague. No artist listed on archive web.", "url": "https://commons.wikimedia.org/wiki/File:Soviet_tanks_-_Hradcany_Square_Prague_-_via_Swiss_embassy_1968-08-21.png", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En la Primavera de Praga, Alexander Dubček propuso un «socialismo con rostro humano», con libertad de prensa y reformas. En la noche del 20 al 21 de agosto de 1968, 500.000 soldados del Pacto de Varsovia, sin Rumanía, invadieron Checoslovaquia. Dubček fue llevado a Moscú y luego sustituido. Leonid Brézhnev justificó la intervención con la doctrina de la «soberanía limitada»."
 },
 "Baikonur: Sputnik (1957) y Gagarin (1961)": {
+"img": {"src": "img/revolucion-rusa-urss/baikonur-sputnik-1957-y-gagarin-1961.jpg", "alt": "Baikonur: Sputnik (1957) y Gagarin (1961)", "cap": "Baikonur: Sputnik y Gagarin. Минобороны РФ / РИА Новости.", "url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD_%D0%BF%D0%B5%D1%80%D0%B5%D0%B4_%D0%BF%D0%BE%D0%BB%D1%91%D1%82%D0%BE%D0%BC.jpg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El cosmódromo de Baikonur, en las estepas de Kazajistán, es el más antiguo del mundo. El 4 de octubre de 1957 lanzó el Sputnik 1, el primer satélite artificial, y causó conmoción en Estados Unidos. El 12 de abril de 1961 despegó el Vostok 1, con Yuri Gagarin, el primer hombre en el espacio, que dio una vuelta a la Tierra en 108 minutos. Se ha mantenido en funcionamiento hasta hoy."
 },
@@ -258,6 +274,7 @@ window.LUGARES={
 "t": "En agosto de 1980 una huelga en los astilleros Lenin de Gdansk, dirigida por Lech Wałęsa, forzó al gobierno a reconocer un sindicato libre, el primero del bloque soviético. Llegó a tener unos diez millones de afiliados y contó con el apoyo del papa Juan Pablo II, polaco. En diciembre de 1981, Jaruzelski impuso la ley marcial y lo ilegalizó. En 1989 negoció elecciones parcialmente libres, que ganó."
 },
 "Chernóbil (1986)": {
+"img": {"src": "img/revolucion-rusa-urss/chernobil-1986.jpg", "alt": "Chernóbil (1986)", "cap": "Chernóbil. IAEA Imagebank.", "url": "https://commons.wikimedia.org/wiki/File:IAEA_02790015_(5613115146).jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 26 de abril de 1986, en una prueba de seguridad, el reactor 4 de la central, cerca de Prípiat, explotó. Se liberó una nube radiactiva que alcanzó gran parte de Europa. Murieron decenas de trabajadores y bomberos en las primeras semanas, y se evacuó a unas 350.000 personas. El régimen tardó días en informar. Gorbachov lo consideró una de las causas de la crisis de la URSS y de la glasnost."
 },
@@ -270,6 +287,7 @@ window.LUGARES={
 "t": "El 23 de agosto de 1989, 50 años después del pacto Mólotov-Ribbentrop, unos dos millones de personas se dieron la mano formando una cadena de 675 km entre Tallin, Riga y Vilnius. Lituania declaró su independencia en marzo de 1990. En enero de 1991, las tropas soviéticas atacaron la torre de televisión de Vilnius y murieron 14 civiles. Los países bálticos fueron reconocidos en septiembre de 1991."
 },
 "Golpe de agosto (1991)": {
+"img": {"src": "img/revolucion-rusa-urss/golpe-de-agosto-1991.jpg", "alt": "Golpe de agosto (1991)", "cap": "Golpe de agosto. Ole Husby from Melhus, Norway.", "url": "https://commons.wikimedia.org/wiki/File:Yeltsin%27s_tanks_(8000380340).jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 19 de agosto de 1991, ocho dirigentes comunistas, entre ellos el vicepresidente Yanáyev y el jefe del KGB, detuvieron a Gorbachov en su casa de Crimea para impedir que firmara un nuevo tratado de la Unión. Boris Yeltsin, presidente de Rusia, se subió a un tanque ante la Casa Blanca de Moscú y llamó a la resistencia. El golpe fracasó en tres días, y el poder de Gorbachov quedó muy debilitado."
 },

@@ -48,6 +48,7 @@ window.LUGARES={
 "t": "El general Gonzalo Queipo de Llano llegó a Sevilla y, con muy pocas tropas y mucha audacia, tomó la capitanía general el 18 de julio. Detuvo a los jefes que se oponían y dominó la ciudad con apoyo de la Guardia Civil, pese a la resistencia en barrios obreros. Desde Radio Sevilla emitió charlas diarias. Con Sevilla, los sublevados tuvieron un puerto y un aeródromo para recibir el Ejército de África."
 },
 "Badajoz (ag. 1936)": {
+"img": {"src": "img/guerra-civil-espanola/badajoz-ag-1936.jpg", "alt": "Badajoz (ag. 1936)", "cap": "Badajoz. unknown, might have been one of French Pathe cameramen, most likely Re.", "url": "https://commons.wikimedia.org/wiki/File:Badajoz_bull-ring,_1936.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La columna del teniente coronel Yagüe, formada por legionarios y regulares, avanzó desde Sevilla hacia Extremadura. Tomó Badajoz el 14 de agosto tras un asalto a las murallas. Se produjeron fusilamientos masivos de prisioneros y civiles en la plaza de toros, con cifras muy discutidas, de varios cientos a miles de víctimas. Con la toma de Badajoz, las zonas sublevadas del norte y del sur quedaron conectadas."
 },
@@ -72,6 +73,7 @@ window.LUGARES={
 "t": "El presidente del Gobierno, Francisco Largo Caballero, decidió el 6 de noviembre salir de Madrid, ante el avance franquista. Fue una medida criticada porque dejó la defensa a la Junta de Madrid. Valencia fue sede del Gobierno hasta octubre de 1937, cuando pasó a Barcelona. Allí se celebró en 1937 el Congreso Internacional de Escritores en Defensa de la Cultura."
 },
 "Guernica (26 abr. 1937)": {
+"img": {"src": "img/guerra-civil-espanola/guernica-26-abr-1937.jpg", "alt": "Guernica (26 abr. 1937)", "cap": "Guernica. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H25224,_Guernica,_Ruinen.jpg", "lic": "CC BY-SA 3.0 de · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En un día de mercado, aviones alemanes de la Legión Cóndor e italianos bombardearon durante horas la villa vasca, símbolo para los nacionalistas. El número de víctimas es discutido, entre unos 150 y unos 300 según estudios recientes. Los sublevados negaron los hechos y culparon a los republicanos. Picasso pintó su obra para el pabellón español de la Exposición de París de 1937."
 },
@@ -101,10 +103,12 @@ window.LUGARES={
 "t": "El Ejército Popular, mandado por Miaja y Modesto, atacó al oeste de Madrid para obligar a Franco a desviar tropas del norte. Tomó Brunete y otros pueblos, pero no pudo seguir avanzando. En pleno verano, con mucho calor y falta de agua, perdió miles de hombres. Franco recuperó el terreno tras desplazar refuerzos."
 },
 "Belchite (ag.-sep. 1937)": {
+"img": {"src": "img/guerra-civil-espanola/belchite-ag-sep-1937.jpg", "alt": "Belchite (ag.-sep. 1937)", "cap": "Belchite. Angel Fandos.", "url": "https://commons.wikimedia.org/wiki/File:Belchite,_pueblo_viejo_-_panoramio.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En el frente de Aragón, la ofensiva republicana pretendía tomar Zaragoza. El pueblo de Belchite, defendido por unos 7.000 hombres, fue cercado y tomado tras semanas de combates casa por casa. Los franquistas lo recuperaron en marzo de 1938. Franco decidió no reconstruirlo y levantó un pueblo nuevo al lado. Las ruinas del antiguo pueblo se conservan hoy como memoria de la guerra."
 },
 "Teruel (dic. 1937)": {
+"img": {"src": "img/guerra-civil-espanola/teruel-dic-1937.jpg", "alt": "Teruel (dic. 1937)", "cap": "Teruel. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Republican_Soldiers_in_the_Battle_of_Teruel_-_Google_Art_Project.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En diciembre de 1937, con temperaturas bajo cero, el Ejército Popular atacó Teruel y la rodeó. Las fuerzas franquistas se rindieron en el centro de la ciudad a principios de enero. Fue la única capital de provincia que la República conquistó. El frío causó muchos casos de congelación. Franco tenía previsto atacar Madrid, pero tuvo que desviar tropas hacia Aragón."
 },

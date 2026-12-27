@@ -97,6 +97,7 @@ window.LUGARES={
 "t": "Alejandro cruzó el Helesponto con unos 40.000 hombres. Los sátrapas persas, aconsejados por el griego Memnón de Rodas, lo esperaron en la orilla del río Gránico. Alejandro atacó de frente a caballo, estuvo a punto de morir golpeado en el casco y fue salvado por Clito. Venció y envió trofeos a Atenas. La victoria dio acceso a las ciudades griegas de Asia Menor."
 },
 "Issos (333)": {
+"img": {"src": "img/alejandro-helenismo/issos-333.jpg", "alt": "Issos (333)", "cap": "Issos. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Darius_III_and_Oxyathres_in_Battle_of_Issus_Mosaic.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Darío III reunió a su ejército y, tras cortar las comunicaciones de Alejandro, lo atacó en una llanura estrecha entre el mar y las montañas, donde su superioridad numérica no servía. Alejandro cargó contra el centro, donde estaba el rey. Darío huyó dejando su carro, su arco y a su familia. Alejandro trató con respeto a su madre, a su mujer y a sus hijas."
 },
@@ -115,6 +116,7 @@ window.LUGARES={
 "t": "Alejandro entró en Persépolis, donde se guardaba un enorme tesoro. Tras un banquete, y según algunos antiguos por instigación de la cortesana Táis, él mismo prendió fuego al palacio de Jerjes. Se dice que fue una venganza por la destrucción de los templos de Atenas. Otros piensan que fue una decisión política para mostrar que el imperio persa había acabado."
 },
 "Hidaspes (326)": {
+"img": {"src": "img/alejandro-helenismo/hidaspes-326.jpg", "alt": "Hidaspes (326)", "cap": "Hidaspes. Francesco Fontebasso.", "url": "https://commons.wikimedia.org/wiki/File:Alexander_the_Great_(356-23_BC)_and_Porus_(oil_on_canvas).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Alejandro cruzó el río Hidaspes de noche y con tormenta, lejos del campamento de Poro. El rey indio tenía unos 200 elefantes y se defendió con gran valor. Alejandro lo derrotó y, admirado, le devolvió su reino. Poco después, en el río Hifasis, sus soldados, cansados tras ocho años de campaña, se negaron a continuar. Regresó por el valle del Indo y el desierto de Gedrosia."
 },

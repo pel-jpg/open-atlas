@@ -54,14 +54,17 @@ window.LUGARES={
 "t": "La guerra surgió cuando Dinamarca intentó incorporar el ducado de Schleswig. Prusia y Austria intervinieron en nombre de la Confederación. Las trincheras danesas de Dybbøl, que protegían el paso a la isla de Als, fueron bombardeadas con artillería rayada prusiana y asaltadas el 18 de abril. Por la paz de octubre, Dinamarca perdió Schleswig, Holstein y Lauenburgo, que Prusia y Austria administraron conjuntamente."
 },
 "Sadowa / Königgrätz (3 jul. 1866)": {
+"img": {"src": "img/unificacion-alemania/sadowa-koniggratz-3-jul-1866.jpg", "alt": "Sadowa / Königgrätz (3 jul. 1866)", "cap": "Sadowa / Königgrätz. Georg Bleibtreu.", "url": "https://commons.wikimedia.org/wiki/File:Georg_Bleibtreu_-_Die_Schlacht_von_K%C3%B6niggr%C3%A4tz_am_3._Juli_1866.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Cerca de 440.000 soldados participaron en la mayor batalla europea hasta entonces. Los prusianos, con fusil de aguja que se cargaba por la culata, avanzaron por tres ejércitos y llegaron a tiempo para envolver a los austríacos y sajones. La guerra duró siete semanas. Austria tuvo que aceptar su exclusión de Alemania y mantuvo su integridad territorial, por decisión de Bismarck."
 },
 "Langensalza (jun. 1866)": {
+"img": {"src": "img/unificacion-alemania/langensalza-jun-1866.jpg", "alt": "Langensalza (jun. 1866)", "cap": "Langensalza. Georg von Boddien (+1928).", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Langensalza.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Hannover, aliado de Austria, quiso unirse a las tropas del sur. El ejército hannoveriano venció a una división prusiana en Langensalza el 27 de junio, pero estaba rodeado por fuerzas mayores. Dos días después capituló. El rey Jorge V perdió su trono y Hannover fue anexionado por Prusia, que unió así sus territorios del oeste con los del este."
 },
 "Sedán (1 sep. 1870)": {
+"img": {"src": "img/unificacion-alemania/sedan-1-sep-1870.jpg", "alt": "Sedán (1 sep. 1870)", "cap": "Sedán. Thomas Jones Barker.", "url": "https://commons.wikimedia.org/wiki/File:Thomas_Jones_Barker,_Riderless_Horse_After_the_Battle_of_Sedan.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El ejército francés de Mac-Mahon, con el emperador Napoleón III, quedó encerrado en la ciudad fortificada de Sedán, rodeado por tropas alemanas con artillería Krupp. Hubo unos 17.000 muertos o heridos franceses y unos 100.000 prisioneros. Napoleón III se rindió al rey Guillermo. Dos días después, en París, se proclamó la República, y la guerra continuó."
 },
@@ -70,6 +73,7 @@ window.LUGARES={
 "t": "El 6 de agosto, el príncipe heredero Federico Guillermo atacó al ejército francés de Mac-Mahon en la región de Fröschwiller, cerca de Wörth. Los alemanes, más numerosos, hicieron retroceder a los franceses tras un combate de gran intensidad, con el apoyo de la artillería. Alsacia quedó abierta a la invasión alemana. Casi al mismo tiempo fue derrotado otro cuerpo francés en Spicheren."
 },
 "Gravelotte y sitio de Metz": {
+"img": {"src": "img/unificacion-alemania/gravelotte-y-sitio-de-metz.jpg", "alt": "Gravelotte y sitio de Metz", "cap": "Gravelotte y sitio de Metz. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Sisters_of_Mercy_at_the_Battle_of_Gravelotte.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 18 de agosto, el ejército alemán atacó a Bazaine en Gravelotte y Saint-Privat. Aunque los alemanes sufrieron muchas bajas, Bazaine se retiró a Metz, donde quedó cercado con unos 170.000 hombres. Esto impidió que se uniese al ejército de Mac-Mahon. Metz capituló el 27 de octubre, sin haber hecho una salida decisiva, y sus soldados fueron enviados prisioneros a Alemania."
 },

@@ -16,6 +16,7 @@ window.LUGARES={
 "t": "Ciudad pequeña, fundada en 1147, en el principado de Vladímir-Súzdal. Los mongoles de Batu Kan la quemaron en enero de 1238, durante la invasión de Rusia. Más tarde, sus príncipes, como Iván I «Kalitá» (1325-1340), cobraron los tributos de la Horda de Oro y ganaron poder. Con Dmitri Donskói, en 1380, ganó a los mongoles en Kulikovo, y con Iván III, en 1480, acabó el yugo mongol."
 },
 "Kiev": {
+"img": {"src": "img/imperio-mongol/kiev.jpg", "alt": "Kiev", "cap": "Kiev. Anonymous Russian manuscript illuminators, 1560-1570s Facial Chronicle.", "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Kiev_(1240).png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "La principal ciudad de la Rus, con unos 50.000 habitantes y la catedral de Santa Sofía. Batu Kan la sitió en el invierno de 1240, con máquinas de asedio, y la tomó el 6 de diciembre, tras una dura resistencia, y se destruyó gran parte. Fue el fin de la Rus de Kiev. El centro político se desplazó hacia el noreste, a Vladímir, y luego Moscú."
 },
@@ -68,6 +69,7 @@ window.LUGARES={
 "t": "Temüjin había unido a las tribus de las estepas tras décadas de guerras, derrotando a tártaros, keraítas y naimanes. En un kurultai a orillas del río Onon recibió el título de Gengis Kan. Reorganizó a su pueblo en unidades de diez, cien, mil y diez mil hombres, con jefes elegidos por mérito y no por linaje, y promulgó un código, la Yasa. Así creó un ejército muy disciplinado."
 },
 "Otrar (1219)": {
+"img": {"src": "img/imperio-mongol/otrar-1219.jpg", "alt": "Otrar (1219)", "cap": "Otrar. Mikhail Gurulev (Михаил Гурулев).", "url": "https://commons.wikimedia.org/wiki/File:Otrar_aerial_view-Aug-2018.jpg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Una caravana de comerciantes mongoles fue detenida en Otrar por su gobernador, quien la acusó de espionaje y mató a sus miembros. Gengis Kan envió embajadores a pedir una compensación, y el sah Muhammad II del Joresm mandó ejecutar a uno de ellos. Ese hecho justificó la invasión mongola de Asia Central, que comenzó con unos 100.000 hombres. Otrar cayó tras un asedio de cinco meses."
 },
@@ -80,6 +82,7 @@ window.LUGARES={
 "t": "Dos generales mongoles, Subedei y Yebe, que perseguían al sah del Joresm, cruzaron el Cáucaso y llegaron a las estepas del sur de Rusia. Los príncipes rusos y los cumanos se aliaron, pero actuaron sin coordinación. Los mongoles simularon una retirada y los derrotaron junto al río Kalka. Después se fueron hacia Asia. Fue el primer aviso: regresaron en 1237 con Batu."
 },
 "Zhongdu (Pekín) tomada (1215)": {
+"img": {"src": "img/imperio-mongol/zhongdu-pekin-tomada-1215.jpg", "alt": "Zhongdu (Pekín) tomada (1215)", "cap": "Zhongdu tomada. Sayf al-Vâhidî. Hérât. Afghanistan.", "url": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_de_Beijing_(1213-1214).jpeg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los mongoles llevaban años atacando el Imperio Jin, gobernado por los yürchen en el norte de China. Tras un asedio, Zhongdu, la capital, cayó en 1215. Los mongoles la saquearon, y la dinastía Jin se desplazó a Kaifeng. Entre los capturados estaba Yelü Chucai, un letrado de origen kitán, que se convirtió en consejero de Gengis Kan y de su hijo Ögedei y los convenció de no exterminar a los campesinos chinos."
 },
@@ -92,6 +95,7 @@ window.LUGARES={
 "t": "Ögedei Kan continuó la guerra contra los Jin y se alió con los Song del Sur. Los Jin se defendieron en Kaifeng con bombas explosivas, pero cayó en 1233. El último emperador Jin se suicidó en 1234 en Caizhou. Los Song, por su parte, recuperaron algunas ciudades de la antigua capital, y luego los mongoles se volvieron contra ellos. Así comenzó la guerra de 45 años que acabó con los Song."
 },
 "Vladimir (1238)": {
+"img": {"src": "img/imperio-mongol/vladimir-1238.jpg", "alt": "Vladimir (1238)", "cap": "Vladimir. Anonymous Russian manuscript illuminators, 1560-1570s Facial Chronicle.", "url": "https://commons.wikimedia.org/wiki/File:Ruin_Moscow_in_1238,_the_capture_of_Vladimir_Yuryevich_of_Moscow.png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Batu, nieto de Gengis Kan, entró en Rusia en el invierno de 1237, cuando los ríos helados permitían moverse. Tomó Riazán, y luego Vladimir, capital del gran principado, en febrero de 1238. La familia del gran príncipe murió quemada en la catedral. Siguieron Suzdal, Moscú y otras ciudades. Los príncipes rusos quedaron sometidos a la Horda de Oro y pagaron tributo durante dos siglos."
 },
@@ -105,6 +109,7 @@ window.LUGARES={
 "t": "Mientras Batu atacaba Hungría, otro ejército mongol invadió Polonia. En Legnica, el 9 de abril, derrotó a Enrique II el Piadoso, duque de Silesia, que murió en la batalla. Se dice que los mongoles recogieron los oídos de los muertos en sacos. No siguieron hacia Alemania, pues se reunieron con Batu en Hungría. La muerte del gran kan Ögedei, en diciembre, hizo que se retiraran."
 },
 "Mohi (1241)": {
+"img": {"src": "img/imperio-mongol/mohi-1241.jpg", "alt": "Mohi (1241)", "cap": "Mohi. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Mohi_1241.PNG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Batu y Subedei atacaron Hungría por varios pasos de los Cárpatos. El rey Béla IV reunió un ejército y acampó junto al río Sajó, cerca de Mohi. Los mongoles cruzaron de noche, rodearon el campamento y lo bombardearon con catapultas. Los húngaros, atrapados, sufrieron grandes pérdidas. Cerca de un cuarto de la población de Hungría murió. Béla huyó a Dalmacia."
 },
@@ -113,10 +118,12 @@ window.LUGARES={
 "t": "Los mongoles hicieron seis grandes campañas contra Goryeo. Los reyes coreanos trasladaron la corte a la isla de Ganghwa en 1232, porque los mongoles no sabían navegar, y resistieron durante décadas. Mientras, el campo coreano sufrió devastaciones. En 1259 se firmó la paz y el príncipe heredero juró lealtad a Kublai. Corea fue vasalla de los Yuan, con matrimonios entre las dos familias reales."
 },
 "Alamut (1256)": {
+"img": {"src": "img/imperio-mongol/alamut-1256.jpg", "alt": "Alamut (1256)", "cap": "Alamut. Basawan.", "url": "https://commons.wikimedia.org/wiki/File:Assassins2-alamut.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Hulagu, hermano del gran kan Möngke, recibió el encargo de someter a los ismailíes nizaríes, conocidos como los Asesinos, que ocupaban castillos en las montañas de Persia. Su líder, Rukn al-Din, se rindió en noviembre de 1256 tras ver las máquinas de asedio. Los mongoles destruyeron la fortaleza de Alamut, con su famosa biblioteca. Después se volvieron contra el califato de Bagdad."
 },
 "Saqueo de Bagdad (1258)": {
+"img": {"src": "img/imperio-mongol/saqueo-de-bagdad-1258.jpg", "alt": "Saqueo de Bagdad (1258)", "cap": "Saqueo de Bagdad. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Mongol_Conquest_of_Baghdad.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Hulagu exigió la sumisión al califa al-Mustasim, quien se negó. Los mongoles sitiaron Bagdad en enero de 1258 y la tomaron el 10 de febrero con ayuda de ingenieros chinos. Durante una semana se mató a decenas de miles de habitantes, y se destruyeron bibliotecas y mezquitas. Según la tradición, los libros arrojados al Tigris lo tiñeron de negro. El califa murió, y acabó el califato abasí en Bagdad."
 },
@@ -145,6 +152,7 @@ window.LUGARES={
 "t": "Tras la caída de Lin'an en 1276, los últimos Song se refugiaron en el sur con un emperador niño. Los mongoles los acorralaron en la bahía de Yamen, cerca de Cantón. En la batalla naval del 19 de marzo de 1279, el ministro Lu Xiufu se arrojó al mar con el emperador de ocho años en brazos. Miles de personas se ahogaron. Fue el fin de la dinastía Song."
 },
 "Invasiones de Japón (1274, 1281)": {
+"img": {"src": "img/imperio-mongol/invasiones-de-japon-1274-1281.jpg", "alt": "Invasiones de Japón (1274, 1281)", "cap": "Invasiones de Japón. Author unknown. Illustration rolls were ordered by Takezaki Suenaga hi.", "url": "https://commons.wikimedia.org/wiki/File:Takezaki_Suenaga,Ekotoba1.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Kublai Kan exigió a Japón su sumisión. En 1274 envió unos 900 barcos con tropas mongolas y coreanas, que llegaron a la bahía de Hakata. En 1281 envió una flota mucho mayor, de unos 4.400 barcos. Los samuráis resistieron tras un muro de piedra, y un tifón destruyó la flota. Los japoneses lo llamaron «kamikaze», o «viento divino»."
 },
@@ -161,10 +169,12 @@ window.LUGARES={
 "t": "La dinastía Yuan perdió apoyo por el aumento de impuestos, inundaciones del Río Amarillo, hambrunas y sublevaciones, entre ellas las de los Turbantes Rojos. Zhu Yuanzhang, un campesino huérfano que había sido monje, derrotó a los demás rebeldes. Tomó Nankín en 1356 y Pekín en 1368. Proclamó la dinastía Ming. El último emperador mongol huyó a las estepas."
 },
 "Delhi saqueada por Tamerlán (1398)": {
+"img": {"src": "img/imperio-mongol/delhi-saqueada-por-tamerlan-1398.jpg", "alt": "Delhi saqueada por Tamerlán (1398)", "cap": "Delhi saqueada por Tamerlán. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:I.O._Islamic_137_f.284v_Timur%27s_Defeat_of_Amlu_Khan_and_the_Capture_of_Delhi_in_1398,_from_the_%27Zafarnama%27_by_Sharaf_al-Din,_1533_(vellum).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tamerlán, un jefe turco-mongol que se consideraba heredero de Gengis Kan, invadió el norte de la India. Derrotó al sultán Mahmud Tughlaq de Delhi en diciembre de 1398. La ciudad fue saqueada durante varios días, y se dice que mató a decenas de miles de prisioneros antes de la batalla. La destrucción de Delhi fue muy grande, y tardó décadas en recuperarse."
 },
 "Ankara (1402)": {
+"img": {"src": "img/imperio-mongol/ankara-1402.jpg", "alt": "Ankara (1402)", "cap": "Ankara. 1533 Safavid artist.", "url": "https://commons.wikimedia.org/wiki/File:Folio_413._Bayazid_I_brought_before_Timur_after_the_battle_of_Ankara_(1402)._Zafarnama,_1552_(British_Library,_Or._1359).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El sultán otomano Bayaceto I, «el Rayo», atacó a los aliados de Tamerlán, y este invadió Anatolia. En la batalla de Ankara, el 28 de julio, los tártaros de Bayaceto desertaron y los serbios resistieron hasta el final. Bayaceto fue capturado y murió cautivo en 1403. Los otomanos quedaron sumidos en una guerra civil durante diez años, lo que dio un respiro a Bizancio."
 },

@@ -8,6 +8,7 @@ window.LUGARES={
 "t": "Se promulgó el 5 de febrero de 1917 en Querétaro. Estableció la jornada laboral de ocho horas y otros derechos (artículo 123), el reparto de las tierras (artículo 27) y la propiedad de la nación sobre el subsuelo, y una educación laica y gratuita. En 1929 se fundó también en Querétaro el Partido Nacional Revolucionario, antecedente del PRI, para reunir a los caudillos y organizar la sucesión presidencial."
 },
 "Guerra Cristera (1926–1929)": {
+"img": {"src": "img/mexico-siglo-xx/guerra-cristera-19261929.jpg", "alt": "Guerra Cristera (1926–1929)", "cap": "Guerra Cristera. Agustín Casasola.", "url": "https://commons.wikimedia.org/wiki/File:Tropas_federales_salen_a_combatir_a_los_cristeros.jpg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Cuando el gobierno de Calles aplicó con rigor las leyes que limitaban a la Iglesia, los obispos suspendieron el culto y muchos campesinos católicos se levantaron en armas, sobre todo en Jalisco, Michoacán, Guanajuato y Colima. La guerra terminó en 1929 con unos acuerdos entre la Iglesia y el gobierno."
 },
@@ -24,6 +25,7 @@ window.LUGARES={
 "t": "Después de un conflicto laboral, la Junta de Conciliación y Arbitraje dio la razón a los trabajadores, la Suprema Corte confirmó el laudo el 1 de marzo de 1938 y las compañías extranjeras se negaron a cumplirlo. Cárdenas anunció la expropiación el 18 de marzo de 1938. Se creó Petróleos Mexicanos (Pemex), y las campañas de apoyo popular ayudaron a pagar la indemnización."
 },
 "Movimiento estudiantil y Tlatelolco (1968)": {
+"img": {"src": "img/mexico-siglo-xx/movimiento-estudiantil-y-tlatelolco-1968.jpg", "alt": "Movimiento estudiantil y Tlatelolco (1968)", "cap": "Movimiento estudiantil y Tlatelolco. Héctor Gallardo.", "url": "https://commons.wikimedia.org/wiki/File:Movimiento_estudiantil_68_15.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Entre julio y octubre de 1968 hubo un movimiento de estudiantes que pedía libertades y el fin de la represión. El 2 de octubre, diez días antes de los Juegos Olímpicos, fuerzas del Estado dispararon contra un mitin en la Plaza de las Tres Culturas, en Tlatelolco. Es la masacre de Tlatelolco. La cifra de muertos sigue en discusión: la oficial fue de unas 20 personas, y otras fuentes hablan de cientos. Los Juegos Olímpicos se celebraron del 12 al 27 de octubre en la Ciudad de México."
 },

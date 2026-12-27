@@ -1,1 +1,46 @@
-[]
+[
+ {
+  "estrella": "Batalla de Silao (1860)",
+  "src": "img/reforma-intervencion/batalla-de-silao-1860.jpg",
+  "alt": "Batalla de Silao (1860)",
+  "cap": "Batalla de Silao, 10 de agosto de 1860.\n1861, óleo sobre tela por el pintor Francisco de Paula Mendoza. Francisco de Paula Mendoza.",
+  "autor": "Francisco de Paula Mendoza",
+  "fecha": "1861-08-10",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Silao,_10_de_agosto_de_1860.jpg",
+  "archivo": "Batalla de Silao, 10 de agosto de 1860.jpg"
+ },
+ {
+  "estrella": "Batalla de Calpulalpan (1860)",
+  "src": "img/reforma-intervencion/batalla-de-calpulalpan-1860.jpg",
+  "alt": "Batalla de Calpulalpan (1860)",
+  "cap": "Batalla de Calpulalpan. Historiador 1.",
+  "autor": "Historiador 1",
+  "fecha": "2016-12-24",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Calpulalpan.jpg",
+  "archivo": "Batalla de Calpulalpan.jpg"
+ },
+ {
+  "estrella": "Puebla: batalla del 5 de mayo (1862)",
+  "src": "img/reforma-intervencion/puebla-batalla-del-5-de-mayo-1862.jpg",
+  "alt": "Puebla: batalla del 5 de mayo (1862)",
+  "cap": "Contemporary painting of the Battle of Puebla, fought in Mexico on 5 May 1862 (from which the Cinco de Mayo celebrations originate) between. anonymous.",
+  "autor": "anonymous",
+  "fecha": "1870date QS:P571,+1870-00-00T00:00:00Z/9",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Puebla,_5-5-1862_(1870).png",
+  "archivo": "Batalla de Puebla, 5-5-1862 (1870).png"
+ },
+ {
+  "estrella": "Querétaro: fusilamiento de Maximiliano (1867)",
+  "src": "img/reforma-intervencion/queretaro-fusilamiento-de-maximiliano-18.jpg",
+  "alt": "Querétaro: fusilamiento de Maximiliano (1867)",
+  "cap": ". Édouard Manet.",
+  "autor": "Édouard Manet",
+  "fecha": "1868date QS:P571,+1868-00-00T00:00:00Z/9",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_022.jpg",
+  "archivo": "Edouard Manet 022.jpg"
+ }
+]

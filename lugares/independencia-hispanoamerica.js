@@ -65,6 +65,7 @@ window.LUGARES={
 "t": "Cuando las tropas de Napoleón se acercaban a Lisboa, en noviembre de 1807, el príncipe regente Juan y unas 15.000 personas de la corte huyeron a Brasil, escoltados por la flota británica. Llegaron a Río en 1808. Juan abrió los puertos brasileños al comercio mundial y en 1815 elevó Brasil a reino unido a Portugal. Por esa razón, Brasil se independizó sin una guerra larga, con un príncipe de la propia dinastía."
 },
 "Grito de Dolores (1810)": {
+"img": {"src": "img/independencia-hispanoamerica/grito-de-dolores-1810.jpg", "alt": "Grito de Dolores (1810)", "cap": "Grito de Dolores. Unzueta.", "url": "https://commons.wikimedia.org/wiki/File:Miguel_Hidalgo_y_Costilla_antes_del_grito_de_Dolores,_pintura_de_Unzueta.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El cura Miguel Hidalgo, que preparaba una conspiración contra las autoridades españolas, fue descubierto. En la madrugada del 16 de septiembre de 1810, hizo tocar las campanas de Dolores y llamó al pueblo a la rebelión. Reunió un ejército de miles de campesinos e indígenas. Fue derrotado en Calderón y fusilado en 1811. La independencia mexicana se celebra el 16 de septiembre."
 },
@@ -86,6 +87,7 @@ window.LUGARES={
 "t": "En mayo de 1811, los criollos de Asunción depusieron al gobernador español Velasco, que se había enfrentado con las tropas de Buenos Aires. No aceptaron la autoridad de la Junta de Buenos Aires. José Gaspar Rodríguez de Francia, abogado, se convirtió en el líder y dictador supremo. Gobernó hasta 1840 manteniendo el país aislado y casi autosuficiente."
 },
 "Rancagua (1814)": {
+"img": {"src": "img/independencia-hispanoamerica/rancagua-1814.jpg", "alt": "Rancagua (1814)", "cap": "Rancagua. Giulio Nanetti.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Rancagua-Giulio_Nanetti.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los patriotas chilenos estaban divididos entre O'Higgins y los hermanos Carrera. Un ejército realista, enviado desde Lima, los atacó en Rancagua. O'Higgins resistió durante dos días en la plaza hasta que se quedó sin municiones y rompió el cerco con unos pocos hombres. Muchos patriotas huyeron a Mendoza. Los españoles recuperaron el control de Chile, un período llamado la Reconquista."
 },
@@ -102,10 +104,12 @@ window.LUGARES={
 "t": "El Congreso, reunido en San Miguel de Tucumán, declaró el 9 de julio de 1816 la independencia de las Provincias Unidas en Sudamérica de España. Los diputados no incluyeron a las provincias del litoral, que seguían a Artigas. Discutieron incluso la posibilidad de una monarquía con un descendiente de los incas. Fue la base de la independencia argentina."
 },
 "Chacabuco y Maipú (1817–1818)": {
+"img": {"src": "img/independencia-hispanoamerica/chacabuco-y-maipu-18171818.jpg", "alt": "Chacabuco y Maipú (1817–1818)", "cap": "Chacabuco y Maipú. José Tomás Vandorse C.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Chacabuco_-_Vandorse.JPG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "San Martín reunió en Mendoza el Ejército de los Andes. Con unos 5.000 hombres cruzó la cordillera, un cruce en enero de 1817 por varios pasos, de gran dificultad. Venció a los realistas en Chacabuco (febrero de 1817). Tras una derrota en Cancha Rayada, en abril de 1818, ganó en Maipú. Chile declaró la independencia en febrero de 1818 y O'Higgins fue su director supremo."
 },
 "Congreso de Angostura (1819)": {
+"img": {"src": "img/independencia-hispanoamerica/congreso-de-angostura-1819.jpg", "alt": "Congreso de Angostura (1819)", "cap": "Congreso de Angostura. Tito Salas.", "url": "https://commons.wikimedia.org/wiki/File:Simon-bolivar-congreso-discurso-angostura-bicentenario-independencia.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Bolívar, que había establecido una base en Angostura, a orillas del Orinoco, reunió un congreso en febrero de 1819. Presentó su discurso de Angostura, que defendía una república con un poder ejecutivo fuerte y un Senado hereditario. El Congreso creó la República de Colombia, la Gran Colombia, que unía Venezuela y Nueva Granada, y el territorio de Quito después."
 },
@@ -119,6 +123,7 @@ window.LUGARES={
 "t": "El 24 de junio de 1821 Bolívar derrotó al ejército de Miguel de la Torre en la sabana de Carabobo, cerca de Valencia. La Legión Británica y el batallón Apure, de José Antonio Páez, tuvieron un papel destacado. Venezuela quedó libre, aunque Puerto Cabello resistió hasta 1823. Poco después, Bolívar volvió a Bogotá y dirigió la guerra hacia el sur."
 },
 "San Martín proclama la independencia del Perú (1821)": {
+"img": {"src": "img/independencia-hispanoamerica/san-martin-proclama-la-independencia-del.jpg", "alt": "San Martín proclama la independencia del Perú (1821)", "cap": "San Martín proclama la independencia del Perú. Juan Lepiani.", "url": "https://commons.wikimedia.org/wiki/File:La_Independencia_del_Per%C3%BA.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "San Martín desembarcó con la expedición libertadora en Pisco, en septiembre de 1820, y evitó atacar Lima por la fuerza. El virrey La Serna abandonó la ciudad, y San Martín entró en julio de 1821. El 28 de julio proclamó la independencia en la plaza Mayor. Asumió el cargo de Protector del Perú. Los realistas siguieron resistiendo en la sierra, con un ejército importante."
 },
@@ -127,6 +132,7 @@ window.LUGARES={
 "t": "Agustín de Iturbide, un oficial realista, y Vicente Guerrero, el jefe insurgente, se aliaron en el Plan de Iguala, que establecía tres garantías: religión católica, independencia y unión de criollos y españoles. El Ejército Trigarante entró en la capital el 27 de septiembre de 1821. Iturbide fue proclamado emperador en 1822, y fue derrocado al año siguiente. En 1824 se estableció la república."
 },
 "Independencia de Centroamérica (1821)": {
+"img": {"src": "img/independencia-hispanoamerica/independencia-de-centroamerica-1821.jpg", "alt": "Independencia de Centroamérica (1821)", "cap": "Independencia de Centroamérica. Luis Vergara Ahumada.", "url": "https://commons.wikimedia.org/wiki/File:Firma_del_Acta_de_Independencia_de_Centroam%C3%A9rica.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 15 de septiembre de 1821, los notables de Guatemala firmaron un acta de independencia, de forma pacífica, al saber que México había proclamado la suya. En 1822 se anexionaron al Imperio mexicano de Iturbide, y, tras su caída, formaron en 1823 las Provincias Unidas de Centroamérica, que se disolvieron en 1838-1840 por las rivalidades locales."
 },
@@ -144,6 +150,7 @@ window.LUGARES={
 "t": "Bolívar derrotó a la caballería realista en Junín, el 6 de agosto de 1824, en una batalla sin disparos, solo con lanzas y sables. Sucre ganó la batalla decisiva en Ayacucho el 9 de diciembre. El virrey La Serna fue capturado. Se firmó la capitulación. Fue la última gran victoria sobre el ejército español en Sudamérica, aunque quedaron reductos como el Callao hasta 1826."
 },
 "Ipiranga (1822)": {
+"img": {"src": "img/independencia-hispanoamerica/ipiranga-1822.jpg", "alt": "Ipiranga (1822)", "cap": "Ipiranga. Pedro Américo.", "url": "https://commons.wikimedia.org/wiki/File:Pedro_Am%C3%A9rico_-_Independ%C3%AAncia_ou_Morte_-_Google_Art_Project.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El príncipe Pedro, hijo de Juan VI, había quedado como regente de Brasil cuando su padre volvió a Portugal. Las Cortes de Lisboa quisieron devolver a Brasil a su condición de colonia. El 7 de septiembre de 1822, junto al río Ipiranga, cerca de São Paulo, Pedro proclamó con el grito «¡Independencia o muerte!» la independencia. Fue coronado emperador Pedro I en diciembre."
 },
@@ -152,10 +159,12 @@ window.LUGARES={
 "t": "Tras la caída de Iturbide en 1823, un Congreso Constituyente redactó la Constitución de 1824. Estableció una república federal con 19 Estados y 4 territorios, con división de poderes, inspirada en la de Estados Unidos y en la Constitución de Cádiz de 1812. Guadalupe Victoria fue el primer presidente. La religión católica quedó como la única permitida."
 },
 "Nace Bolivia (1825)": {
+"img": {"src": "img/independencia-hispanoamerica/nace-bolivia-1825.jpg", "alt": "Nace Bolivia (1825)", "cap": "Nace Bolivia. Jonsote.", "url": "https://commons.wikimedia.org/wiki/File:Declaraci%C3%B3n_de_Independencia_de_Charcas_hoy_Bolivia_1825.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras Ayacucho, Sucre convocó una asamblea en Chuquisaca, en la que las provincias del Alto Perú decidieron no unirse ni al Perú ni a Argentina. El 6 de agosto de 1825 declararon su independencia. Se llamó República de Bolívar, luego Bolivia. Bolívar redactó su constitución. Sucre fue su primer presidente constitucional. Chuquisaca, hoy Sucre, fue su capital."
 },
 "Independencia de Uruguay (1828)": {
+"img": {"src": "img/independencia-hispanoamerica/independencia-de-uruguay-1828.jpg", "alt": "Independencia de Uruguay (1828)", "cap": "Independencia de Uruguay. Juan Manuel Blanes.", "url": "https://commons.wikimedia.org/wiki/File:Boceto_para_la_Jura_de_la_Constituci%C3%B3n_de_1830.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La Banda Oriental, anexionada por Brasil en 1821, se sublevó en 1825 con los «Treinta y Tres Orientales» de Lavalleja, y las Provincias Unidas la apoyaron. Brasil y Argentina entraron en guerra. Gran Bretaña, interesada en el comercio del Río de la Plata, medió. Por la Convención Preliminar de Paz de 1828 se creó el Estado Oriental del Uruguay como país independiente."
 },

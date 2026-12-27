@@ -111,6 +111,7 @@ window.LUGARES={
 "t": "Fernando III cercó Sevilla durante unos quince meses. El rey contó con una flota organizada por Ramón Bonifaz, que cortó el puente de barcas con Triana y el avituallamiento del río. Los sevillanos se rindieron el 23 de noviembre de 1248 y muchos emigraron al norte de África o a Granada. Fernando murió en Sevilla en 1252 y fue enterrado en su catedral."
 },
 "Granada (1492)": {
+"img": {"src": "img/al-andalus-reconquista/granada-1492.jpg", "alt": "Granada (1492)", "cap": "Granada. Francisco Pradilla y Ortiz.", "url": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Granada_-_Pradilla.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los Reyes Católicos habían conquistado el reino nazarí en una guerra de diez años, tomando Málaga (1487) y Almería (1489). Granada se rindió el 2 de enero de 1492 mediante las Capitulaciones, que garantizaban a los musulmanes la práctica de su religión y sus leyes. Esas promesas no se mantuvieron: en 1502 se obligó a convertirse a los musulmanes de Castilla, y más tarde se expulsó a los moriscos."
 }

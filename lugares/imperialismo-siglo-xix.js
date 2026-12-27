@@ -73,10 +73,12 @@ window.LUGARES={
 "t": "El comodoro Matthew Perry llegó a la bahía de Edo con cuatro buques de guerra negros y una carta del presidente de Estados Unidos. Japón llevaba más de dos siglos casi cerrado a los extranjeros. Ante la superioridad militar, firmó el Tratado de Kanagawa (1854) y otros después. La humillación provocó la caída del shogunato y la Restauración Meiji de 1868, que modernizó el país."
 },
 "Ocupación británica de Egipto (1882)": {
+"img": {"src": "img/imperialismo-siglo-xix/ocupacion-britanica-de-egipto-1882.jpg", "alt": "Ocupación británica de Egipto (1882)", "cap": "Ocupación británica de Egipto. Henri Louis Dupray.", "url": "https://commons.wikimedia.org/wiki/File:Henri-Louis_Dupray_-_Bataille_de_Tel-el-Kebir.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Egipto estaba endeudado con bancos europeos y bajo control financiero franco-británico. Una revuelta nacionalista dirigida por el coronel Urabi amenazó los intereses europeos. Gran Bretaña bombardeó Alejandría y derrotó a los egipcios en Tel el-Kebir. Prometió retirarse, pero se quedó: Egipto fue un protectorado de hecho hasta 1922, y los británicos controlaron el canal de Suez."
 },
 "Fachoda (1898)": {
+"img": {"src": "img/imperialismo-siglo-xix/fachoda-1898.jpg", "alt": "Fachoda (1898)", "cap": "Fachoda. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Marchand_Kitchener_Fashoda.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Una expedición francesa de Marchand, que había atravesado África desde el Congo, llegó a Fachoda, en el Nilo, para unir las colonias francesas del oeste con el mar Rojo. Kitchener, que acababa de derrotar a los mahdistas en Omdurmán, llegó con una fuerza mayor. Ninguno quería la guerra. Francia cedió y, en 1899, aceptó que el Alto Nilo quedaba bajo influencia británica. Esto allanó el camino hacia la Entente Cordiale de 1904."
 },
@@ -86,18 +88,22 @@ window.LUGARES={
 "t": "Italia pretendía convertir Etiopía en protectorado. El emperador Menelik II movilizó un gran ejército, con unos 100.000 hombres y fusiles modernos comprados a Francia y Rusia. En Adua, el 1 de marzo de 1896, derrotó a los italianos, que perdieron unos 6.000 muertos. Italia reconoció la independencia de Etiopía. Fue un símbolo de resistencia africana, y Mussolini la invadió en 1935."
 },
 "Guerra de los bóers (1899–1902)": {
+"img": {"src": "img/imperialismo-siglo-xix/guerra-de-los-boers-18991902.jpg", "alt": "Guerra de los bóers (1899–1902)", "cap": "Guerra de los bóers. William Skeoch Cumming.", "url": "https://commons.wikimedia.org/wiki/File:The_Second_Boer_War,_1899-1902_Q72259.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El descubrimiento de oro en el Transvaal atrajo a muchos británicos, los uitlanders, a quienes se negaban derechos políticos. Los bóers, colonos de origen holandés, declararon la guerra en octubre de 1899. Los británicos tardaron tres años en ganar, ante una guerra de guerrillas. Lord Kitchener usó la quema de granjas y campos de concentración, donde murieron unos 28.000 bóers, sobre todo mujeres y niños."
 },
 "Crisis de Marruecos (1905 y 1911)": {
+"img": {"src": "img/imperialismo-siglo-xix/crisis-de-marruecos-1905-y-1911.jpg", "alt": "Crisis de Marruecos (1905 y 1911)", "cap": "Crisis de Marruecos. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Guglielmo_II_a_Tangeri_(1905).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En 1905, el káiser Guillermo II desembarcó en Tánger y defendió la independencia de Marruecos, para poner a prueba la Entente Cordiale. La conferencia de Algeciras (1906) dio a Francia y a España papeles especiales. En 1911 Alemania envió el cañonero Panther a Agadir. Francia le dio a cambio parte del Congo. Las dos crisis aumentaron la tensión entre las potencias antes de 1914."
 },
 "Congo de Leopoldo II (1885)": {
+"img": {"src": "img/imperialismo-siglo-xix/congo-de-leopoldo-ii-1885.jpg", "alt": "Congo de Leopoldo II (1885)", "cap": "Congo de Leopoldo II. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Victim_of_Congo_atrocities,_Congo,_ca._1890-1910_(IMP-CSCNWW33-OS10-19).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En la Conferencia de Berlín (1884-85), las potencias reconocieron a Leopoldo II, rey de Bélgica, la soberanía sobre el Estado Libre del Congo, un territorio 76 veces mayor que Bélgica, como propiedad personal. Para obtener marfil y caucho se impuso a los congoleños trabajos forzados, mutilaciones y asesinatos. Las denuncias de misioneros y periodistas obligaron a Bélgica a anexionarlo en 1908. La población disminuyó en millones."
 },
 "Guerra ruso-japonesa (1904–05)": {
+"img": {"src": "img/imperialismo-siglo-xix/guerra-ruso-japonesa-190405.jpg", "alt": "Guerra ruso-japonesa (1904–05)", "cap": "Guerra ruso-japonesa. Tōjō Shōtarō.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Tsushima,_1905_by_T%C5%8Dj%C5%8D_Sh%C5%8Dtar%C5%8D.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Japón atacó por sorpresa la base rusa de Port Arthur, en febrero de 1904, por la rivalidad por Manchuria y Corea. Los japoneses ganaron en Mukden, en tierra, y en Tsushima, donde destruyeron la flota rusa del Báltico, que había dado la vuelta al mundo. Por el Tratado de Portsmouth (1905), Japón obtuvo Port Arthur y la mitad de Sajalín. La derrota provocó en Rusia la revolución de 1905."
 },

@@ -52,10 +52,12 @@ window.LUGARES={
 "t": "Juárez publicó en Veracruz, entre 1859 y 1860, las Leyes de Reforma. Nacionalizaron los bienes de la Iglesia, separaron la Iglesia del Estado, establecieron el matrimonio civil y el registro civil, secularizaron los cementerios y declararon la libertad de cultos. En 1859 se firmó también el Tratado McLane–Ocampo, que daba a Estados Unidos derechos de paso por el istmo de Tehuantepec y por otras rutas a cambio de dinero. El Senado estadounidense no lo aprobó."
 },
 "Batalla de Silao (1860)": {
+"img": {"src": "img/reforma-intervencion/batalla-de-silao-1860.jpg", "alt": "Batalla de Silao (1860)", "cap": "Batalla de Silao. Francisco de Paula Mendoza.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Silao,_10_de_agosto_de_1860.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "El 10 de agosto de 1860 el ejército liberal de Jesús González Ortega venció a los conservadores del general Miguel Miramón en Silao, Guanajuato. Fue una de las victorias liberales de 1860, que abrió el camino hacia la capital."
 },
 "Batalla de Calpulalpan (1860)": {
+"img": {"src": "img/reforma-intervencion/batalla-de-calpulalpan-1860.jpg", "alt": "Batalla de Calpulalpan (1860)", "cap": "Batalla de Calpulalpan. Historiador 1.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Calpulalpan.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Batalla",
 "t": "El 22 de diciembre de 1860 Jesús González Ortega derrotó al ejército de Miramón en Calpulalpan, al noroeste de la capital, cerca de Jilotepec, y la guerra terminó. Los liberales entraron en la Ciudad de México y Juárez regresó el 11 de enero de 1861."
 },
@@ -88,6 +90,7 @@ window.LUGARES={
 "t": "Después del acuerdo de Londres de octubre de 1861, las flotas de España, Reino Unido y Francia desembarcaron en Veracruz entre diciembre de 1861 y enero de 1862. España y Reino Unido se retiraron en abril de 1862 y Francia se quedó."
 },
 "Puebla: batalla del 5 de mayo (1862)": {
+"img": {"src": "img/reforma-intervencion/puebla-batalla-del-5-de-mayo-1862.jpg", "alt": "Puebla: batalla del 5 de mayo (1862)", "cap": "Puebla: batalla del 5 de mayo. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_Puebla,_5-5-1862_(1870).png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "El 5 de mayo de 1862 las tropas del general Ignacio Zaragoza vencieron en los cerros de Loreto y Guadalupe, junto a Puebla, al ejército francés, considerado uno de los mejores del mundo. No acabó con la intervención, pero fue una gran victoria que hoy se conmemora."
 },
@@ -96,6 +99,7 @@ window.LUGARES={
 "t": "Maximiliano de Habsburgo, hermano del emperador de Austria, aceptó la corona que le ofrecieron los conservadores y Napoleón III. Desembarcó en Veracruz el 28 de mayo de 1864 y llegó a la capital el 12 de junio. Su esposa, Carlota, era hija del rey de Bélgica."
 },
 "Querétaro: fusilamiento de Maximiliano (1867)": {
+"img": {"src": "img/reforma-intervencion/queretaro-fusilamiento-de-maximiliano-18.jpg", "alt": "Querétaro: fusilamiento de Maximiliano (1867)", "cap": "Querétaro: fusilamiento de Maximiliano. Édouard Manet.", "url": "https://commons.wikimedia.org/wiki/File:Edouard_Manet_022.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras un sitio de más de dos meses, el ejército republicano tomó Querétaro el 15 de mayo de 1867. Maximiliano, y los generales Miguel Miramón y Tomás Mejía, fueron condenados y fusilados en el Cerro de las Campanas el 19 de junio. Juárez entró en la capital el 15 de julio."
 }

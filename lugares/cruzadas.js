@@ -78,6 +78,7 @@ window.LUGARES={
 "t": "Zengi, gobernador de Mosul y Alepo, aprovechó que el conde Joscelino II había salido de la ciudad y la asedió. Edesa cayó en diciembre de 1144, tras un mes. Fue el primer Estado cruzado en caer. Bernardo de Claraval predicó la Segunda Cruzada, a la que respondieron el rey de Francia, Luis VII, y el emperador alemán, Conrado III. Zengi murió poco después, pero su hijo Nur al-Din continuó su política."
 },
 "Asedio fallido de Damasco (1148)": {
+"img": {"src": "img/cruzadas/asedio-fallido-de-damasco-1148.jpg", "alt": "Asedio fallido de Damasco (1148)", "cap": "Asedio fallido de Damasco. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Emperor_Conrad_splits_a_Saracen_near_Damascus,_1148.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los cruzados decidieron atacar Damasco, una ciudad musulmana que era aliada del reino de Jerusalén, en vez de Alepo. Acamparon en los huertos del oeste, pero luego se cambiaron al lado este, sin agua ni sombra. Tras cuatro días se retiraron. Las causas del fracaso se atribuyeron a la traición, a las rivalidades y a la falta de un mando unificado. Luis VII y Conrado III regresaron a Europa."
 },
@@ -87,6 +88,7 @@ window.LUGARES={
 "t": "Saladino atrajo al ejército del reino de Jerusalén, dirigido por Guy de Lusignan, a una meseta sin agua cerca del lago Tiberíades, en pleno verano. Los cruzados llegaron agotados y sedientos, y los musulmanes incendiaron la hierba. Casi todos fueron muertos o apresados. Guy fue capturado y se perdió la Vera Cruz, que se llevaba en batalla. Saladino mandó ejecutar a los templarios y hospitalarios prisioneros."
 },
 "Saladino toma Jerusalén (1187)": {
+"img": {"src": "img/cruzadas/saladino-toma-jerusalen-1187.jpg", "alt": "Saladino toma Jerusalén (1187)", "cap": "Saladino toma Jerusalén. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:BL_Siege_of_Jerusalem.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras Hattin, Saladino conquistó Acre, Jaffa y otros lugares, y se acercó a Jerusalén. Tras doce días de asedio, la ciudad se rindió el 2 de octubre. A diferencia de los cruzados en 1099, permitió que los habitantes cristianos se rescataran por dinero y se fueran, aunque no todos pudieron pagar. Los cristianos de rito oriental pudieron quedarse. La noticia causó conmoción en Europa y provocó la Tercera Cruzada."
 },
@@ -95,10 +97,12 @@ window.LUGARES={
 "t": "Los cruzados, que no habían podido pagar a Venecia, aceptaron ayudar a Alejo, un príncipe bizantino que prometía recompensas. Tras no recibirlas, atacaron la ciudad. Fue la mayor ciudad de Europa y su saqueo, durante tres días, destruyó iglesias y reliquias, y se llevó a Venecia los caballos de bronce de San Marcos. El Imperio latino duró hasta 1261 y debilitó a Bizancio."
 },
 "Las Navas de Tolosa (1212)": {
+"img": {"src": "img/cruzadas/las-navas-de-tolosa-1212.jpg", "alt": "Las Navas de Tolosa (1212)", "cap": "Las Navas de Tolosa. Francisco de Paula Van Halen.", "url": "https://commons.wikimedia.org/wiki/File:Batalla_de_las_Navas_de_Tolosa,_por_Francisco_van_Halen.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La derrota de Alfonso VIII en Alarcos (1195) y el avance almohade provocaron una cruzada. Alfonso VIII, Pedro II de Aragón, Sancho VII de Navarra y caballeros extranjeros se reunieron en Toledo. Un pastor mostró un paso por la sierra y atacaron al ejército del califa Muhammad al-Nasir, que se había protegido con una empalizada de cadenas. La victoria cristiana abrió Andalucía."
 },
 "Caída de Acre (1291)": {
+"img": {"src": "img/cruzadas/caida-de-acre-1291.jpg", "alt": "Caída de Acre (1291)", "cap": "Caída de Acre. Dominique Papety.", "url": "https://commons.wikimedia.org/wiki/File:The-hospitalier-marechal-matthieu-de-clermont-defending-the-walls-at-the-siege-of-acre-1291-dominique-papety.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El sultán mameluco al-Ashraf Jalil asedió la ciudad en abril de 1291 con máquinas de asedio. Los defensores eran pocos y estaban desunidos. Acre cayó el 18 de mayo tras seis semanas, y sus habitantes fueron matados o esclavizados. En semanas se rindieron Tiro, Sidón y Beirut. Los cruzados perdieron su último gran punto de apoyo en Tierra Santa, tras casi dos siglos."
 }

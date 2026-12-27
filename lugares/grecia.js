@@ -111,6 +111,7 @@ window.LUGARES={
 "t": "Filipo II reunió a unos 30.000 hombres frente a los de Atenas y Tebas, unos 35.000. Fingió una retirada con su ala derecha para romper la formación griega. Su hijo Alejandro destruyó con la caballería el Batallón Sagrado de Tebas. Después se creó la Liga de Corinto, con Filipo como jefe de la expedición contra Persia. En Queronea hay un monumento, el León de Queronea."
 },
 "Guerra de Troya (según la tradición)": {
+"img": {"src": "img/grecia/guerra-de-troya-segun-la-tradicion.jpg", "alt": "Guerra de Troya (según la tradición)", "cap": "Guerra de Troya. Giovanni Domenico Tiepolo.", "url": "https://commons.wikimedia.org/wiki/File:Giovanni_Domenico_Tiepolo_-_The_Procession_of_the_Trojan_Horse_in_Troy_-_WGA22382.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La «Ilíada» cuenta el décimo año de un asedio a Troya por una coalición de griegos dirigida por Agamenón. Empezó por el rapto de Helena, esposa de Menelao, por el príncipe Paris. Aquiles y Héctor son sus grandes héroes. La ciudad cayó por el ardid del caballo de madera, según la «Eneida». Los arqueólogos han encontrado una Troya destruida hacia 1180 a. C."
 }

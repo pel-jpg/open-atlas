@@ -173,10 +173,12 @@ window.LUGARES={
 "t": "En 1769 James Watt patentó un condensador separado que mejoraba mucho la máquina de vapor de Newcomen. Con el empresario Matthew Boulton fabricó máquinas en Birmingham desde 1775, y las primeras funcionaron en 1776."
 },
 "Cromford: fábrica de Arkwright (1771)": {
+"img": {"src": "img/revolucion-industrial/cromford-fabrica-de-arkwright-1771.jpg", "alt": "Cromford: fábrica de Arkwright (1771)", "cap": "Cromford: fábrica de Arkwright. Alan Heardman.", "url": "https://commons.wikimedia.org/wiki/File:Cromford_-_Arkwright_Mill_-_geograph.org.uk_-_911826.jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En 1771 Richard Arkwright abrió en Cromford, junto al río Derwent, una de las primeras fábricas de hilado movidas por agua (water frame). Es un hito del nacimiento del sistema fabril."
 },
 "Iron Bridge (1779)": {
+"img": {"src": "img/revolucion-industrial/iron-bridge-1779.jpg", "alt": "Iron Bridge (1779)", "cap": "Iron Bridge. Thomas Frederick Burney.", "url": "https://commons.wikimedia.org/wiki/File:Thomas_Frederick_Burney_-_The_Iron_Bridge,_Coalbrookdale_-_B1981.25.2406_-_Yale_Center_for_British_Art.jpg", "lic": "CC0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Terminado en 1779 sobre el río Severn, es el primer gran puente de hierro fundido del mundo. Se levantó en Coalbrookdale, donde Abraham Darby ya fundía hierro con coque desde 1709."
 },
@@ -186,6 +188,7 @@ window.LUGARES={
 "t": "Abierta en septiembre de 1825, fue el primer ferrocarril público del mundo con locomotoras de vapor, pensado sobre todo para transportar carbón."
 },
 "Liverpool-Manchester (1830)": {
+"img": {"src": "img/revolucion-industrial/liverpool-manchester-1830.jpg", "alt": "Liverpool-Manchester (1830)", "cap": "Liverpool-Manchester. I Shaw, Junior.", "url": "https://commons.wikimedia.org/wiki/File:Opening_of_the_Liverpool_and_Manchester_Railway.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Se inauguró en 1830, solo con locomotoras de vapor y con servicio regular de pasajeros. La locomotora Rocket de Stephenson había ganado el concurso de Rainhill en 1829."
 },
@@ -206,10 +209,12 @@ window.LUGARES={
 "t": "Inaugurada el 5 de mayo de 1835, con locomotoras de vapor, fue una de las primeras líneas del continente. La impulsó el joven Estado belga para reforzar su economía."
 },
 "Núremberg-Fürth (1835)": {
+"img": {"src": "img/revolucion-industrial/nuremberg-furth-1835.jpg", "alt": "Núremberg-Fürth (1835)", "cap": "Núremberg-Fürth. Hugh Llewelyn from Keynsham, UK.", "url": "https://commons.wikimedia.org/wiki/File:Adler_(27595644881).jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Abierta en diciembre de 1835, con solo 6 km, fue el primer ferrocarril de Alemania. Su locomotora, «Adler», se fabricó en Inglaterra."
 },
 "Exposición Universal (1851)": {
+"img": {"src": "img/revolucion-industrial/exposicion-universal-1851.jpg", "alt": "Exposición Universal (1851)", "cap": "Exposición Universal. Dickinson Brothers.", "url": "https://commons.wikimedia.org/wiki/File:Crystal_Palace_from_the_northeast_from_Dickinson%27s_Comprehensive_Pictures_of_the_Great_Exhibition_of_1851._1854.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La Gran Exposición de Londres de 1851 se celebró en el Palacio de Cristal, de hierro y vidrio, en Hyde Park. Recibió más de seis millones de visitas y mostró el poderío industrial británico."
 },
@@ -219,6 +224,7 @@ window.LUGARES={
 "t": "Abierta en 1848, de unos 28 km, fue la primera línea de ferrocarril de la España peninsular."
 },
 "Mannheim: Benz (1886)": {
+"img": {"src": "img/revolucion-industrial/mannheim-benz-1886.jpg", "alt": "Mannheim: Benz (1886)", "cap": "Mannheim: Benz. DaimlerChrysler AG.", "url": "https://commons.wikimedia.org/wiki/File:Patent-Motorwagen_Nr.1_Benz_2.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En 1886 Karl Benz patentó en Mannheim su «Motorwagen», considerado el primer automóvil con motor de combustión interna. Casi a la vez, Gottlieb Daimler construía el suyo cerca de Stuttgart."
 },
@@ -227,6 +233,7 @@ window.LUGARES={
 "t": "Werner von Siemens construyó una dinamo eficaz en 1866 y, con empresas como Siemens y AEG (1883), Berlín se convirtió en un gran centro de la industria eléctrica."
 },
 "París: Torre Eiffel (1889)": {
+"img": {"src": "img/revolucion-industrial/paris-torre-eiffel-1889.jpg", "alt": "París: Torre Eiffel (1889)", "cap": "París: Torre Eiffel. Louis-Emile Durandelle.", "url": "https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Levantada para la Exposición Universal de 1889, con unos 300 metros de hierro, fue durante años la estructura más alta del mundo y símbolo de la ingeniería del hierro."
 },
@@ -239,10 +246,12 @@ window.LUGARES={
 "t": "Fundada en 1899 por un grupo de inversores, entre ellos Giovanni Agnelli, Fiat (Fabbrica Italiana Automobili Torino) convirtió a Turín en la capital del automóvil italiano."
 },
 "Peterloo (1819)": {
+"img": {"src": "img/revolucion-industrial/peterloo-1819.jpg", "alt": "Peterloo (1819)", "cap": "Peterloo. Richard Carlile (1790–1843).", "url": "https://commons.wikimedia.org/wiki/File:Peterloo-1819-R-Carlile_(partial).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 16 de agosto de 1819, en Manchester, la caballería cargó contra una gran multitud que pedía reformas del Parlamento. Murieron varias personas y hubo centenares de heridos."
 },
 "Lyon: revuelta de los canuts (1831)": {
+"img": {"src": "img/revolucion-industrial/lyon-revuelta-de-los-canuts-1831.jpg", "alt": "Lyon: revuelta de los canuts (1831)", "cap": "Lyon: revuelta de los canuts. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:R%C3%A9volte_des_canuts_%C3%A0_Lyon,_combat_du_Pont_Morand,_22_novembre_1831.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En noviembre de 1831 los canuts, tejedores de seda de Lyon, se sublevaron para exigir una tarifa mínima de salarios y tomaron la ciudad. El ejército la recuperó. Hubo otra revuelta en 1834."
 },
@@ -255,6 +264,7 @@ window.LUGARES={
 "t": "La Asociación Internacional de los Trabajadores se fundó en Londres en 1864, con Karl Marx entre sus dirigentes. Se disolvió en 1876 por las divisiones entre marxistas y anarquistas."
 },
 "Comuna de París (1871)": {
+"img": {"src": "img/revolucion-industrial/comuna-de-paris-1871.jpg", "alt": "Comuna de París (1871)", "cap": "Comuna de París. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Barricade_place_Vendome_Commune_Paris_1871.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Del 18 de marzo al 28 de mayo de 1871, tras la derrota ante Prusia, los obreros y la guardia nacional gobernaron París. El ejército la aplastó en la «semana sangrienta»."
 },

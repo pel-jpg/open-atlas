@@ -4,6 +4,7 @@ window.LUGARES={
 "t": "Pueblo del Bajío en el que era cura Miguel Hidalgo. En la madrugada del 16 de septiembre de 1810 llamó a la gente con las campanas de la parroquia y dio el Grito de Dolores, que se considera el comienzo de la Guerra de Independencia. Hoy se llama Dolores Hidalgo."
 },
 "Grito de Dolores (16 de septiembre de 1810)": {
+"img": {"src": "img/independencia/grito-de-dolores-16-de-septiembre-de-181.jpg", "alt": "Grito de Dolores (16 de septiembre de 1810)", "cap": "Grito de Dolores. Unzueta.", "url": "https://commons.wikimedia.org/wiki/File:Miguel_Hidalgo_y_Costilla_antes_del_grito_de_Dolores,_pintura_de_Unzueta.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Llamado a la insurrección que hizo el cura Miguel Hidalgo en Dolores. Los historiadores discuten las palabras exactas que dijo. Lo seguro es que convocó a la gente contra el mal gobierno y pidió acabar con los privilegios de los peninsulares. Cada 15 de septiembre se conmemora con el «Grito»."
 },
@@ -84,6 +85,7 @@ window.LUGARES={
 "t": "Allí resistió Morelos el sitio del ejército de Calleja entre febrero y mayo de 1812. Tras setenta y dos días, sin comida ni agua, Morelos rompió el cerco y escapó. Fue una gran victoria moral de la insurgencia."
 },
 "Sitio de Cuautla (1812)": {
+"img": {"src": "img/independencia/sitio-de-cuautla-1812.jpg", "alt": "Sitio de Cuautla (1812)", "cap": "Sitio de Cuautla. Daniel del Valle.", "url": "https://commons.wikimedia.org/wiki/File:Morelos_irrumpe_en_el_sitio_de_Cuautla,_2-5-1812,_Daniel_del_Valle_%26_Buznego_y_C%C3%ADa_(1910).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Del 19 de febrero al 2 de mayo de 1812, el ejército realista de Calleja rodeó la ciudad. Los insurgentes resistieron con la ayuda de la población, entre ellos Hermenegildo Galeana, Mariano Matamoros y Nicolás Bravo. Morelos salió de noche con sus hombres."
 },

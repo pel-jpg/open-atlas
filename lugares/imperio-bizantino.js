@@ -37,6 +37,7 @@ window.LUGARES={
 "t": "Ciudad de Siria que los árabes conquistaron hacia 635, tras el sitio de unos seis meses, con Jalid ibn al-Walid. Heraclio acababa de recuperarla de los persas. La conquista tuvo lugar con una capitulación, con los cristianos manteniendo parte de sus iglesias. Poco después, fue la capital de los omeyas, desde 661."
 },
 "Adrianópolis (378)": {
+"img": {"src": "img/imperio-bizantino/adrianopolis-378.jpg", "alt": "Adrianópolis (378)", "cap": "Adrianópolis. Lodovico Pogliaghi.", "url": "https://commons.wikimedia.org/wiki/File:Lodovico_Pogliaghi_-_Battle_of_Adrianople,_378.png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los godos habían cruzado el Danubio huyendo de los hunos y fueron maltratados por los funcionarios romanos, por lo que se rebelaron. El emperador Valente atacó sin esperar refuerzos y fue derrotado en las cercanías de Adrianópolis. Murió con gran parte de su ejército. Teodosio, su sucesor en Oriente, firmó la paz y asentó a los godos como federados. La batalla es considerada una señal del declive romano."
 },
@@ -73,6 +74,7 @@ window.LUGARES={
 "t": "Un noble visigodo, Atanagildo, se rebeló contra el rey Agila y pidió ayuda a Justiniano. Tropas bizantinas desembarcaron en el sureste de Hispania. Aunque Atanagildo ganó, los bizantinos no se fueron y crearon la provincia de Spania, con capital en Cartagena, en la costa. Los reyes visigodos Leovigildo y Suintila los fueron expulsando. La provincia terminó hacia 624."
 },
 "Yarmuk (636)": {
+"img": {"src": "img/imperio-bizantino/yarmuk-636.jpg", "alt": "Yarmuk (636)", "cap": "Yarmuk. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Hayton_BNF886_9v.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Heraclio reunió un gran ejército, con soldados armenios, georgianos y árabes cristianos, para reconquistar Siria. Los árabes, mandados por Jalid ibn al-Walid, los atrajeron al valle del río Yarmuk. En seis días de batalla, aprovecharon una tormenta de arena y la desorganización bizantina. El ejército bizantino fue destruido. Heraclio, según la tradición, abandonó Siria con las palabras: «Adiós, Siria»."
 },
@@ -93,6 +95,7 @@ window.LUGARES={
 "t": "Los árabes y bereberes cruzaron a Hispania aprovechando las luchas entre nobles visigodos. La derrota del rey Rodrigo cerca del Guadalete dio lugar a una conquista rápida. Ya no había presencia bizantina en la península, pues Suintila había expulsado a los bizantinos de Spania en 624. Muestra la fuerza de la expansión árabe, que había alcanzado todo el Mediterráneo sur."
 },
 "Poitiers (732)": {
+"img": {"src": "img/imperio-bizantino/poitiers-732.jpg", "alt": "Poitiers (732)", "cap": "Poitiers. Charles de Steuben.", "url": "https://commons.wikimedia.org/wiki/File:Steuben_-_Bataille_de_Poitiers.png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Carlos Martel detuvo una incursión musulmana en la Galia, y aumentó el poder de los francos. Para Bizancio, el hecho muestra que el Mediterráneo occidental ya no estaba bajo su control, y que los francos se convertían en la potencia emergente. Carlos Martel fue el abuelo de Carlomagno, cuya coronación imperial en el año 800 desafió la pretensión bizantina de ser el único Imperio romano."
 },
@@ -117,6 +120,7 @@ window.LUGARES={
 "t": "El emperador León III prohibió en torno a 726 el culto a las imágenes de Cristo y de los santos, quizá por influencia del islam o por una reflexión religiosa. Muchos monjes y el papa se opusieron y fueron perseguidos. El segundo concilio de Nicea (787) restauró las imágenes, pero hubo un segundo período iconoclasta. En 843 la emperatriz Teodora las restableció definitivamente, y se celebra la «Fiesta de la Ortodoxia»."
 },
 "Coronación de Carlomagno (800)": {
+"img": {"src": "img/imperio-bizantino/coronacion-de-carlomagno-800.jpg", "alt": "Coronación de Carlomagno (800)", "cap": "Coronación de Carlomagno. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Charlemagne_coronation.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 25 de diciembre del año 800, el papa León III coronó emperador a Carlomagno en Roma. Para los bizantinos, solo podía haber un emperador romano, y en ese momento reinaba una mujer, Irene. Carlomagno propuso casarse con ella, y quedó en nada. En 812 el emperador Miguel I reconoció a Carlomagno, pero como «basileus» de los francos y no de los romanos. La disputa nunca se resolvió del todo."
 },
@@ -137,6 +141,7 @@ window.LUGARES={
 "t": "Había diferencias antiguas entre Roma y Constantinopla sobre la autoridad del papa, el uso del pan ácimo y la fórmula «y del Hijo» (Filioque) en el Credo. En 1054 el legado papal, el cardenal Humberto, depositó en Santa Sofía una bula de excomunión contra el patriarca Miguel Cerulario, quien respondió con otra. La ruptura se consolidó con el tiempo y tras las cruzadas."
 },
 "Manzikert (1071)": {
+"img": {"src": "img/imperio-bizantino/manzikert-1071.jpg", "alt": "Manzikert (1071)", "cap": "Manzikert. 11th century painter.", "url": "https://commons.wikimedia.org/wiki/File:Royal_enthronement_scene_from_the_frontispiece_of_a_gospel_commissioned_by_Gagik-Abbas,_ruler_of_Kars_circa_1060.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El emperador Romano IV Diógenes dirigió un gran ejército a Armenia contra los selyúcidas de Alp Arslan. Parte del ejército, con tropas mercenarias, desertó y la retaguardia, mandada por un rival político, se retiró. Romano fue capturado, aunque el sultán lo trató con respeto. La derrota provocó guerras civiles bizantinas y la llegada de los turcos a Anatolia, el corazón del Imperio."
 },
@@ -153,6 +158,7 @@ window.LUGARES={
 "t": "Los cruzados sitiaron Antioquía durante ocho meses y la tomaron en junio de 1098 gracias a un traidor armenio. Bohemundo de Tarento, un normando, se quedó con la ciudad y fundó un principado, pese a haber jurado entregarla a Alejo I. El emperador reclamó la ciudad durante décadas, y la zona fue objeto de conflicto hasta que Manuel I logró someter al príncipe, en 1158."
 },
 "Miriocéfalo (1176)": {
+"img": {"src": "img/imperio-bizantino/miriocefalo-1176.jpg", "alt": "Miriocéfalo (1176)", "cap": "Miriocéfalo. Dosseman.", "url": "https://commons.wikimedia.org/wiki/File:Istanbul_Military_Museum_Historic_images_Battle_of_Myriokephalon_in_2012_01_6492.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Manuel I Comneno dirigió una gran campaña contra el sultán selyúcida de Rum, Kilich Arslan II, para recuperar Anatolia. En un desfiladero de Miriocéfalo, los turcos atacaron al ejército bizantino, que iba en una larga columna. Fue un desastre militar. Manuel logró negociar la retirada. Aunque no perdió mucho territorio, nunca más pudo emprender una gran ofensiva en Anatolia."
 },

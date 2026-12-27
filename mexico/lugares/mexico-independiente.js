@@ -44,6 +44,7 @@ window.LUGARES={
 "t": "Iturbide volvió del exilio en 1824 y desembarcó en Soto la Marina. Fue detenido, y el 19 de julio el congreso de Tamaulipas ordenó fusilarlo en Padilla."
 },
 "San Juan de Ulúa: salen los españoles (1825)": {
+"img": {"src": "img/mexico-independiente/san-juan-de-ulua-salen-los-espanoles-182.jpg", "alt": "San Juan de Ulúa: salen los españoles (1825)", "cap": "San Juan de Ulúa: salen los españoles. Rodrigo SanSs.", "url": "https://commons.wikimedia.org/wiki/File:Fortaleza_San_Juan_de_Ul%C3%BAa._-_panoramio.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "San Juan de Ulúa, la fortaleza frente a Veracruz, fue el último reducto español en México. Los españoles se rindieron en noviembre de 1825."
 },
@@ -64,6 +65,7 @@ window.LUGARES={
 "t": "Desde 1821 Stephen F. Austin fundó colonias de Estados Unidos en Texas con permiso de las autoridades mexicanas. La ley de colonización de 1824 atrajo a más colonos. Muchos colonos llevaban personas esclavizadas, y la abolición de la esclavitud en México fue uno de los motivos de conflicto. En 1830 el gobierno prohibió nueva inmigración desde Estados Unidos, pero los colonos siguieron llegando."
 },
 "El Álamo (1836)": {
+"img": {"src": "img/mexico-independiente/el-alamo-1836.jpg", "alt": "El Álamo (1836)", "cap": "El Álamo. Moran, Percy, 1862-1935, artist.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_the_Alamo_-_Percy_Moran._LCCN92515472.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Batalla",
 "t": "Del 23 de febrero al 6 de marzo de 1836 el ejército de Santa Anna sitió la misión del Álamo, en San Antonio de Béjar, y la tomó. Murieron sus defensores, entre ellos William Travis y Davy Crockett."
 },
@@ -88,6 +90,7 @@ window.LUGARES={
 "t": "Primera constitución centralista de México. Convirtió los estados en departamentos y creó el Supremo Poder Conservador, un cuarto poder que podía anular las leyes."
 },
 "Desembarco estadounidense en Veracruz (1847)": {
+"img": {"src": "img/mexico-independiente/desembarco-estadounidense-en-veracruz-18.jpg", "alt": "Desembarco estadounidense en Veracruz (1847)", "cap": "Desembarco estadounidense en Veracruz. N. Currier (Firm).", "url": "https://commons.wikimedia.org/wiki/File:Landing_of_the_American_forces_under_Genl._Scott,_at_Vera_Cruz,_March_9th,_1847_LCCN94505112.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 9 de marzo de 1847 el ejército de Winfield Scott desembarcó cerca de Veracruz, la sitió y la tomó el 29 de marzo. Desde allí avanzó hacia la capital por el camino de Puebla."
 },

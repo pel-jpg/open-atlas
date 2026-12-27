@@ -78,10 +78,12 @@ window.LUGARES={
 "t": "El presidente egipcio Nasser nacionalizó el canal de Suez en julio de 1956. Gran Bretaña, Francia e Israel pactaron en secreto un ataque. Israel invadió el Sinaí en octubre, y británicos y franceses lo usaron como pretexto para intervenir. Estados Unidos, que no había sido informado, y la URSS presionaron para que se retiraran. Fue una humillación para las potencias europeas y mostró que las superpotencias eran quienes mandaban."
 },
 "Muro de Berlín (1961)": {
+"img": {"src": "img/guerra-fria/muro-de-berlin-1961.jpg", "alt": "Muro de Berlín (1961)", "cap": "Muro de Berlín. Peter Heinz Junge.", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg", "lic": "CC BY-SA 3.0 de · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Entre 1949 y 1961, unos 2,7 millones de alemanes del este huyeron al oeste a través de Berlín, y muchos eran jóvenes cualificados. En la noche del 12 al 13 de agosto, la RDA cerró la frontera con alambradas, y después construyó un muro de hormigón de unos 155 km alrededor de Berlín Oeste. Al menos 140 personas murieron tratando de cruzarlo. Kennedy visitó la ciudad en 1963: «Ich bin ein Berliner»."
 },
 "Crisis de los misiles (1962)": {
+"img": {"src": "img/guerra-fria/crisis-de-los-misiles-1962.jpg", "alt": "Crisis de los misiles (1962)", "cap": "Crisis de los misiles. CIA.", "url": "https://commons.wikimedia.org/wiki/File:U2_Image_of_Cuban_Missile_Crisis.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Aviones espía U-2 detectaron misiles soviéticos de alcance medio en Cuba. Kennedy anunció el 22 de octubre un bloqueo naval de la isla. El 27 de octubre un U-2 fue derribado. Tras trece días de máxima tensión, Jrushchov aceptó retirar los misiles a cambio de que EE. UU. prometiera no invadir Cuba y, en secreto, retirara sus misiles de Turquía. Se instaló después el «teléfono rojo»."
 },
@@ -91,6 +93,7 @@ window.LUGARES={
 "t": "Se reunieron en Indonesia 29 países de Asia y África, la mayoría recién independizados, con líderes como Nehru, Nasser, Zhou Enlai y Sukarno. Condenaron el colonialismo y declararon su neutralidad respecto a los bloques. Propusieron principios de coexistencia pacífica. Fue el origen del movimiento de los países no alineados, que se constituyó en Belgrado en 1961."
 },
 "Independencia de la India (1947)": {
+"img": {"src": "img/guerra-fria/independencia-de-la-india-1947.jpg", "alt": "Independencia de la India (1947)", "cap": "Independencia de la India. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:PM_Nehru_addresses_the_nation_from_the_Red_Fort_on_15_August_1947.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Gran Bretaña, agotada tras la guerra, concedió la independencia el 15 de agosto de 1947. El país se dividió entre la India, de mayoría hindú, y Pakistán, de mayoría musulmana, con dos partes separadas, el este y el oeste. Se produjeron matanzas y migraciones de unos 14 millones de personas, y murieron cientos de miles. Gandhi fue asesinado en 1948. Nehru fue el primer ministro de la India."
 },
@@ -119,6 +122,7 @@ window.LUGARES={
 "t": "Sukarno proclamó la independencia el 17 de agosto de 1945, tras la rendición japonesa. Los holandeses intentaron recuperar su colonia con dos ofensivas militares. La presión de Estados Unidos, que amenazó con suspender la ayuda del Plan Marshall, y de la ONU, llevó a Países Bajos a reconocer la soberanía en diciembre de 1949. Indonesia es hoy el país con mayor población musulmana del mundo."
 },
 "Primavera de Praga (1968)": {
+"img": {"src": "img/guerra-fria/primavera-de-praga-1968.jpg", "alt": "Primavera de Praga (1968)", "cap": "Primavera de Praga. Published via Swiss embassy in Prague. No artist listed on archive web.", "url": "https://commons.wikimedia.org/wiki/File:Soviet_tanks_-_Hradcany_Square_Prague_-_via_Swiss_embassy_1968-08-21.png", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Alexander Dubček, secretario del Partido Comunista de Checoslovaquia desde enero de 1968, impulsó reformas: libertad de prensa, rehabilitaciones y un «socialismo con rostro humano». Brezhnev temió que se contagiara el resto del bloque. En la noche del 20 al 21 de agosto, unos 200.000 soldados del Pacto de Varsovia, con 2.000 tanques, ocuparon el país. Dubček fue destituido. Empezó la «normalización»."
 },
@@ -168,6 +172,7 @@ window.LUGARES={
 "t": "El 17 de noviembre de 1989 una manifestación estudiantil en Praga fue reprimida por la policía. Siguieron protestas de cientos de miles de personas y una huelga general. El Foro Cívico, dirigido por el dramaturgo Václav Havel, negoció con el gobierno. El Partido Comunista renunció al poder en pocas semanas, sin violencia. Havel fue elegido presidente el 29 de diciembre. Checoslovaquia se dividió pacíficamente en 1993."
 },
 "Revolución rumana (1989)": {
+"img": {"src": "img/guerra-fria/revolucion-rumana-1989.jpg", "alt": "Revolución rumana (1989)", "cap": "Revolución rumana. Vlach facts.", "url": "https://commons.wikimedia.org/wiki/File:PSL_during_the_Romanian_Revolution_of_1989.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras una protesta en Timisoara contra el arresto de un pastor, la represión provocó una revuelta que llegó a Bucarest. El 21 de diciembre, Nicolae Ceaușescu fue abucheado en un mitin. Al día siguiente huyó en helicóptero con su mujer, Elena. Fueron capturados, juzgados rápidamente por un tribunal militar y ejecutados el 25 de diciembre. Murieron más de mil personas en los combates. Fue el único cambio violento en el bloque del este."
 },

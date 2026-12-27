@@ -53,6 +53,7 @@ window.LUGARES={
 "t": "Isla jonia con una gran flota y célebre por su templo de Hera y la obra del túnel de Eupalino. Participó en la revuelta jonia, pero sus naves abandonaron la batalla de Lade. En 479 a. C. los samios pidieron a los griegos que fueran a liberarlos, y la flota de Leotíquidas y Jantipo ganó en la cercana Mícale, el mismo día, según la tradición, que Platea."
 },
 "Sardes incendiada (498 a. C.)": {
+"img": {"src": "img/guerras-medicas/sardes-incendiada-498-a-c.jpg", "alt": "Sardes incendiada (498 a. C.)", "cap": "Sardes incendiada. George Derville Rowlandson.", "url": "https://commons.wikimedia.org/wiki/File:The_burning_of_Sardis_during_the_Ionian_Revolt.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Jonios y atenienses marcharon tierra adentro desde Éfeso y tomaron Sardes por sorpresa, aunque no pudieron conquistar su ciudadela. Un incendio, quizá accidental, destruyó la ciudad baja, formada por casas de caña y adobe, y con ella el templo de Cibeles. Heródoto cuenta que Darío, al enterarse, preguntó quiénes eran los atenienses y ordenó que un criado le repitiera cada día: «Señor, acuérdate de los atenienses»."
 },

@@ -61,14 +61,17 @@ window.LUGARES={
 "t": "Los directores, desprestigiados por la corrupción y las derrotas, buscaron un general. Sieyès preparó un golpe con Napoleón, que acababa de volver de Egipto. El 9 de noviembre (18 de brumario) las Cámaras fueron trasladadas a Saint-Cloud. Al día siguiente Napoleón entró con soldados y fue recibido con gritos en el Consejo de los Quinientos. Su hermano Luciano lo salvó. Se creó un Consulado, con Napoleón como Primer Cónsul."
 },
 "Coronación imperial (1804)": {
+"img": {"src": "img/napoleon-congreso-viena/coronacion-imperial-1804.jpg", "alt": "Coronación imperial (1804)", "cap": "Coronación imperial. Jacques-Louis David / Georges Rouget.", "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Coronation_of_Napoleon_(1805-1807).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 2 de diciembre de 1804, en Notre-Dame, Napoleón se coronó a sí mismo y después coronó a Josefina. El papa Pío VII, venido de Roma, bendijo la ceremonia pero no la coronación. Un plebiscito había aprobado el Imperio. Jacques-Louis David pintó el momento. Con este acto, Napoleón se presentaba como heredero de Carlomagno y de la Revolución a la vez."
 },
 "Marengo (1800)": {
+"img": {"src": "img/napoleon-congreso-viena/marengo-1800.jpg", "alt": "Marengo (1800)", "cap": "Marengo. Louis-François, Baron Lejeune.", "url": "https://commons.wikimedia.org/wiki/File:Bataille_de_Marengo,_14_juin_1800,_par_Louis-Fran%C3%A7ois,_Baron_Lejeune_(Ch%C3%A2teau_de_Versailles).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Napoleón cruzó el Gran San Bernardo con 40.000 hombres, un paso que David retrató en un cuadro. Sorprendió a los austríacos en el norte de Italia. En Marengo, el 14 de junio, estuvo a punto de perder: llegó el general Desaix y su carga cambió el resultado, aunque murió. Austria pidió un armisticio. La victoria consolidó la posición de Napoleón como Primer Cónsul."
 },
 "Paz de Amiens (1802)": {
+"img": {"src": "img/napoleon-congreso-viena/paz-de-amiens-1802.jpg", "alt": "Paz de Amiens (1802)", "cap": "Paz de Amiens. Jules-Claude Ziegler.", "url": "https://commons.wikimedia.org/wiki/File:La_Paix_d%27Amiens_de_Jules-Claude_Ziegler_(1853).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Después de diez años de guerras, Francia y Gran Bretaña firmaron la paz en marzo de 1802. Gran Bretaña devolvió casi todas sus conquistas coloniales. Duró muy poco, por las ambiciones de Napoleón en Italia, Suiza y Holanda, y por el rechazo británico a abandonar Malta. En mayo de 1803 la guerra se reanudó y no terminó hasta 1815."
 },
@@ -77,10 +80,12 @@ window.LUGARES={
 "t": "Tras las victorias de Marengo y Hohenlinden, Austria firmó la paz en febrero de 1801. Reconoció la orilla izquierda del Rin como frontera de Francia y las repúblicas hermanas de Italia. Los príncipes alemanes que perdieron tierras recibieron compensación, a costa de territorios eclesiásticos y ciudades libres. Esta reorganización redujo el Sacro Imperio de más de 300 Estados a unos 40."
 },
 "Trafalgar (1805)": {
+"img": {"src": "img/napoleon-congreso-viena/trafalgar-1805.jpg", "alt": "Trafalgar (1805)", "cap": "Trafalgar. J. M. W. Turner.", "url": "https://commons.wikimedia.org/wiki/File:Turner,_The_Battle_of_Trafalgar_(1822).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 21 de octubre de 1805, cerca del cabo de Trafalgar, la flota franco-española de Villeneuve y Gravina, con 33 navíos, se enfrentó a la de Nelson, con 27. Nelson atacó con dos columnas perpendiculares a la línea enemiga. Murió de un disparo, pero la flota aliada perdió 22 barcos. Napoleón abandonó el plan de invadir Inglaterra. En España, murió Churruca y otros marinos."
 },
 "Austerlitz (1805)": {
+"img": {"src": "img/napoleon-congreso-viena/austerlitz-1805.jpg", "alt": "Austerlitz (1805)", "cap": "Austerlitz. François Gérard.", "url": "https://commons.wikimedia.org/wiki/File:La_bataille_d%27Austerlitz._2_decembre_1805_(Fran%C3%A7ois_G%C3%A9rard).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 2 de diciembre de 1805, Napoleón se enfrentó en Moravia a los ejércitos de Rusia y de Austria, con los dos emperadores presentes. Debilitó deliberadamente su flanco derecho para atraer al enemigo, que dejó su centro. Napoleón atacó la meseta de Pratzen y dividió a los aliados. Fue su mayor victoria. Austria firmó la paz de Presburgo, y Rusia se retiró."
 },
@@ -89,6 +94,7 @@ window.LUGARES={
 "t": "Napoleón creó la Confederación del Rin, formada por 16 Estados alemanes bajo su protección, que abandonaron el Imperio. El 6 de agosto de 1806, Francisco II renunció al título de emperador del Sacro Imperio Romano Germánico, que existía desde Otón I (962), y se quedó como emperador de Austria (Francisco I). Con ello desapareció una institución de más de 800 años."
 },
 "Jena y Auerstedt (1806)": {
+"img": {"src": "img/napoleon-congreso-viena/jena-y-auerstedt-1806.jpg", "alt": "Jena y Auerstedt (1806)", "cap": "Jena y Auerstedt. Horace Vernet.", "url": "https://commons.wikimedia.org/wiki/File:E.Jean.Horace.Vernet.Battleof.Jena1836.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Prusia había declarado la guerra a Francia. El 14 de octubre de 1806, Napoleón derrotó a una parte del ejército prusiano en Jena, y el mariscal Davout, con una fuerza menor, venció al grueso en Auerstedt. Napoleón entró en Berlín el 27 de octubre. Prusia perdió la mitad de su territorio en Tilsit y quedó muy debilitada, lo que llevó a reformas militares y administrativas."
 },
@@ -98,6 +104,7 @@ window.LUGARES={
 "t": "En junio de 1807, Napoleón atacó a los rusos del general Bennigsen, que cruzaban el río Alle, en Prusia Oriental, y los derrotó, el 14 de junio. Fue una victoria en el aniversario de Marengo. El zar Alejandro I pidió negociar. Se reunieron en una balsa en el río Niemen, en Tilsit. Francia y Rusia se aliaron brevemente."
 },
 "Paz de Tilsit (1807)": {
+"img": {"src": "img/napoleon-congreso-viena/paz-de-tilsit-1807.jpg", "alt": "Paz de Tilsit (1807)", "cap": "Paz de Tilsit. Adolphe Roehn.", "url": "https://commons.wikimedia.org/wiki/File:Tilsitz_1807.JPG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Napoleón y el zar Alejandro I negociaron en julio de 1807 en una balsa en el río Niemen. Prusia perdió la mitad de su territorio, con el que Napoleón creó el Gran Ducado de Varsovia y el reino de Westfalia para su hermano Jerónimo. Rusia aceptó el bloqueo continental contra Gran Bretaña. La alianza se rompió cuando Rusia siguió comerciando con ingleses."
 },
@@ -106,10 +113,12 @@ window.LUGARES={
 "t": "Napoleón aprovechó un motín en Aranjuez, que había depuesto a Godoy y hecho abdicar a Carlos IV a favor de su hijo Fernando VII, para atraer a toda la familia real a Bayona. Allí hizo que Fernando devolviera la corona a su padre, y este la cediera a Napoleón en mayo de 1808. Nombró rey a su hermano José. Los españoles no aceptaron."
 },
 "Levantamiento del 2 de mayo (1808)": {
+"img": {"src": "img/napoleon-congreso-viena/levantamiento-del-2-de-mayo-1808.jpg", "alt": "Levantamiento del 2 de mayo (1808)", "cap": "Levantamiento del 2 de mayo. Francisco Goya.", "url": "https://commons.wikimedia.org/wiki/File:Carga_de_los_mamelucos_restaurado.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los franceses estaban llevándose de Madrid a los últimos miembros de la familia real. El pueblo, ante el palacio, se sublevó. Murat reprimió la revuelta con caballería e infantería, y fusiló a los prisioneros en la Moncloa y el Prado esa noche. Goya los pintó en «El 2 de mayo de 1808» y «Los fusilamientos del 3 de mayo». Los levantamientos se extendieron por España."
 },
 "Bailén (1808)": {
+"img": {"src": "img/napoleon-congreso-viena/bailen-1808.jpg", "alt": "Bailén (1808)", "cap": "Bailén. José Casado del Alisal.", "url": "https://commons.wikimedia.org/wiki/File:La_Rendici%C3%B3n_de_Bail%C3%A9n_(Casado_del_Alisal).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Una división francesa de unos 20.000 hombres, dirigida por el general Dupont, fue atacada por el ejército de Castaños y Reding en Bailén, Jaén, en pleno julio, con un calor fortísimo. Dupont se rindió el 22 de julio. Fue la primera capitulación de un ejército napoleónico. José I abandonó Madrid. La noticia animó a otros pueblos europeos contra Napoleón."
 },
@@ -118,6 +127,7 @@ window.LUGARES={
 "t": "Wellington ordenó construir en secreto tres líneas de fortificaciones, con 152 fuertes, entre el Tajo y el Atlántico, para defender Lisboa. Cuando el mariscal Masséna llegó, en octubre de 1810, no pudo pasar. Los franceses se quedaron ante las líneas durante meses, sin provisiones porque los portugueses habían aplicado la política de tierra quemada. En marzo de 1811 se retiraron."
 },
 "Wagram (1809)": {
+"img": {"src": "img/napoleon-congreso-viena/wagram-1809.jpg", "alt": "Wagram (1809)", "cap": "Wagram. Horace Vernet.", "url": "https://commons.wikimedia.org/wiki/File:Napoleon_Wagram.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Austria, animada por los problemas de Napoleón en España, atacó de nuevo. Napoleón tomó Viena y cruzó el Danubio, y tras un primer fracaso en Aspern-Essling, ganó en Wagram (5-6 de julio). Fue una de las batallas más grandes hasta entonces, con unos 300.000 hombres. La paz de Schönbrunn quitó a Austria territorios. Napoleón se casó después con la archiduquesa María Luisa."
 },
@@ -126,6 +136,7 @@ window.LUGARES={
 "t": "Napoleón decretó en mayo de 1809 la anexión de los Estados Pontificios, y proclamó a Roma segunda ciudad del Imperio. El papa Pío VII lo excomulgó, y fue arrestado por las tropas francesas en julio y llevado a Savona y después a Fontainebleau. Estuvo prisionero cinco años. Regresó a Roma en 1814."
 },
 "Cruce del Niemen (1812)": {
+"img": {"src": "img/napoleon-congreso-viena/cruce-del-niemen-1812.jpg", "alt": "Cruce del Niemen (1812)", "cap": "Cruce del Niemen. artists CLARK, John Heaveside, dit Waterloo Clark (c.1770-1863) and DU.", "url": "https://commons.wikimedia.org/wiki/File:Crossing_the_Neman_in_Russia_1812_by_Clark.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 24 de junio de 1812, la Grande Armée, con unos 600.000 soldados de Francia y sus aliados, cruzó el Niemen e invadió Rusia. Napoleón quería forzar al zar a aceptar el bloqueo continental. Los rusos se retiraron hacia el interior sin presentar una gran batalla. Con el calor, las enfermedades y el hambre, el ejército perdió miles de hombres antes de la primera gran batalla."
 },
@@ -135,14 +146,17 @@ window.LUGARES={
 "t": "El 7 de septiembre de 1812, Napoleón y el general ruso Kutúzov se enfrentaron cerca de Moscú. Murieron o fueron heridos unos 70.000 hombres en un día. Los franceses tomaron las posiciones rusas, pero Napoleón no usó a la Guardia Imperial para rematar. Kutúzov se retiró en orden. Tolstói describió la batalla en «Guerra y paz»."
 },
 "Moscú incendiada (1812)": {
+"img": {"src": "img/napoleon-congreso-viena/moscu-incendiada-1812.jpg", "alt": "Moscú incendiada (1812)", "cap": "Moscú incendiada. A. Smirnov (Смирнов А.Ф.).", "url": "https://commons.wikimedia.org/wiki/File:Fire_of_Moscow_1812.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Napoleón entró en Moscú el 14 de septiembre y la encontró casi vacía. Poco después se declararon incendios que destruyeron gran parte de la ciudad, probablemente provocados por los rusos. El zar no quiso negociar. Napoleón esperó cinco semanas una respuesta y finalmente, el 19 de octubre, inició la retirada, justo antes de la llegada del invierno."
 },
 "Berezina (1812)": {
+"img": {"src": "img/napoleon-congreso-viena/berezina-1812.jpg", "alt": "Berezina (1812)", "cap": "Berezina. Bogdan Willewalde.", "url": "https://commons.wikimedia.org/wiki/File:B._Willewalde-Crossing_the_Berezina_in_1812.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Durante la retirada, los rusos intentaron cortar el paso del río Berezina. Los ingenieros franceses, con el general Éblé, construyeron puentes en pocas horas con agua helada. Unos 40.000 soldados cruzaron entre el 26 y el 29 de noviembre, pero miles de rezagados murieron ahogados o por el fuego ruso. De los 600.000 hombres que entraron en Rusia, solo unos 100.000 volvieron."
 },
 "Leipzig (1813)": {
+"img": {"src": "img/napoleon-congreso-viena/leipzig-1813.jpg", "alt": "Leipzig (1813)", "cap": "Leipzig. Johann Peter Krafft.", "url": "https://commons.wikimedia.org/wiki/File:Declaration_of_victory_after_the_Battle_of_Leipzig,_1813_(by_Johann_Peter_Krafft).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La «batalla de las Naciones», del 16 al 19 de octubre de 1813, reunió a más de 500.000 soldados de Rusia, Prusia, Austria y Suecia contra Napoleón y sus aliados. Fue la mayor batalla hasta la Primera Guerra Mundial. Los sajones pasaron al bando aliado en pleno combate. Napoleón se retiró y perdió Alemania. La Confederación del Rin se disolvió."
 },
@@ -152,6 +166,7 @@ window.LUGARES={
 "t": "El 21 de junio de 1813, Wellington derrotó cerca de Vitoria al ejército de José Bonaparte y Jourdan. Los franceses abandonaron su equipaje, la caja y gran parte del botín español, y los soldados aliados se dedicaron al saqueo. Fue la derrota final de José I, que dejó España. Beethoven compuso «La victoria de Wellington» sobre la batalla."
 },
 "Abdicación (1814)": {
+"img": {"src": "img/napoleon-congreso-viena/abdicacion-1814.jpg", "alt": "Abdicación (1814)", "cap": "Abdicación. Paul Delaroche.", "url": "https://commons.wikimedia.org/wiki/File:DelarocheNapoleon.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los aliados entraron en París el 31 de marzo de 1814. Los mariscales se negaron a continuar la lucha. El Senado declaró destronado a Napoleón. Abdicó en Fontainebleau el 6 de abril a favor de su hijo, pero los aliados no lo aceptaron, y el 11 firmó una abdicación incondicional. Los Borbones volvieron al trono con Luis XVIII. Napoleón intentó suicidarse con veneno, sin éxito."
 },
@@ -164,6 +179,7 @@ window.LUGARES={
 "t": "El 18 de junio de 1815, Napoleón atacó al ejército anglo-holandés de Wellington cerca de Bruselas. Una lluvia previa retrasó la artillería. La caballería francesa cargó varias veces sin romper los cuadros de infantería. Los prusianos de Blücher llegaron por el este a media tarde. La Guardia Imperial retrocedió y el ejército se desorganizó. Napoleón abdicó de nuevo y los británicos lo deportaron a Santa Elena, donde murió en 1821."
 },
 "Congreso de Viena (1814–1815)": {
+"img": {"src": "img/napoleon-congreso-viena/congreso-de-viena-18141815.jpg", "alt": "Congreso de Viena (1814–1815)", "cap": "Congreso de Viena. After Jean-Baptiste Isabey.", "url": "https://commons.wikimedia.org/wiki/File:Congress_of_Vienna.PNG", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Entre septiembre de 1814 y junio de 1815, los delegados de las potencias, con Metternich (Austria), Castlereagh (Gran Bretaña), Hardenberg (Prusia), Alejandro I (Rusia) y Talleyrand (Francia), rediseñaron Europa. Aplicaron los principios de legitimidad de las dinastías y equilibrio entre potencias. Se creó la Confederación Germánica y el Reino de los Países Bajos. «El congreso baila, pero no avanza», se dijo. Después se formó la Santa Alianza para vigilar las ideas liberales."
 }

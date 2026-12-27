@@ -68,10 +68,12 @@ window.LUGARES={
 "t": "Ciudad del Ródano, sede de un arzobispo muy influyente, el de Lyon, que era primado de las Galias. Tras el reparto de Verdún, en 843, quedó dentro del reino de Lotario, la Francia media, y más tarde fue parte del reino de Borgoña. Era un centro de comunicaciones por el Ródano y el Saona, y tenía una escuela catedralicia."
 },
 "Clodoveo se bautiza en Reims (496)": {
+"img": {"src": "img/carolingio/clodoveo-se-bautiza-en-reims-496.jpg", "alt": "Clodoveo se bautiza en Reims (496)", "cap": "Clodoveo se bautiza en Reims. Daniel VILLAFRUELA.", "url": "https://commons.wikimedia.org/wiki/File:Arles-%C3%89glise_Saint_Trophime-Bapt%C3%AAme_de_Clovis-20200306.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El rey de los francos se casó con la católica Clotilde y, según Gregorio de Tours, prometió bautizarse si vencía en una batalla contra los alamanes. Fue bautizado por el obispo Remigio. Su conversión al catolicismo, y no al arrianismo como otros reyes germanos, le dio el apoyo de la Iglesia y de la población galorromana. La fecha exacta se discute entre 496 y 508."
 },
 "Vouillé (507)": {
+"img": {"src": "img/carolingio/vouille-507.jpg", "alt": "Vouillé (507)", "cap": "Vouillé. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Battle_between_Clovis_and_the_Visigoths.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Clodoveo atacó a los visigodos arrianos con el apoyo de los obispos católicos de la Galia. En la batalla, cerca de Poitiers, derrotó a Alarico II. Los francos se quedaron con Aquitania y los visigodos conservaron solo Septimania. La victoria hizo de Clodoveo el monarca más poderoso de Occidente. El emperador de Oriente le concedió el título honorífico de cónsul."
 },
@@ -99,6 +101,7 @@ window.LUGARES={
 "t": "Tras la muerte de Luis el Piadoso, sus hijos lucharon por la herencia. Luis el Germánico y Carlos el Calvo se aliaron contra Lotario con los Juramentos de Estrasburgo (842), escritos en lengua romance y germánica. En Verdún, Carlos recibió la Francia occidental, Luis la oriental, y Lotario la franja central, con las ciudades imperiales de Aquisgrán y Roma. Esa división está en el origen de Francia y Alemania."
 },
 "Carlomagno, rey (768)": {
+"img": {"src": "img/carolingio/carlomagno-rey-768.jpg", "alt": "Carlomagno, rey (768)", "cap": "Carlomagno, rey. Albrecht Dürer.", "url": "https://commons.wikimedia.org/wiki/File:Charlemagne-by-Durer.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Pipino el Breve, que había sido el primer rey carolingio, dividió el reino entre sus hijos Carlos y Carlomán. Los dos hermanos se llevaron mal. Cuando Carlomán murió en 771, Carlos se hizo con todo el reino ignorando a los hijos de su hermano. Gobernó como rey de los francos hasta el año 800 y expandió sus dominios por Italia, Sajonia y la Marca Hispánica."
 }

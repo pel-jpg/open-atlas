@@ -61,6 +61,7 @@ window.LUGARES={
 "t": "Orestes, general romano, había colocado en el trono a su hijo Rómulo, un adolescente apodado «Augústulo» (el emperadorcito). Odoacro, jefe de tropas germánicas que pedían tierras, mató a Orestes y depuso al joven, a quien dejó vivir con una pensión. Envió las insignias a Constantinopla y gobernó Italia como «rey». Para los romanos de entonces fue un cambio gradual y no un final."
 },
 "Clodoveo vence en Vouillé (507)": {
+"img": {"src": "img/caida-imperio-romano/clodoveo-vence-en-vouille-507.jpg", "alt": "Clodoveo vence en Vouillé (507)", "cap": "Clodoveo vence en Vouillé. Edme Bouchardon.", "url": "https://commons.wikimedia.org/wiki/File:Visigoths_Attacking_Clovis_I_as_He_Kills_Alaric_II_-_Edme_Bouchardon.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los francos de Clodoveo, convertido al catolicismo, atacaron a los visigodos arrianos de Alarico II, que reinaba en Tolosa. En la batalla de Vouillé, cerca de Poitiers, Alarico murió. Los visigodos perdieron casi toda la Galia, salvo la franja de Septimania, y trasladaron su centro de poder a Hispania. Los ostrogodos de Italia, aliados de los visigodos, evitaron que los francos llegaran al Mediterráneo."
 },

@@ -98,6 +98,7 @@ window.LUGARES={
 "t": "Francisco I sitió Pavía, en el Milanesado, con un gran ejército. El 24 de febrero de 1525, los imperiales, con arcabuceros españoles y lansquenetes alemanes, atacaron su campamento. La caballería pesada francesa fue desbaratada por los arcabuces. Francisco I fue capturado, y se dice que escribió «todo se ha perdido, menos el honor». Firmó en Madrid un tratado que no cumplió al ser liberado."
 },
 "Saco de Roma (1527)": {
+"img": {"src": "img/carlos-v-felipe-ii/saco-de-roma-1527.jpg", "alt": "Saco de Roma (1527)", "cap": "Saco de Roma. Johannes Lingelbach.", "url": "https://commons.wikimedia.org/wiki/File:Sack_of_Rome_of_1527_by_Johannes_Lingelbach_17th_century.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Un ejército imperial de unos 20.000 hombres, entre lansquenetes alemanes, españoles e italianos, sin cobrar y con el mando perdido tras la muerte del duque de Borbón, entró en Roma el 6 de mayo. Hubo miles de muertos, saqueo de iglesias y palacios. El papa Clemente VII, aliado de Francia, se refugió en el castillo de Sant'Angelo. Carlos V lamentó los hechos, pero se benefició políticamente."
 },
@@ -107,18 +108,22 @@ window.LUGARES={
 "t": "Solimán el Magnífico, que había vencido a los húngaros en Mohács, llegó a Viena con unos 120.000 hombres. La ciudad tenía unos 20.000 defensores. Las lluvias dificultaron el transporte de la artillería, y los turcos se retiraron tras tres semanas, a mediados de octubre. Fue el primer gran fracaso otomano en el centro de Europa. Volvieron en 1532, pero Carlos V reunió un gran ejército."
 },
 "Túnez (1535)": {
+"img": {"src": "img/carlos-v-felipe-ii/tunez-1535.jpg", "alt": "Túnez (1535)", "cap": "Túnez. Jan Cornelisz Vermeyen(cartoon creator) y Pieter Coecke van Aelst (car.", "url": "https://commons.wikimedia.org/wiki/File:Real_Alc%C3%A1zar._Sala_de_los_Tapices._Pa%C3%B1o_IX._Toma_de_T%C3%BAnez_(detalle).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El corsario Barbarroja, jefe de la flota otomana, se había apoderado de Túnez. Carlos V dirigió en persona una gran expedición de cientos de barcos y unos 30.000 hombres. Tomaron La Goleta y entraron en Túnez, que fue saqueada. Carlos liberó a unos 20.000 cristianos cautivos. Repuso al sultán Muley Hasán como vasallo. Fue su mayor éxito contra los turcos, aunque en 1541 fracasó en Argel."
 },
 "Mühlberg (1547)": {
+"img": {"src": "img/carlos-v-felipe-ii/muhlberg-1547.jpg", "alt": "Mühlberg (1547)", "cap": "Mühlberg. Titian.", "url": "https://commons.wikimedia.org/wiki/File:Carlos_V_en_M%C3%BChlberg,_by_Titian,_from_Prado_in_Google_Earth.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Carlos V, que había pospuesto durante años la guerra contra la Liga de Esmalcalda, atacó cuando se dividió entre los protestantes. El 24 de abril de 1547 cruzó el río Elba por sorpresa y derrotó al elector Juan Federico de Sajonia. Tiziano pintó el famoso retrato ecuestre del emperador. Pese a la victoria, Carlos no logró devolver Alemania al catolicismo. Por la Paz de Augsburgo tuvo que aceptar la división religiosa."
 },
 "Paz de Augsburgo (1555)": {
+"img": {"src": "img/carlos-v-felipe-ii/paz-de-augsburgo-1555.jpg", "alt": "Paz de Augsburgo (1555)", "cap": "Paz de Augsburgo. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Peace-of-augsburg_1555.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Carlos V encargó a su hermano Fernando la negociación. El acuerdo estableció el principio «cuius regio, eius religio»: cada príncipe elegía entre catolicismo y luteranismo y sus súbditos debían seguirlo o emigrar. Excluía a los calvinistas y a los anabaptistas. Las ciudades imperiales podían tener las dos religiones. Terminó con la política de unidad religiosa del Imperio y duró hasta la guerra de los Treinta Años."
 },
 "Abdicación de Carlos V (1555–56)": {
+"img": {"src": "img/carlos-v-felipe-ii/abdicacion-de-carlos-v-155556.jpg", "alt": "Abdicación de Carlos V (1555–56)", "cap": "Abdicación de Carlos V. Frans Francken the Younger.", "url": "https://commons.wikimedia.org/wiki/File:Francken_II,_Frans_-_Allegory_on_the_Abdication_of_Emperor_Charles_V_in_Brussels,_25_October_1555,_-_c._1620.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Cansado y enfermo de gota, Carlos V abdicó en una ceremonia emotiva en Bruselas en octubre de 1555, cediendo los Países Bajos a su hijo Felipe. En enero de 1556 le cedió las coronas de Castilla y Aragón, y a su hermano Fernando, el Imperio. Se retiró al monasterio de Yuste, en Extremadura, donde murió el 21 de septiembre de 1558. Así se separaron las ramas española y austríaca de los Habsburgo."
 },
@@ -127,18 +132,22 @@ window.LUGARES={
 "t": "Felipe II dirigió desde Bruselas la guerra contra Francia. El duque de Saboya, con tropas españolas, flamencas e inglesas, sitió San Quintín. El 10 de agosto, día de San Lorenzo, derrotó al ejército de socorro francés. Felipe prometió levantar un monasterio en honor del santo si vencía: es El Escorial, cuyo plano recuerda una parrilla, instrumento del martirio de San Lorenzo. La paz de Cateau-Cambrésis (1559) cerró el conflicto."
 },
 "Lepanto (1571)": {
+"img": {"src": "img/carlos-v-felipe-ii/lepanto-1571.jpg", "alt": "Lepanto (1571)", "cap": "Lepanto. Unidentified painter.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Lepanto_1571.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La Liga Santa, formada por España, Venecia y el papa, reunió unas 200 galeras. El 7 de octubre se enfrentó a la flota otomana en el golfo de Lepanto. Don Juan de Austria, hermano de Felipe II, la mandó. Las galeazas venecianas, con cañones, rompieron la formación turca. Los turcos perdieron más de 200 barcos y unos 30.000 hombres. Cervantes, herido, perdió el uso de la mano izquierda. Los otomanos rehicieron la flota al año siguiente."
 },
 "Saqueo de Amberes (1576)": {
+"img": {"src": "img/carlos-v-felipe-ii/saqueo-de-amberes-1576.jpg", "alt": "Saqueo de Amberes (1576)", "cap": "Saqueo de Amberes. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:The_Spanish_fury_in_Antwerp_in_1576.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tropas españolas de Flandes llevaban años sin cobrar, pues la Corona había declarado la bancarrota. Se amotinaron y el 4 de noviembre atacaron Amberes, la ciudad más rica del norte. En tres días murieron unas 7.000 personas y se destruyeron cientos de casas. El hecho, llamado la «Furia española», unió contra Felipe II a las provincias católicas y protestantes en la Pacificación de Gante. Amberes perdió su lugar como centro financiero."
 },
 "Anexión de Portugal (1580)": {
+"img": {"src": "img/carlos-v-felipe-ii/anexion-de-portugal-1580.jpg", "alt": "Anexión de Portugal (1580)", "cap": "Anexión de Portugal. Sofonisba Anguissola.", "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El rey Sebastián murió en 1578 en Alcazarquivir, y su sucesor, el cardenal Enrique, en 1580. Felipe II, hijo de Isabel de Portugal, reclamó el trono. Obtuvo apoyo de la nobleza y del alto clero, con dinero. El duque de Alba invadió Portugal y venció en Alcántara. En las Cortes de Tomar (1581) Felipe II juró respetar las leyes portuguesas. Así controló un vasto imperio colonial en Brasil, África y Asia."
 },
 "Armada Invencible (1588)": {
+"img": {"src": "img/carlos-v-felipe-ii/armada-invencible-1588.jpg", "alt": "Armada Invencible (1588)", "cap": "Armada Invencible. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:English_Ships_and_the_Spanish_Armada,_August_1588_RMG_BHC0262.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Felipe II quiso invadir Inglaterra para castigar el apoyo de Isabel I a los rebeldes holandeses. La Armada, de unos 130 barcos mandados por el duque de Medina Sidonia, debía recoger al ejército de Farnesio en Flandes. Los ingleses la atacaron con brulotes frente a Calais y en Gravelinas. Los temporales la empujaron al norte. Muchas naves naufragaron en Escocia e Irlanda al regresar. Se perdieron unas 60 naves."
 },

@@ -12,10 +12,12 @@ window.LUGARES={
 "t": "Sanlúcar de Barrameda, en la desembocadura del Guadalquivir. El 20 de septiembre de 1519 salió la expedición de Magallanes, con cinco naves y unos 240 hombres. Tras el paso del estrecho, Magallanes murió en Filipinas, en 1521, y Juan Sebastián Elcano regresó con la nave Victoria, el 6 de septiembre de 1522, con 18 hombres. Fue la primera vuelta al mundo."
 },
 "Calicut": {
+"img": {"src": "img/descubrimientos/calicut.jpg", "alt": "Calicut", "cap": "Calicut. Roque Gameiro.", "url": "https://commons.wikimedia.org/wiki/File:A_chegada_de_Vasco_da_Gama_a_Calicute_em_1498.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Puerto de la costa de Malabar, en el sur de la India, gran centro de comercio de pimienta y especias, que gobernaba el zamorín. Vasco da Gama llegó el 20 de mayo de 1498, tras diez meses de viaje, con 170 hombres. Los comerciantes musulmanes se opusieron, y los regalos portugueses parecieron pobres. Pero abrió la ruta marítima a la India, con gran beneficio."
 },
 "Molucas (islas de las Especias)": {
+"img": {"src": "img/descubrimientos/molucas-islas-de-las-especias.jpg", "alt": "Molucas (islas de las Especias)", "cap": "Molucas. Diego Ribiera.", "url": "https://commons.wikimedia.org/wiki/File:Spice_Islands_1518_map.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Archipiélago de Indonesia, único lugar de producción de clavo y de nuez moscada, que en Europa valían como oro. Los portugueses llegaron en 1512, y los españoles, con Elcano, en 1521. Con el Tratado de Zaragoza (1529), Carlos V renunció a sus derechos a cambio de 350.000 ducados. Los holandeses, después, se hicieron con el comercio."
 },
@@ -64,6 +66,7 @@ window.LUGARES={
 "t": "El castillo de San Jorge de la Mina, fundado por los portugueses en 1482 en la costa de Guinea, hoy Ghana, fue la primera fortaleza europea en el África subsahariana, para el comercio del oro. Más tarde se usó en el comercio de esclavos. Los holandeses lo tomaron en 1637. Es Patrimonio de la Humanidad."
 },
 "Ceuta": {
+"img": {"src": "img/descubrimientos/ceuta.jpg", "alt": "Ceuta", "cap": "Ceuta. HombreDHojalata.", "url": "https://commons.wikimedia.org/wiki/File:Infante_D._Henrique_na_conquista_de_Ceuta,_s.XV.JPG", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Los portugueses de Juan I la conquistaron el 21 de agosto de 1415, con una gran expedición con sus hijos, entre ellos Enrique el Navegante. Fue su primera conquista en África y el comienzo de su expansión. Tenía un mercado de caravanas. Con el tiempo, la ciudad se hizo española, tras la Unión Ibérica, y quedó en la Corona de España en 1668."
 },
@@ -134,6 +137,7 @@ window.LUGARES={
 "t": "Tras cruzar el Pacífico, donde pasaron hambre y escorbuto durante más de tres meses, la expedición llegó a Filipinas. Magallanes se alió con el rey de Cebú, Humabón, y quiso someter a su rival, Lapu-Lapu, en Mactán. El 27 de abril de 1521 atacó con unos 50 hombres. Las armas de fuego no sirvieron en las aguas poco profundas, y murió con varios compañeros."
 },
 "Elcano regresa (1522)": {
+"img": {"src": "img/descubrimientos/elcano-regresa-1522.jpg", "alt": "Elcano regresa (1522)", "cap": "Elcano regresa. Armando-Martin.", "url": "https://commons.wikimedia.org/wiki/File:Azulejo_conmemora_primera_circunnavegacion_mundial.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras la muerte de Magallanes, Juan Sebastián Elcano asumió el mando. Llegó a las Molucas, cargó clavo y volvió por el Índico y el cabo de Buena Esperanza, evitando las naves portuguesas. La Victoria llegó a Sanlúcar el 6 de septiembre de 1522, con 18 hombres de los 240 que habían salido. Antonio Pigafetta escribió la crónica. Habían perdido un día en el calendario, lo que sorprendió a todos."
 }

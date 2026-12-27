@@ -2,3 +2,17 @@ Toma de la Bastilla (14 jul. 1789) | ERROR RuntimeError('Commons no responde con
 Constitución de 1791 | Konstytucja 3 Maja.jpg | Public domain
 París: caída del rey (1792) y ejecución (1793) | ERROR RuntimeError('Commons no responde con datos')
 Tolón: sitio de Napoleón (1793) | Napoleon à Toulon par Edouard Detaille.jpg | Public domain
+Toma de la Bastilla (14 jul. 1789) | Prise de la Bastille clean.jpg | Public domain
+París: caída del rey (1792) y ejecución (1793) | Jacques Bertaux - La Journée du 10 août (1792).jpg | Public domain
+Juramento del Juego de Pelota (1789) | ERROR RuntimeError('Commons no responde con datos')
+Varennes: el rey es detenido (jun. 1791) | FlighttoVarennesKingLouisXVI.jpg | Public domain
+Valmy (20 sep. 1792) | Valmy Battle painting.jpg | Public domain
+Jemappes (6 nov. 1792) | ERROR RuntimeError('Commons no responde con datos')
+Maguncia (oct. 1792) | Die Belagerung von 1793 a.jpg | Public domain
+Vendée: Cholet (oct. 1793) | ERROR RuntimeError('Commons no responde con datos')
+Lyon sometida (oct. 1793) | Siege of Lyon (1793).jpg | Public domain
+Fleurus (26 jun. 1794) | Bataille de Fleurus 1794.JPG | Public domain
+Robespierre cae (27 jul. 1794) | The arrest of Robespierre cropped.jpg | Public domain
+Arcole (nov. 1796) | Gros, Antoine-Jean, baron - Napoleon Bonaparte on the Bridge at Arcole.jpg | Public domain
+Campo Formio (oct. 1797) | ERROR RuntimeError('Commons no responde con datos')
+18 de brumario (nov. 1799) | Bouchot - Le general Bonaparte au Conseil des Cinq-Cents.jpg | Public domain

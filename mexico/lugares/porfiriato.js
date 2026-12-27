@@ -33,6 +33,7 @@ window.LUGARES={
 "t": "En 1899 el estadounidense William C. Greene fundó la Cananea Consolidated Copper Company, en Sonora. Se volvió una de las mayores minas de cobre del mundo y atrajo a miles de trabajadores."
 },
 "Fundidora de Monterrey (1900)": {
+"img": {"src": "img/porfiriato/fundidora-de-monterrey-1900.jpg", "alt": "Fundidora de Monterrey (1900)", "cap": "Fundidora de Monterrey. Fotografía a cargo de la comisión encargada de obsequiar a los delegad.", "url": "https://commons.wikimedia.org/wiki/File:Fundidora_de_Monterrey.jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La Fundidora de Fierro y Acero de Monterrey se fundó en 1900 con capital mexicano y extranjero, y empezó a producir en 1903. Fue la primera siderúrgica integrada de América Latina."
 },
@@ -66,6 +67,7 @@ window.LUGARES={
 "t": "Madero, desde San Antonio, Texas, proclamó el Plan de San Luis. Desconocía las elecciones de 1910 y llamaba a levantarse en armas el 20 de noviembre a las seis de la tarde. Comenzó así la Revolución."
 },
 "Madero preso en San Luis Potosí (1910)": {
+"img": {"src": "img/porfiriato/madero-preso-en-san-luis-potosi-1910.jpg", "alt": "Madero preso en San Luis Potosí (1910)", "cap": "Madero preso en San Luis Potosí. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Francisco_I_Madero_campaigning.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Madero fue detenido en Monterrey el 7 de junio de 1910, durante su campaña, y llevado preso a San Luis Potosí. Díaz fue reelegido, y Madero, liberado bajo fianza, huyó a Estados Unidos en octubre."
 },

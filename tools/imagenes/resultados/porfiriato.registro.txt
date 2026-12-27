@@ -3,3 +3,8 @@ Fundidora de Monterrey (1900) | ERROR RuntimeError('Commons no responde con dato
 Huelga de Cananea (1906) | Cananea tienda de raya.jpg | Public domain
 Plan de San Luis (1910) | San Luis-terv.JPG | Public domain
 Plan de San Luis (1910) | Caricatura de Zapata 6.jpg | Public domain
+Fundidora de Monterrey (1900) | Fundidora de Monterrey.jpg | CC BY-SA 2.0
+Plan de San Luis (1910) | ERROR RuntimeError('Commons no responde con datos')
+Batalla de Tecoac (1876) | Ignacio R Alatorre.jpg | Public domain
+Yucatán: haciendas henequeneras | ERROR RuntimeError('Commons no responde con datos')
+Madero preso en San Luis Potosí (1910) | Francisco I Madero campaigning.jpg | Public domain

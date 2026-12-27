@@ -12,6 +12,7 @@ window.LUGARES={
 "t": "La más violenta de las revoluciones de 1989. En diciembre, tras las protestas de Timisoara, el dictador Nicolae Ceausescu fue derrocado y ejecutado el día de Navidad junto a su esposa Elena. Murieron más de mil personas."
 },
 "Independencia de los países bálticos (1990–91)": {
+"img": {"src": "img/mundo-globalizado/independencia-de-los-paises-balticos-199.jpg", "alt": "Independencia de los países bálticos (1990–91)", "cap": "Independencia de los países bálticos. L. Vasauskas.", "url": "https://commons.wikimedia.org/wiki/File:Baltic_Way_in_Moteris_magazine.jpeg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Lituania declaró su independencia en marzo de 1990, y Estonia y Letonia le siguieron. Moscú respondió con presión y violencia, como en Vilna en enero de 1991, pero tras el fallido golpe de agosto de 1991 la URSS reconoció a los tres países. Hoy son miembros de la UE y de la OTAN."
 },
@@ -101,6 +102,7 @@ window.LUGARES={
 "t": "Las protestas masivas en Kiev tras unas elecciones presidenciales fraudulentas obligaron en 2004 a repetirlas y llevaron al poder a Víktor Yúshchenko. Marcó el inicio del giro de Ucrania hacia Occidente."
 },
 "Atentados del 11-S (2001)": {
+"img": {"src": "img/mundo-globalizado/atentados-del-11-s-2001.jpg", "alt": "Atentados del 11-S (2001)", "cap": "Atentados del 11-S. Journalist 1st Class Preston Keres.", "url": "https://commons.wikimedia.org/wiki/File:September_14_2001.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 11 de septiembre de 2001, 19 terroristas de Al Qaeda secuestraron cuatro aviones y derribaron las Torres Gemelas de Nueva York, atacaron el Pentágono y estrellaron un avión en Pensilvania. Murieron casi 3 000 personas. EE. UU. declaró la «guerra contra el terror»."
 },
@@ -121,10 +123,12 @@ window.LUGARES={
 "t": "El 7 de julio de 2005 cuatro terroristas suicidas atacaron el metro y un autobús de Londres, con 52 víctimas. Fue el mayor atentado en el Reino Unido desde el de Lockerbie (1988)."
 },
 "Primavera Árabe: Túnez (2010–11)": {
+"img": {"src": "img/mundo-globalizado/primavera-arabe-tunez-201011.jpg", "alt": "Primavera Árabe: Túnez (2010–11)", "cap": "Primavera Árabe: Túnez. cjb.", "url": "https://commons.wikimedia.org/wiki/File:Tunisian_Revolution_Protest.jpg", "lic": "CC BY 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Todo comenzó en diciembre de 2010, cuando un vendedor ambulante, Mohamed Bouazizi, se quemó a lo bonzo en protesta por los abusos policiales. Las protestas obligaron al presidente Ben Alí a huir en enero de 2011 y se extendieron por todo el mundo árabe."
 },
 "Plaza Tahrir (2011)": {
+"img": {"src": "img/mundo-globalizado/plaza-tahrir-2011.jpg", "alt": "Plaza Tahrir (2011)", "cap": "Plaza Tahrir. Jonathan Rashad.", "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_-_February_10,_2011.png", "lic": "CC BY 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En enero de 2011 cientos de miles de egipcios ocuparon la plaza Tahrir de El Cairo y, tras 18 días de protestas, el presidente Mubarak, en el poder desde 1981, dimitió. Egipto celebró elecciones, pero un golpe militar acabó con el gobierno electo en 2013."
 },
@@ -149,6 +153,7 @@ window.LUGARES={
 "t": "En 2013 el presidente chino Xi Jinping anunció en Kazajistán la Iniciativa de la Franja y la Ruta: inversiones chinas en puertos, ferrocarriles y carreteras de Asia, África y Europa para ampliar su influencia comercial."
 },
 "Anexión rusa de Crimea (2014)": {
+"img": {"src": "img/mundo-globalizado/anexion-rusa-de-crimea-2014.jpg", "alt": "Anexión rusa de Crimea (2014)", "cap": "Anexión rusa de Crimea. Kremlin.ru.", "url": "https://commons.wikimedia.org/wiki/File:Putin_with_Vladimir_Konstantinov,_Sergey_Aksyonov_and_Alexey_Chaly_4.jpeg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En marzo de 2014, tras la caída del presidente prorruso de Ucrania, tropas rusas ocuparon Crimea y Moscú la anexionó tras un referéndum no reconocido. La Asamblea General de la ONU lo declaró inválido. La UE y EE. UU. respondieron con sanciones."
 },

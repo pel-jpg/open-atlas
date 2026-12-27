@@ -1,5 +1,6 @@
 window.LUGARES={
 "San Lorenzo": {
+"img": {"src": "img/mesoamerica/san-lorenzo.jpg", "alt": "San Lorenzo", "cap": "San Lorenzo. Gary Todd.", "url": "https://commons.wikimedia.org/wiki/File:Olmec_Colossal_Head,_San_Lorenzo,_Veracruz,_1200-600_BC.jpg", "lic": "CC0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Principal centro olmeca entre 1200 y 900 a. C., aproximadamente, en el sur de Veracruz. Se han encontrado allí cabezas colosales de basalto y un sistema de canalizaciones de piedra. Hacia 900 a. C. decae y La Venta toma el relevo. Los olmecas son considerados la «cultura madre» de Mesoamérica, aunque otros pueblos se desarrollaron a la vez."
 },
@@ -17,6 +18,7 @@ window.LUGARES={
 "t": "Ciudad del sur del valle de México (hoy en la Ciudad de México), con una pirámide circular. Fue uno de los grandes centros de la región hasta que las erupciones del volcán Xitle, hacia el siglo III d. C., cubrieron de lava sus campos y la ciudad. Después Teotihuacan se convirtió en el centro dominante del valle."
 },
 "El Mirador": {
+"img": {"src": "img/mesoamerica/el-mirador.jpg", "alt": "El Mirador", "cap": "El Mirador. Dennis G. Jarvis.", "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_(Dennis)_-_Guatemala_1828_-_La_Danta_at_the_Mayan_site_of_El_Mirador.jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Gran ciudad maya del Preclásico, en el norte de Guatemala (fuera de México). Su pirámide de La Danta es una de las más grandes del mundo por volumen. Tuvo su apogeo entre 300 a. C. y 150 d. C. y muestra que los mayas ya tenían ciudades monumentales antes del periodo Clásico."
 },
@@ -81,6 +83,7 @@ window.LUGARES={
 "t": "Gran centro de adobe del noroeste de Chihuahua, con casas de varios pisos y canchas de juego de pelota. Tuvo su apogeo entre los siglos XII y XIV aproximadamente. Intercambiaba conchas y plumas de guacamaya con Mesoamérica. Es Patrimonio de la Humanidad."
 },
 "Colapso de las ciudades mayas del sur (siglos VIII–X)": {
+"img": {"src": "img/mesoamerica/colapso-de-las-ciudades-mayas-del-sur-si.jpg", "alt": "Colapso de las ciudades mayas del sur (siglos VIII–X)", "cap": "Colapso de las ciudades mayas del sur. Arian Zwegers from Brussels, Belgium.", "url": "https://commons.wikimedia.org/wiki/File:Tikal,_Temple_I_(15932959286).jpg", "lic": "CC BY 2.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Entre los siglos VIII y X muchas ciudades mayas de las tierras bajas del sur dejaron de construir monumentos y se abandonaron. Los historiadores señalan varias causas que se combinaron: sequías prolongadas, guerras entre ciudades, agotamiento de los suelos y la crisis de las élites. La cultura maya no desapareció: continuó en Yucatán y en las tierras altas."
 },
@@ -94,6 +97,7 @@ window.LUGARES={
 "t": "Lugar de origen de los mexicas según sus propias crónicas, situado al norte del valle de México. Los historiadores no han podido localizarlo con certeza: algunos lo identifican con la isla de Mexcaltitán, en Nayarit. Por eso la ruta de la migración del mapa es solo esquemática."
 },
 "Triple Alianza (1428)": {
+"img": {"src": "img/mesoamerica/triple-alianza-1428.jpg", "alt": "Triple Alianza (1428)", "cap": "Triple Alianza. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Codex_Osuna_Triple_Alliance.JPG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En 1428 Tenochtitlan, Texcoco y Tlacopan se unieron y derrotaron a Azcapotzalco, el señorío que dominaba el valle de México. Juntas formaron la Triple Alianza, el llamado Imperio mexica, que conquistó otros pueblos y los obligaba a entregar tributo, sin gobernarlos directamente."
 }

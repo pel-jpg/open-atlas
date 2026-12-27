@@ -29,10 +29,12 @@ window.LUGARES={
 "t": "Lutero, profesor de la universidad de Wittenberg, reaccionó contra la predicación de indulgencias del dominico Tetzel. Sus tesis, escritas en latín, proponían un debate académico. Circularon por Alemania traducidas e impresas en pocas semanas. La tradición dice que las clavó en la puerta de la iglesia del castillo el 31 de octubre, aunque algunos historiadores creen que solo las envió al arzobispo de Maguncia."
 },
 "Dieta de Worms (1521)": {
+"img": {"src": "img/reforma-guerras-religion/dieta-de-worms-1521.jpg", "alt": "Dieta de Worms (1521)", "cap": "Dieta de Worms. Anton von Werner.", "url": "https://commons.wikimedia.org/wiki/File:Luther_at_the_Diet_of_Worms.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El joven emperador Carlos V convocó a Lutero a la Dieta de Worms. Ante todos, le pidieron que se retractara de sus escritos. Pidió un día para pensar y respondió que no lo haría, si no se le demostraba su error con la Biblia o la razón. Se le atribuye «Aquí estoy, no puedo hacer otra cosa», aunque quizá no lo dijo. Fue declarado proscrito, pero el elector Federico el Sabio lo ocultó en el castillo de Wartburg."
 },
 "Guerra de los Campesinos (1524-25)": {
+"img": {"src": "img/reforma-guerras-religion/guerra-de-los-campesinos-1524-25.jpg", "alt": "Guerra de los Campesinos (1524-25)", "cap": "Guerra de los Campesinos. Print made by: Peter Flötner Formerly attributed to: Albrecht Dürer (S.", "url": "https://commons.wikimedia.org/wiki/File:Print,_satirical_print,_broadside_(BM_E,2.369).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los campesinos del sur y centro de Alemania, que sufrían la servidumbre y cargas feudales, redactaron los «Doce Artículos» e invocaron el Evangelio. El predicador Thomas Müntzer, radical, los dirigió en Turingia. Lutero los criticó duramente y pidió a los príncipes que los aplastaran. En la batalla de Frankenhausen (mayo de 1525) murieron unos 5.000 campesinos. En total hubo unos 100.000 muertos."
 },
@@ -41,6 +43,7 @@ window.LUGARES={
 "t": "Ulrico Zuinglio, predicador de la catedral de Zúrich, propuso una reforma más radical que la de Lutero: eliminó imágenes, misa y órganos. El Consejo de la ciudad aprobó sus tesis tras un debate público en 1523. Se alejó de Lutero sobre la presencia de Cristo en la eucaristía. Murió en 1531 en la batalla de Kappel, en la guerra entre los cantones protestantes y católicos de Suiza."
 },
 "Saqueo de Roma (1527)": {
+"img": {"src": "img/reforma-guerras-religion/saqueo-de-roma-1527.jpg", "alt": "Saqueo de Roma (1527)", "cap": "Saqueo de Roma. Johannes Lingelbach.", "url": "https://commons.wikimedia.org/wiki/File:Sack_of_Rome_of_1527_by_Johannes_Lingelbach_17th_century.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El ejército imperial, que no cobraba y se había quedado sin su jefe, el duque de Borbón, saqueó Roma el 6 de mayo de 1527. Se calculan miles de muertos y la huida del papa Clemente VII al castillo de Sant'Angelo. Había lansquenetes luteranos entre los atacantes. La humillación del papa permitió a Carlos V ganar influencia en Italia, y dificultó que Roma negociara con Enrique VIII."
 },
@@ -62,10 +65,12 @@ window.LUGARES={
 "t": "Los príncipes y ciudades luteranos, ante la amenaza de que Carlos V hiciera cumplir el Edicto de Worms, se unieron en Esmalcalda, Turingia. Los dirigían el elector de Sajonia y el landgrave de Hesse. Tenían un ejército común. Carlos V, ocupado en el Mediterráneo contra los turcos y en Italia, no pudo atacarlos hasta 1546. La guerra terminó en Mühlberg."
 },
 "Calvino en Ginebra (1541)": {
+"img": {"src": "img/reforma-guerras-religion/calvino-en-ginebra-1541.jpg", "alt": "Calvino en Ginebra (1541)", "cap": "Calvino en Ginebra. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:John_Calvin_-_Young.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Juan Calvino, un francés refugiado, había sido expulsado de Ginebra en 1538 y regresó invitado en 1541. Organizó la Iglesia con pastores, doctores, ancianos y diáconos, y las Ordenanzas Eclesiásticas. El Consistorio vigilaba la moral de la población. Sostenía la doctrina de la predestinación. Ejecutó, con el apoyo del Consejo, al español Miguel Servet en 1553 por herejía. Fundó la Academia de Ginebra en 1559."
 },
 "Compañía de Jesús (1540)": {
+"img": {"src": "img/reforma-guerras-religion/compania-de-jesus-1540.jpg", "alt": "Compañía de Jesús (1540)", "cap": "Compañía de Jesús. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Ignatius_of_Loyola_19th_century_at_the_Centro_de_Turismo_Intramuros.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Ignacio de Loyola, un antiguo soldado vasco, fundó en París en 1534 con seis compañeros, como Francisco Javier, un grupo dedicado a servir al papa. El papa Pablo III lo aprobó en 1540. Los jesuitas hacían un voto de obediencia al papa, y se dedicaron a la educación, con colegios, y a las misiones, en Asia y América. Su influencia en la Contrarreforma fue grande, y en 1773 el papa los suprimió, aunque fueron restaurados en 1814."
 },
@@ -94,6 +99,7 @@ window.LUGARES={
 "t": "El papa Pablo IV, que había sido inquisidor, publicó en 1559 el primer Índice romano de libros prohibidos. Incluía la obra completa de Erasmo, de Maquiavelo y de numerosos autores protestantes. La Inquisición española tenía su propio índice, el de Valdés, de 1559, que también incluyó traducciones de la Biblia a lenguas vulgares. Los índices se mantuvieron hasta 1966."
 },
 "Autos de fe (1559)": {
+"img": {"src": "img/reforma-guerras-religion/autos-de-fe-1559.jpg", "alt": "Autos de fe (1559)", "cap": "Autos de fe. Francisco Rizi.", "url": "https://commons.wikimedia.org/wiki/File:Francisco_rizi-auto_de_fe.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En España se descubrieron en 1558-59 dos grupos protestantes, uno en Valladolid, dirigido por el médico Agustín Cazalla, y otro en Sevilla, de monjes jerónimos de San Isidoro del Campo. El 21 de mayo de 1559 se celebró en Valladolid un auto de fe, en presencia de la princesa Juana, y el 8 de octubre otro con Felipe II presente. Quemaron a una treintena de personas. Con ello se frenó casi del todo el protestantismo en España."
 },
@@ -123,10 +129,12 @@ window.LUGARES={
 "t": "El 1 de marzo de 1562, el duque de Guisa pasaba por Vassy, en Champaña, y sus hombres atacaron a unos 1.000 hugonotes que celebraban un culto en un granero. Murieron unas 50 personas y varias más fueron heridas. Los hugonotes, dirigidos por el príncipe de Condé, tomaron las armas. Siguieron ocho guerras de religión entre 1562 y 1598."
 },
 "San Bartolomé (1572)": {
+"img": {"src": "img/reforma-guerras-religion/san-bartolome-1572.jpg", "alt": "San Bartolomé (1572)", "cap": "San Bartolomé. François Dubois 1529-1584.", "url": "https://commons.wikimedia.org/wiki/File:La_masacre_de_San_Bartolom%C3%A9,_por_Fran%C3%A7ois_Dubois.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Se celebraba en París la boda de Margarita de Valois, hermana del rey Carlos IX, con el protestante Enrique de Navarra. Tras un intento fallido de asesinar al almirante Coligny, la reina madre, Catalina de Médicis, y la familia Guisa decidieron eliminar a los jefes hugonotes. La noche del 24 de agosto empezó la matanza y se extendió por Francia. Murieron entre 5.000 y 30.000 personas. Papas y reyes católicos celebraron el hecho."
 },
 "La Rochelle, plaza hugonota": {
+"img": {"src": "img/reforma-guerras-religion/la-rochelle-plaza-hugonota.jpg", "alt": "La Rochelle, plaza hugonota", "cap": "La Rochelle, plaza hugonota. PHGCOM.", "url": "https://commons.wikimedia.org/wiki/File:La_Rochelle_during_the_1628_siege.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La Rochelle, puerto atlántico, fue una de las «plazas de seguridad» de los hugonotes. Resistió un asedio en 1572-73. Luis XIII y Richelieu la sitiaron en 1627-28. Los rochelenses esperaban ayuda de Inglaterra. Richelieu construyó un dique de casi 1.5 km para bloquear el puerto. Tras 14 meses se rindieron, con unos 5.000 supervivientes de 28.000 habitantes. Perdieron sus privilegios militares."
 },
@@ -136,6 +144,7 @@ window.LUGARES={
 "t": "Enrique IV, antiguo hugonote convertido al catolicismo para ser rey, firmó este edicto para pacificar Francia. Concedió a los hugonotes la libertad de conciencia, culto en ciertas ciudades y 100 plazas de seguridad. Mantenía el catolicismo como religión del Estado. Luis XIV lo revocó en 1685 con el Edicto de Fontainebleau, y cientos de miles de hugonotes huyeron de Francia."
 },
 "Furia española en Amberes (1576)": {
+"img": {"src": "img/reforma-guerras-religion/furia-espanola-en-amberes-1576.jpg", "alt": "Furia española en Amberes (1576)", "cap": "Furia española en Amberes. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:The_Spanish_fury_in_Antwerp_in_1576.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras la bancarrota de la Corona, miles de soldados españoles, sin cobrar, se amotinaron. Entraron en Amberes el 4 de noviembre y durante tres días mataron a unas 7.000 personas, incendiaron cientos de casas y robaron bienes por millones de florines. El hecho hizo que las diecisiete provincias, católicas y protestantes, se unieran en la Pacificación de Gante contra los soldados de Felipe II."
 },
@@ -148,10 +157,12 @@ window.LUGARES={
 "t": "El 8 de agosto de 1588, tras ser dispersada por los brulotes ingleses frente a Calais, la Armada se enfrentó a la flota inglesa de Drake y Howard en Gravelinas. Los ingleses, con cañones de mayor alcance, golpearon a los galeones sin tomar contacto. Varios barcos españoles se hundieron y otros quedaron muy dañados. El viento les impidió volver por el canal, y huyeron hacia el norte."
 },
 "Defenestración de Praga (1618)": {
+"img": {"src": "img/reforma-guerras-religion/defenestracion-de-praga-1618.jpg", "alt": "Defenestración de Praga (1618)", "cap": "Defenestración de Praga. Matthäus Merian.", "url": "https://commons.wikimedia.org/wiki/File:Story_of_Prague_(1920),_Defenestration_of_Prague_in_1618.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los nobles protestantes de Bohemia estaban enfadados con el rey Fernando, un Habsburgo católico, que limitaba su libertad religiosa. El 23 de mayo de 1618 entraron en el castillo de Praga y arrojaron por una ventana a dos gobernadores imperiales, Martinic y Slavata, y a su secretario. Cayeron unos 17 metros sobre un montón de estiércol y sobrevivieron. Los bohemios eligieron rey al elector Federico del Palatinado. Empezó así la guerra de los Treinta Años."
 },
 "Saqueo de Magdeburgo (1631)": {
+"img": {"src": "img/reforma-guerras-religion/saqueo-de-magdeburgo-1631.jpg", "alt": "Saqueo de Magdeburgo (1631)", "cap": "Saqueo de Magdeburgo. Workshop of Matthäus Merian.", "url": "https://commons.wikimedia.org/wiki/File:Sack_of_Magdeburg_1631.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Magdeburgo, ciudad luterana, se había aliado con Suecia. El ejército imperial, mandado por Tilly y Pappenheim, la asaltó el 20 de mayo de 1631. Se desató un incendio que destruyó casi toda la ciudad. De unos 25.000 habitantes murieron unos 20.000. El hecho horrorizó a Europa y sirvió de propaganda protestante. En alemán, «magdeburgizar» llegó a significar arrasar."
 },
@@ -161,22 +172,27 @@ window.LUGARES={
 "t": "El rey Gustavo Adolfo de Suecia intervino en Alemania en 1630. En septiembre de 1631, en Breitenfeld, cerca de Leipzig, derrotó a Tilly con una formación flexible, con mosqueteros y artillería ligera. Fue la primera gran victoria protestante de la guerra. Gustavo Adolfo avanzó por Alemania hasta Baviera. Se le llamó «el León del Norte»."
 },
 "Lützen: muere Gustavo Adolfo (1632)": {
+"img": {"src": "img/reforma-guerras-religion/lutzen-muere-gustavo-adolfo-1632.jpg", "alt": "Lützen: muere Gustavo Adolfo (1632)", "cap": "Lützen: muere Gustavo Adolfo. Jan Asselijn.", "url": "https://commons.wikimedia.org/wiki/File:Asselijn_-_Gustavus_Adolphus_in_der_Schlacht_von_L%C3%BCtzen.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 16 de noviembre de 1632, en la niebla, Gustavo Adolfo se enfrentó a Wallenstein en Lützen, cerca de Leipzig. Se puso al frente de su caballería y fue herido de muerte. Los suecos, furiosos, ganaron la batalla. Su muerte privó a los protestantes de su mejor jefe. El canciller Oxenstierna continuó la guerra en nombre de la reina niña Cristina."
 },
 "Nördlingen (1634)": {
+"img": {"src": "img/reforma-guerras-religion/nordlingen-1634.jpg", "alt": "Nördlingen (1634)", "cap": "Nördlingen. Jan van den Hoecke / Jacob Jordaens / Peter Paul Rubens.", "url": "https://commons.wikimedia.org/wiki/File:Jan_van_der_Hoecke_(Antwerp_1611_-_Antwerp_or_Brussels_1651)_-_The_Battle_of_N%C3%B6rdlingen,_1634_-_RCIN_400100_-_Royal_Collection.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En septiembre de 1634, el ejército imperial y el del cardenal-infante Fernando, hermano de Felipe IV, que iba de Italia a los Países Bajos, derrotó a los suecos y alemanes protestantes en Nördlingen, Baviera. Hubo unos 17.000 muertos y prisioneros protestantes. Fue la mayor victoria católica de la guerra. Francia, que hasta entonces había apoyado con dinero, declaró la guerra a España en 1635."
 },
 "Rocroi (1643)": {
+"img": {"src": "img/reforma-guerras-religion/rocroi-1643.jpg", "alt": "Rocroi (1643)", "cap": "Rocroi. François Joseph Heim.", "url": "https://commons.wikimedia.org/wiki/File:HeimBattleRocroy.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 19 de mayo de 1643, el duque de Enghien, el futuro Gran Condé, con 22 años, dirigió el ejército francés y atacó a los españoles de Francisco de Melo en Rocroi, en las Ardenas. Los tercios españoles resistieron hasta el final, pero la caballería francesa los rodeó. Fue la primera gran derrota de los tercios en un combate campal. No significó el fin del poderío español, pero fue un cambio simbólico."
 },
 "Paz de Westfalia (1648)": {
+"img": {"src": "img/reforma-guerras-religion/paz-de-westfalia-1648.jpg", "alt": "Paz de Westfalia (1648)", "cap": "Paz de Westfalia. Gerard ter Borch.", "url": "https://commons.wikimedia.org/wiki/File:Westfaelischer_Friede_in_Muenster_(Gerard_Terborch_1648).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los tratados de Münster y Osnabrück pusieron fin a la guerra de los Treinta Años, que había causado la muerte de entre un cuarto y un tercio de la población en algunas zonas de Alemania. Francia recibió Alsacia, Suecia obtuvo Pomerania, los calvinistas fueron reconocidos y los príncipes alemanes ganaron autonomía. España reconoció la independencia de las Provincias Unidas. Se considera el inicio del sistema europeo de Estados soberanos."
 },
 "Armada Invencible (1588)": {
+"img": {"src": "img/reforma-guerras-religion/armada-invencible-1588.jpg", "alt": "Armada Invencible (1588)", "cap": "Armada Invencible. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:English_Ships_and_the_Spanish_Armada,_August_1588_RMG_BHC0262.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Felipe II envió desde Lisboa, en mayo de 1588, unos 130 barcos y 30.000 hombres, al mando del duque de Medina Sidonia, para unirse al ejército de Parma en Flandes e invadir Inglaterra. Los ingleses de Drake y Howard los hostigaron en el Canal y los dispersaron con brulotes en Gravelinas. Con vientos contrarios, la flota volvió rodeando Escocia e Irlanda, y perdió unos 60 barcos. Isabel I salió reforzada."
 },
