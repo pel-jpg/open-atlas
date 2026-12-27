@@ -12,6 +12,7 @@ window.LUGARES={
 "t": "Capital zapoteca fundada hacia 500 a. C. sobre un cerro nivelado, a unos 400 metros sobre el valle de Oaxaca. Tuvo plazas, pirámides, un observatorio y los relieves llamados «danzantes», con escritura y calendario. Fue abandonada hacia 800 d. C., y los mixtecos reutilizaron sus tumbas. Es Patrimonio de la Humanidad."
 },
 "Cuicuilco": {
+"img": {"src": "img/mesoamerica/cuicuilco.jpg", "alt": "Cuicuilco", "cap": "Cuicuilco. Matthew T. Bradley.", "url": "https://commons.wikimedia.org/wiki/File:Western_side_of_the_circular_pyramid_at_Cuicuilco._(32961693441).jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Ciudad del sur del valle de México (hoy en la Ciudad de México), con una pirámide circular. Fue uno de los grandes centros de la región hasta que las erupciones del volcán Xitle, hacia el siglo III d. C., cubrieron de lava sus campos y la ciudad. Después Teotihuacan se convirtió en el centro dominante del valle."
 },
@@ -84,6 +85,7 @@ window.LUGARES={
 "t": "Entre los siglos VIII y X muchas ciudades mayas de las tierras bajas del sur dejaron de construir monumentos y se abandonaron. Los historiadores señalan varias causas que se combinaron: sequías prolongadas, guerras entre ciudades, agotamiento de los suelos y la crisis de las élites. La cultura maya no desapareció: continuó en Yucatán y en las tierras altas."
 },
 "Fundación de Tenochtitlan (1325)": {
+"img": {"src": "img/mesoamerica/fundacion-de-tenochtitlan-1325.jpg", "alt": "Fundación de Tenochtitlan (1325)", "cap": "Fundación de Tenochtitlan. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:CodexMendoza01.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Según la tradición, los mexicas salieron de Aztlán guiados por su dios Huitzilopochtli y fundaron su ciudad donde vieron un águila posada sobre un nopal, devorando una serpiente. La fecha de 1325 es la que se acepta de forma convencional. Esa imagen figura hoy en el escudo de México."
 },

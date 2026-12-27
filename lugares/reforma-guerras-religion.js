@@ -24,6 +24,7 @@ window.LUGARES={
 "t": "Capital de Bohemia, donde Jan Hus, rector de la universidad, predicó contra los abusos de la Iglesia y fue quemado en Constanza en 1415, lo que desató las guerras husitas. El 23 de mayo de 1618, nobles protestantes arrojaron por la ventana del castillo a dos gobernadores imperiales, la «defenestración de Praga», que inició la guerra de los Treinta Años."
 },
 "Wittenberg: 95 tesis (1517)": {
+"img": {"src": "img/reforma-guerras-religion/wittenberg-95-tesis-1517.jpg", "alt": "Wittenberg: 95 tesis (1517)", "cap": "Wittenberg: 95 tesis. Julius Hübner.", "url": "https://commons.wikimedia.org/wiki/File:Der_Anschlag_von_Luthers_95_Thesen.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Lutero, profesor de la universidad de Wittenberg, reaccionó contra la predicación de indulgencias del dominico Tetzel. Sus tesis, escritas en latín, proponían un debate académico. Circularon por Alemania traducidas e impresas en pocas semanas. La tradición dice que las clavó en la puerta de la iglesia del castillo el 31 de octubre, aunque algunos historiadores creen que solo las envió al arzobispo de Maguncia."
 },
@@ -48,6 +49,7 @@ window.LUGARES={
 "t": "La Dieta de Espira revocó la tolerancia concedida en 1526 a los príncipes luteranos. El 19 de abril, seis príncipes y catorce ciudades presentaron una «protesta» formal. De ahí viene el nombre «protestantes». Reclamaban que en cuestiones de conciencia no se debía decidir por mayoría. Un año después presentaron su Confesión en Augsburgo, redactada por Melanchthon."
 },
 "Acta de Supremacía (1534)": {
+"img": {"src": "img/reforma-guerras-religion/acta-de-supremacia-1534.jpg", "alt": "Acta de Supremacía (1534)", "cap": "Acta de Supremacía. Workshop of Hans Holbein the Younger.", "url": "https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Enrique VIII quería anular su matrimonio con Catalina de Aragón para casarse con Ana Bolena y tener un heredero varón, pero el papa se negó. El Parlamento aprobó el Acta de Supremacía, que lo declaraba jefe supremo de la Iglesia de Inglaterra. Tomás Moro y el obispo Fisher, que se negaron a jurar, fueron ejecutados. Entre 1536 y 1540, Enrique disolvió los monasterios y se apoderó de sus bienes."
 },
@@ -100,6 +102,7 @@ window.LUGARES={
 "t": "John Knox, que había estado en Ginebra con Calvino, volvió a Escocia en 1559. Los nobles protestantes, apoyados por Isabel I, se rebelaron contra la regente María de Guisa. En 1560, el Parlamento escocés prohibió la misa, abolió la autoridad del papa y aprobó una confesión de fe calvinista. Nació la Iglesia de Escocia, de organización presbiteriana, con asambleas de ancianos y no obispos."
 },
 "Isabel I y la Iglesia anglicana (1559)": {
+"img": {"src": "img/reforma-guerras-religion/isabel-i-y-la-iglesia-anglicana-1559.jpg", "alt": "Isabel I y la Iglesia anglicana (1559)", "cap": "Isabel I y la Iglesia anglicana. Formerly attributed to George Gower.", "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_I_(Armada_Portrait).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras el breve regreso al catolicismo bajo María Tudor, Isabel I restableció la Iglesia nacional con las Actas de Supremacía y Uniformidad en 1559. Ella era «gobernadora suprema». El Libro de Oración Común fijó la liturgia en inglés. Fue una solución intermedia, protestante en la doctrina y católica en parte del ritual y de la jerarquía de obispos. Los católicos y los puritanos fueron perseguidos."
 },
@@ -128,6 +131,7 @@ window.LUGARES={
 "t": "La Rochelle, puerto atlántico, fue una de las «plazas de seguridad» de los hugonotes. Resistió un asedio en 1572-73. Luis XIII y Richelieu la sitiaron en 1627-28. Los rochelenses esperaban ayuda de Inglaterra. Richelieu construyó un dique de casi 1.5 km para bloquear el puerto. Tras 14 meses se rindieron, con unos 5.000 supervivientes de 28.000 habitantes. Perdieron sus privilegios militares."
 },
 "Edicto de Nantes (1598)": {
+"img": {"src": "img/reforma-guerras-religion/edicto-de-nantes-1598.jpg", "alt": "Edicto de Nantes (1598)", "cap": "Edicto de Nantes. Henri IV.", "url": "https://commons.wikimedia.org/wiki/File:Edit_de_Nantes_Avril_1598.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Enrique IV, antiguo hugonote convertido al catolicismo para ser rey, firmó este edicto para pacificar Francia. Concedió a los hugonotes la libertad de conciencia, culto en ciertas ciudades y 100 plazas de seguridad. Mantenía el catolicismo como religión del Estado. Luis XIV lo revocó en 1685 con el Edicto de Fontainebleau, y cientos de miles de hugonotes huyeron de Francia."
 },
@@ -152,6 +156,7 @@ window.LUGARES={
 "t": "Magdeburgo, ciudad luterana, se había aliado con Suecia. El ejército imperial, mandado por Tilly y Pappenheim, la asaltó el 20 de mayo de 1631. Se desató un incendio que destruyó casi toda la ciudad. De unos 25.000 habitantes murieron unos 20.000. El hecho horrorizó a Europa y sirvió de propaganda protestante. En alemán, «magdeburgizar» llegó a significar arrasar."
 },
 "Breitenfeld (1631)": {
+"img": {"src": "img/reforma-guerras-religion/breitenfeld-1631.jpg", "alt": "Breitenfeld (1631)", "cap": "Breitenfeld. Carl Wahlbom.", "url": "https://commons.wikimedia.org/wiki/File:Breitenfeld_1631_-_Carl_Wahlbom.png", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El rey Gustavo Adolfo de Suecia intervino en Alemania en 1630. En septiembre de 1631, en Breitenfeld, cerca de Leipzig, derrotó a Tilly con una formación flexible, con mosqueteros y artillería ligera. Fue la primera gran victoria protestante de la guerra. Gustavo Adolfo avanzó por Alemania hasta Baviera. Se le llamó «el León del Norte»."
 },

@@ -100,6 +100,7 @@ window.LUGARES={
 "t": "El general Custine tomó Maguncia, una ciudad del arzobispo elector, sin lucha. Los «jacobinos» locales fundaron en 1793 la República de Maguncia, la primera república democrática en suelo alemán, que pidió ser anexionada a Francia. Los prusianos reconquistaron la ciudad en julio de 1793, tras un largo asedio. Georg Forster, escritor y su impulsor, murió en París en 1794."
 },
 "Tolón: sitio de Napoleón (1793)": {
+"img": {"src": "img/revolucion-francesa/tolon-sitio-de-napoleon-1793.jpg", "alt": "Tolón: sitio de Napoleón (1793)", "cap": "Tolón: sitio de Napoleón. Édouard Detaille.", "url": "https://commons.wikimedia.org/wiki/File:Napoleon_%C3%A0_Toulon_par_Edouard_Detaille.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los realistas de Tolón entregaron la ciudad y su puerto a los británicos. El capitán de artillería Napoleón Bonaparte, de 24 años, propuso atacar el fuerte de L'Éguillette, que dominaba la rada. Tomado en diciembre, los británicos tuvieron que evacuar la ciudad. Bonaparte fue ascendido a general de brigada. Fue su primera gran oportunidad."
 },

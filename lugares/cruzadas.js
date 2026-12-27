@@ -64,10 +64,12 @@ window.LUGARES={
 "t": "Puerto de Sicilia donde, en el invierno de 1190-1191, invernaron Ricardo Corazón de León y Felipe II de Francia camino de Tierra Santa. Hubo tensiones por el trato a la hermana de Ricardo, viuda del rey Guillermo II, y por el compromiso de Ricardo con la hermana de Felipe. Llegaron a Acre en 1191, pero su rivalidad dañó la cruzada."
 },
 "Concilio de Clermont (1095)": {
+"img": {"src": "img/cruzadas/concilio-de-clermont-1095.jpg", "alt": "Concilio de Clermont (1095)", "cap": "Concilio de Clermont. Francesco Hayez.", "url": "https://commons.wikimedia.org/wiki/File:Artgate_Fondazione_Cariplo_-_Hayez_Francesco,_Papa_Urbano_II_sulla_piazza_di_Clermont_predica_la_prima_crociata.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El papa Urbano II, un francés, habló ante una multitud de caballeros y clérigos. Pidió ayuda para los cristianos de Oriente, que sufrían la expansión selyúcida y a quienes el emperador Alejo I había solicitado tropas. Prometió el perdón de los pecados a quienes fueran. La respuesta, «¡Dios lo quiere!», es tradicional. La primera cruzada partió en 1096, y precedida por una cruzada popular, mal organizada, que fue aniquilada en Anatolia."
 },
 "Toma de Jerusalén (1099)": {
+"img": {"src": "img/cruzadas/toma-de-jerusalen-1099.jpg", "alt": "Toma de Jerusalén (1099)", "cap": "Toma de Jerusalén. Émile Signol.", "url": "https://commons.wikimedia.org/wiki/File:Taking_of_Jerusalem_by_the_Crusaders,_15th_July_1099.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los cruzados llegaron a Jerusalén en junio de 1099, tras haber tomado Nicea y Antioquía. Asaltaron las murallas con torres de asedio el 15 de julio. La ciudad fue saqueada y sufrió una matanza de musulmanes y judíos, de la que hablan tanto fuentes cristianas como musulmanas. Godofredo de Bouillon fue nombrado «defensor del Santo Sepulcro». Su hermano Balduino fue el primer rey."
 },
@@ -80,6 +82,7 @@ window.LUGARES={
 "t": "Los cruzados decidieron atacar Damasco, una ciudad musulmana que era aliada del reino de Jerusalén, en vez de Alepo. Acamparon en los huertos del oeste, pero luego se cambiaron al lado este, sin agua ni sombra. Tras cuatro días se retiraron. Las causas del fracaso se atribuyeron a la traición, a las rivalidades y a la falta de un mando unificado. Luis VII y Conrado III regresaron a Europa."
 },
 "Hattin (1187)": {
+"img": {"src": "img/cruzadas/hattin-1187.jpg", "alt": "Hattin (1187)", "cap": "Hattin. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Hattin_Estoire_d%27Eracles.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Saladino atrajo al ejército del reino de Jerusalén, dirigido por Guy de Lusignan, a una meseta sin agua cerca del lago Tiberíades, en pleno verano. Los cruzados llegaron agotados y sedientos, y los musulmanes incendiaron la hierba. Casi todos fueron muertos o apresados. Guy fue capturado y se perdió la Vera Cruz, que se llevaba en batalla. Saladino mandó ejecutar a los templarios y hospitalarios prisioneros."
 },

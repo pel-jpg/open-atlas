@@ -1,5 +1,6 @@
 window.LUGARES={
 "La Venta": {
+"img": {"src": "img/america-precolombina/la-venta.jpg", "alt": "La Venta", "cap": "La Venta. Mario E. Fuente Cid.", "url": "https://commons.wikimedia.org/wiki/File:Complejo_A,_Monumentos_2_y_3,_sitio_la_Venta_Tabasco.jpg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Centro olmeca de Tabasco, el principal entre 900 y 400 a. C., con una gran pirámide de arcilla de unos 30 metros y ofrendas de jade. De allí proceden cuatro cabezas colosales de basalto, hasta de 20 toneladas, traídas desde los montes Tuxtlas. Los olmecas, la «cultura madre» de Mesoamérica, tenían una escritura incipiente y un calendario."
 },
@@ -12,6 +13,7 @@ window.LUGARES={
 "t": "Centro ceremonial andino en la sierra norte del Perú, activo entre 1200 y 200 a. C. Tiene un templo con galerías subterráneas, un monolito, el Lanzón, de unos cuatro metros, y relieves de felinos, serpientes y aves. Las galerías tenían un sistema de ventilación y acústica, y se usaban en rituales con alucinógenos como el cactus San Pedro."
 },
 "Tiwanaku": {
+"img": {"src": "img/america-precolombina/tiwanaku.jpg", "alt": "Tiwanaku", "cap": "Tiwanaku. Katherin Maldonado.", "url": "https://commons.wikimedia.org/wiki/File:Puerta_del_sol_tiwanaku_de_noche.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Yacimiento",
 "t": "Ciudad y centro ceremonial a 3.800 metros, junto al Titicaca, que dominó el altiplano de unos 500 a 1000 d. C. Su Puerta del Sol, tallada de un solo bloque, el templo semisubterráneo y los monolitos, como el de Ponce, muestran su arquitectura. Practicaba una agricultura en camellones. Su declive, por la sequía, hacia el año 1000, precedió al auge inca."
 },
@@ -88,6 +90,7 @@ window.LUGARES={
 "t": "Entre 800 y 900 las grandes ciudades mayas de las tierras bajas del sur, como Tikal, Calakmul y Copán, dejaron de erigir monumentos con fechas y fueron quedando vacías. Se barajan varias causas: sequías prolongadas, guerras entre ciudades, agotamiento del suelo y crisis de los reyes divinos. La población no desapareció: se desplazó hacia el norte de Yucatán y las costas."
 },
 "Auge de Chichén Itzá (siglos X–XII)": {
+"img": {"src": "img/america-precolombina/auge-de-chichen-itza-siglos-xxii.jpg", "alt": "Auge de Chichén Itzá (siglos X–XII)", "cap": "Auge de Chichén Itzá. Daniel Schwen.", "url": "https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Chichén Itzá es la principal ciudad de Yucatán tras el abandono de las tierras bajas del sur. Tiene edificios de estilo maya, como El Caracol, y otros con influencia del centro de México, como el Templo de los Guerreros. Sus gobernantes tenían una amplia red comercial con puertos en el Caribe, y se traía cacao, obsidiana y oro. En el siglo XIII perdió poder ante Mayapán."
 },
@@ -108,6 +111,7 @@ window.LUGARES={
 "t": "Los chancas atacaron Cuzco, y el príncipe Pachacútec la defendió mientras su padre huía. Tras la victoria se proclamó Inca. Reorganizó el Estado con una red de caminos de unos 40.000 km, almacenes y el sistema de la mita, un trabajo obligatorio rotativo. Su hijo Túpac Yupanqui y su nieto Huayna Cápac ampliaron las conquistas hasta Ecuador, Chile y el noroeste de Argentina."
 },
 "Prisión de Atahualpa en Cajamarca (1532)": {
+"img": {"src": "img/america-precolombina/prision-de-atahualpa-en-cajamarca-1532.jpg", "alt": "Prisión de Atahualpa en Cajamarca (1532)", "cap": "Prisión de Atahualpa en Cajamarca. Juan Lepiani.", "url": "https://commons.wikimedia.org/wiki/File:La_Captura_de_Atahualpa_-_Juan_Lepiani_1920s.png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Atahualpa había vencido a su hermano Huáscar en una guerra civil. Pizarro lo invitó a Cajamarca y, el 16 de noviembre de 1532, sus 168 hombres lo atacaron por sorpresa en la plaza, matando a miles de acompañantes. Atahualpa ofreció llenar de oro una habitación y dos de plata a cambio de su libertad. Cumplió, pero fue juzgado y ejecutado en julio de 1533."
 },

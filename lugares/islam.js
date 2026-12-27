@@ -64,6 +64,7 @@ window.LUGARES={
 "t": "Mahoma, perseguido en La Meca por los clanes que rechazaban su predicación, aceptó la invitación de los habitantes de Yatrib y emigró allí con sus seguidores. La ciudad se llamó después Medina, «la ciudad del Profeta». Allí organizó la primera comunidad musulmana, la umma. El califa Umar fijó el comienzo del calendario islámico en este año."
 },
 "Yarmuk (636)": {
+"img": {"src": "img/islam/yarmuk-636.jpg", "alt": "Yarmuk (636)", "cap": "Yarmuk. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Hayton_BNF886_9v.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los árabes, dirigidos por Jalid ibn al-Walid, se enfrentaron al ejército bizantino de Heraclio en el río Yarmuk, afluente del Jordán, durante unos seis días. Aprovecharon una tormenta de arena y la falta de coordinación bizantina, y los empujaron hacia barrancos. Siria quedó abierta a la conquista, y Damasco, Jerusalén y Antioquía fueron cayendo en pocos años."
 },
@@ -88,6 +89,7 @@ window.LUGARES={
 "t": "Las crónicas asturianas, escritas más de un siglo después, cuentan que un noble llamado Pelayo se rebeló contra los musulmanes y los derrotó en una cueva de los Picos de Europa. Las fuentes árabes casi no mencionan el hecho. Para los historiadores fue probablemente un pequeño choque, pero se convirtió en el símbolo del origen del reino de Asturias."
 },
 "Asedio de Constantinopla (717)": {
+"img": {"src": "img/islam/asedio-de-constantinopla-717.jpg", "alt": "Asedio de Constantinopla (717)", "cap": "Asedio de Constantinopla. Original: Constantine Manasses.", "url": "https://commons.wikimedia.org/wiki/File:47-manasses-chronicle.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El califa Sulaymán envió a su hermano Maslama con un ejército y una flota de cientos de barcos para tomar la capital bizantina. León III, un general que acababa de llegar al trono, defendió las murallas teodosianas. Un invierno muy frío, el fuego griego contra las naves y los ataques búlgaros desgastaron a los asediadores. Tras un año, se retiraron con graves pérdidas."
 },

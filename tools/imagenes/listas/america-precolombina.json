@@ -12,11 +12,6 @@
    "alt": "Tiwanaku"
   },
   {
-   "estrella": "Auge de Teotihuacan (siglo V)",
-   "search": "Teotihuacan Pyramid of the Sun",
-   "alt": "Auge de Teotihuacan (siglo V)"
-  },
-  {
    "estrella": "Auge de Chichén Itzá (siglos X–XII)",
    "search": "El Castillo Chichen Itza",
    "alt": "Auge de Chichén Itzá (siglos X–XII)"
@@ -25,6 +20,46 @@
    "estrella": "Prisión de Atahualpa en Cajamarca (1532)",
    "search": "Captura de Atahualpa Cajamarca painting",
    "alt": "Prisión de Atahualpa en Cajamarca (1532)"
+  },
+  {
+   "estrella": "Chavín de Huántar",
+   "search": "Chavín de Huántar Lanzón",
+   "alt": "Chavín de Huántar"
+  },
+  {
+   "estrella": "Lago Titicaca",
+   "search": "Lake Titicaca Island of the Sun",
+   "alt": "Lago Titicaca"
+  },
+  {
+   "estrella": "Abandono de las ciudades mayas del sur (hacia 900)",
+   "search": "Tikal Temple I Maya ruins",
+   "alt": "Abandono de las ciudades mayas del sur (hacia 900)"
+  },
+  {
+   "estrella": "Fundación de Tenochtitlan (1325)",
+   "search": "Founding of Tenochtitlan Codex Mendoza",
+   "alt": "Fundación de Tenochtitlan (1325)"
+  },
+  {
+   "estrella": "Llegada de Cortés (1519)",
+   "search": "Cortés Moctezuma meeting painting",
+   "alt": "Llegada de Cortés (1519)"
+  },
+  {
+   "estrella": "Pachacútec inicia la expansión (1438)",
+   "search": "Pachacuti Inca portrait",
+   "alt": "Pachacútec inicia la expansión (1438)"
+  },
+  {
+   "estrella": "Llegada de Pizarro (1532)",
+   "search": "Francisco Pizarro portrait",
+   "alt": "Llegada de Pizarro (1532)"
+  },
+  {
+   "estrella": "Cahokia, la mayor ciudad de la zona (1050–1250)",
+   "search": "Cahokia Mounds Monks Mound",
+   "alt": "Cahokia, la mayor ciudad de la zona (1050–1250)"
   }
  ]
 }

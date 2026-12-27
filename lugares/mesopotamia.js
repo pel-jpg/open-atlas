@@ -104,22 +104,27 @@ window.LUGARES={
 "t": "Gran ciudad del norte de Siria, que hacia 2400-2250 a. C. dominó la región y comerció con Mesopotamia y Egipto. En 1974-1976, el italiano Paolo Matthiae halló un archivo real de unas 17.000 tablillas en eblaíta, una lengua semita, con textos administrativos y diplomáticos. Sargón de Akkad, o su nieto, la destruyó."
 },
 "Primera escritura cuneiforme (c. 3300 a. C.)": {
+"img": {"src": "img/mesopotamia/primera-escritura-cuneiforme-c-3300-a-c.jpg", "alt": "Primera escritura cuneiforme (c. 3300 a. C.)", "cap": "Primera escritura cuneiforme. Osama Shukir Muhammed Amin FRCP(Glasg).", "url": "https://commons.wikimedia.org/wiki/File:Clay_tablet._Counting_board,_the_archaic_cuneiform_sign_%22DUG%22_(vessel)_appears._From_Uruk,_Iraq._End_of_the_4th_millennium_BCE._Vorderasiatisches_Museum,_Berlin.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En Uruk, los templos necesitaban llevar la cuenta de los cereales, el ganado y los productos. Se empezó con fichas de arcilla y después con signos hechos con una caña sobre tablillas. Al principio eran pictogramas. Con el tiempo, los signos pasaron a representar sonidos y se combinaron para escribir el sumerio, y más tarde el acadio. Se escribió en cuneiforme durante más de tres mil años."
 },
 "Código de Hammurabi (c. 1754 a. C.)": {
+"img": {"src": "img/mesopotamia/codigo-de-hammurabi-c-1754-a-c.jpg", "alt": "Código de Hammurabi (c. 1754 a. C.)", "cap": "Código de Hammurabi. Mbzt.", "url": "https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG", "lic": "CC BY 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El rey de Babilonia hizo grabar unas 282 leyes en una estela de basalto de unos dos metros, con un relieve que lo muestra ante el dios Shamash. Regulan el comercio, la familia, los salarios y los delitos. Aplican el talión («ojo por ojo») y distinguen entre hombres libres, súbditos del rey y esclavos. La estela, hallada en Susa en 1901, se conserva en el Louvre."
 },
 "Biblioteca de Asurbanipal (siglo VII a. C.)": {
+"img": {"src": "img/mesopotamia/biblioteca-de-asurbanipal-siglo-vii-a-c.jpg", "alt": "Biblioteca de Asurbanipal (siglo VII a. C.)", "cap": "Biblioteca de Asurbanipal. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Library_of_Ashurbanipal_synonym_list_tablet.jpg", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Asurbanipal, que sabía leer y escribir, reunió en su palacio de Nínive unas 30.000 tablillas, que mandó copiar de textos de Babilonia y de otras ciudades. Contiene textos literarios, médicos, de astronomía y de adivinación, como la Epopeya de Gilgamesh y el «Enuma Elish», el poema de la creación. Fue descubierta en el siglo XIX y se conserva en el Museo Británico."
 },
 "Nabucodonosor destruye Jerusalén (586 a. C.)": {
+"img": {"src": "img/mesopotamia/nabucodonosor-destruye-jerusalen-586-a-c.jpg", "alt": "Nabucodonosor destruye Jerusalén (586 a. C.)", "cap": "Nabucodonosor destruye Jerusalén. Circle of Juan de la Corte.", "url": "https://commons.wikimedia.org/wiki/File:Circle_of_Juan_de_la_Corte_-_The_Burning_of_Jerusalem_by_Nebuchadnezzar%E2%80%99s_Army_-_Google_Art_Project.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Judá se había rebelado contra Babilonia. Nabucodonosor II sitió Jerusalén durante unos dieciocho meses, tomó la ciudad, destruyó el templo de Salomón y deportó a gran parte de la élite a Babilonia. Es el comienzo del exilio babilónico, que marcó la religión judía: se fijó por escrito parte de la Biblia. Los salmos recuerdan el dolor del exilio: «Junto a los ríos de Babilonia…»."
 },
 "Ciro conquista Babilonia (539 a. C.)": {
+"img": {"src": "img/mesopotamia/ciro-conquista-babilonia-539-a-c.jpg", "alt": "Ciro conquista Babilonia (539 a. C.)", "cap": "Ciro conquista Babilonia. Mike Peel (www.mikepeel.net).", "url": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_2.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Ciro II el Grande, rey de Persia, derrotó al ejército babilonio en Opis y entró en Babilonia sin gran resistencia, el 12 de octubre. Mantuvo los templos y las costumbres locales. El Cilindro de Ciro, un texto de arcilla, cuenta que devolvió las estatuas de los dioses a sus santuarios. Según la Biblia, permitió a los judíos volver a Jerusalén y reconstruir el templo."
 }

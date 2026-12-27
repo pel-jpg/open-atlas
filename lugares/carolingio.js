@@ -76,6 +76,7 @@ window.LUGARES={
 "t": "Clodoveo atacó a los visigodos arrianos con el apoyo de los obispos católicos de la Galia. En la batalla, cerca de Poitiers, derrotó a Alarico II. Los francos se quedaron con Aquitania y los visigodos conservaron solo Septimania. La victoria hizo de Clodoveo el monarca más poderoso de Occidente. El emperador de Oriente le concedió el título honorífico de cónsul."
 },
 "Poitiers (732)": {
+"img": {"src": "img/carolingio/poitiers-732.jpg", "alt": "Poitiers (732)", "cap": "Poitiers. Charles de Steuben.", "url": "https://commons.wikimedia.org/wiki/File:Steuben_-_Bataille_de_Poitiers.png", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Una expedición del gobernador de Al-Ándalus, Abderramán al-Gafiqi, penetró en Aquitania y saqueó el sur de Francia. Carlos Martel, mayordomo de palacio, la derrotó entre Tours y Poitiers con su infantería. Murió Abderramán. La batalla aumentó el prestigio de Carlos Martel, aunque los musulmanes siguieron manteniendo Narbona hasta 759. Los historiadores actuales la ven más como una incursión que como una invasión."
 },
@@ -88,10 +89,12 @@ window.LUGARES={
 "t": "Carlomagno había cruzado los Pirineos para ayudar a los gobernadores musulmanes rebeldes de Zaragoza, pero no consiguió tomar la ciudad. En el regreso, la retaguardia de su ejército fue atacada en el paso de Roncesvalles por los vascones, que se llevaron el botín. Murió Roldán, prefecto de la Marca de Bretaña. De esos hechos, muy poco importantes, nació siglos después el «Cantar de Roldán»."
 },
 "Coronación imperial (800)": {
+"img": {"src": "img/carolingio/coronacion-imperial-800.jpg", "alt": "Coronación imperial (800)", "cap": "Coronación imperial. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Charlemagne_coronation.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Carlomagno estaba en Roma para defender al papa León III de acusaciones de sus enemigos. El día de Navidad, mientras rezaba en San Pedro, el papa le puso una corona y el pueblo lo aclamó como emperador. Según su biógrafo Eginardo, Carlomagno no quería recibir el título así, porque implicaba que el papa lo concedía. El hecho creó un nuevo imperio en Occidente."
 },
 "Tratado de Verdún (843)": {
+"img": {"src": "img/carolingio/tratado-de-verdun-843.jpg", "alt": "Tratado de Verdún (843)", "cap": "Tratado de Verdún. Great Politburo.", "url": "https://commons.wikimedia.org/wiki/File:Treaty_of_Verdun_843.png", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras la muerte de Luis el Piadoso, sus hijos lucharon por la herencia. Luis el Germánico y Carlos el Calvo se aliaron contra Lotario con los Juramentos de Estrasburgo (842), escritos en lengua romance y germánica. En Verdún, Carlos recibió la Francia occidental, Luis la oriental, y Lotario la franja central, con las ciudades imperiales de Aquisgrán y Roma. Esa división está en el origen de Francia y Alemania."
 },

@@ -24,6 +24,7 @@ window.LUGARES={
 "t": "El 16 de noviembre de 1876 Díaz venció en Tecoac, Tlaxcala, al ejército del general Ignacio R. Alatorre, que defendía al gobierno de Lerdo de Tejada. Lerdo abandonó la capital y salió del país poco después."
 },
 "Díaz entra en la capital (1876)": {
+"img": {"src": "img/porfiriato/diaz-entra-en-la-capital-1876.jpg", "alt": "Díaz entra en la capital (1876)", "cap": "Díaz entra en la capital. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Porfirio_diaz002.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Díaz entró en la Ciudad de México a fines de noviembre de 1876. Después de unas elecciones, tomó posesión como presidente el 5 de mayo de 1877."
 },
@@ -52,6 +53,7 @@ window.LUGARES={
 "t": "En 1907 se inauguró la línea que une Coatzacoalcos, en el Golfo, con Salina Cruz, en el Pacífico, a través del Istmo de Tehuantepec. Servía para el comercio entre océanos hasta que se abrió el Canal de Panamá en 1914."
 },
 "Huelga de Cananea (1906)": {
+"img": {"src": "img/porfiriato/huelga-de-cananea-1906.jpg", "alt": "Huelga de Cananea (1906)", "cap": "Huelga de Cananea. Agustín Casasola.", "url": "https://commons.wikimedia.org/wiki/File:Cananea_tienda_de_raya.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 1 de junio de 1906 los mineros de Cananea se declararon en huelga por mejores salarios y contra la preferencia por los trabajadores estadounidenses. El gobierno de Sonora permitió que entraran fuerzas armadas de Arizona. Hubo muertos y la huelga fue reprimida."
 },

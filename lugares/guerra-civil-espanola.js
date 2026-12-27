@@ -76,6 +76,7 @@ window.LUGARES={
 "t": "En un día de mercado, aviones alemanes de la Legión Cóndor e italianos bombardearon durante horas la villa vasca, símbolo para los nacionalistas. El número de víctimas es discutido, entre unos 150 y unos 300 según estudios recientes. Los sublevados negaron los hechos y culparon a los republicanos. Picasso pintó su obra para el pabellón español de la Exposición de París de 1937."
 },
 "Guadalajara (mar. 1937)": {
+"img": {"src": "img/guerra-civil-espanola/guadalajara-mar-1937.jpg", "alt": "Guadalajara (mar. 1937)", "cap": "Guadalajara. Studnitz, von H.G.", "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2006-1204-500,_Spanien,_Schlacht_um_Guadalajara.jpg", "lic": "CC BY-SA 3.0 de · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El Corpo Truppe Volontarie italiano, con unos 30.000 hombres y tanquetas, atacó desde Sigüenza hacia Guadalajara, para cortar Madrid. Con lluvia y barro, y la superioridad aérea republicana, los italianos quedaron inmovilizados. El 18 de marzo las brigadas republicanas, con el apoyo de blindados soviéticos, contraatacaron. Fue una derrota que humilló a Mussolini. Entre los republicanos luchaban italianos antifascistas del batallón Garibaldi."
 },

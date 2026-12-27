@@ -2,11 +2,6 @@
  "mapa": "guerras-medicas",
  "imagenes": [
   {
-   "estrella": "Maratón (490 a. C.)",
-   "search": "Battle of Marathon painting",
-   "alt": "Maratón (490 a. C.)"
-  },
-  {
    "estrella": "Termópilas y Artemisio",
    "search": "Leonidas at Thermopylae David painting",
    "alt": "Termópilas y Artemisio"
@@ -25,6 +20,31 @@
    "estrella": "Sardes",
    "search": "Sardis temple of Artemis",
    "alt": "Sardes"
+  },
+  {
+   "estrella": "Sardes incendiada (498 a. C.)",
+   "search": "Burning of Sardis 498 BC",
+   "alt": "Sardes incendiada (498 a. C.)"
+  },
+  {
+   "estrella": "Lade (494 a. C.)",
+   "search": "Battle of Lade 494 BC",
+   "alt": "Lade (494 a. C.)"
+  },
+  {
+   "estrella": "Mardonio pierde su flota en el Athos (492 a. C.)",
+   "search": "Mardonius Athos fleet 492 BC",
+   "alt": "Mardonio pierde su flota en el Athos (492 a. C.)"
+  },
+  {
+   "estrella": "Salamina (480 a. C.)",
+   "search": "Battle of Salamis Kaulbach painting",
+   "alt": "Salamina (480 a. C.)"
+  },
+  {
+   "estrella": "Mícale (479 a. C.)",
+   "search": "Battle of Mycale",
+   "alt": "Mícale (479 a. C.)"
   }
  ]
 }

@@ -60,6 +60,7 @@ window.LUGARES={
 "t": "El canal, de unos 160 km, fue diseñado por el francés Ferdinand de Lesseps con capital francés y egipcio. Se construyó con unos 1,5 millones de obreros egipcios en trabajos forzados, y muchos murieron. Acortó entre un 30 % y 40 % la ruta de Europa a la India. Gran Bretaña, que no lo había apoyado, compró en 1875 las acciones del jedive de Egipto y pasó a controlarlo."
 },
 "Guerras del Opio (1839–1860)": {
+"img": {"src": "img/imperialismo-siglo-xix/guerras-del-opio-18391860.jpg", "alt": "Guerras del Opio (1839–1860)", "cap": "Guerras del Opio. William Adolphus Knell.", "url": "https://commons.wikimedia.org/wiki/File:HMS_%E2%80%98Nemesis%E2%80%99_and_boats_attacking_a_masked_Battery,_February_23rd_1841_(First_Opium_War)_CKS_2019.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Los comerciantes británicos vendían opio de la India en China, lo que provocó adicción y salida de plata. Cuando China prohibió el comercio, Gran Bretaña atacó. Por el Tratado de Nankín (1842), China cedió Hong Kong, abrió cinco puertos y pagó una indemnización. En la segunda guerra, de 1856 a 1860, británicos y franceses ocuparon Pekín y quemaron el Palacio de Verano. Se legalizó el opio."
 },
@@ -80,6 +81,7 @@ window.LUGARES={
 "t": "Una expedición francesa de Marchand, que había atravesado África desde el Congo, llegó a Fachoda, en el Nilo, para unir las colonias francesas del oeste con el mar Rojo. Kitchener, que acababa de derrotar a los mahdistas en Omdurmán, llegó con una fuerza mayor. Ninguno quería la guerra. Francia cedió y, en 1899, aceptó que el Alto Nilo quedaba bajo influencia británica. Esto allanó el camino hacia la Entente Cordiale de 1904."
 },
 "Adua (1896)": {
+"img": {"src": "img/imperialismo-siglo-xix/adua-1896.jpg", "alt": "Adua (1896)", "cap": "Adua. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Ethiopian_painting,_Battle_of_Adwa,_1896.jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Italia pretendía convertir Etiopía en protectorado. El emperador Menelik II movilizó un gran ejército, con unos 100.000 hombres y fusiles modernos comprados a Francia y Rusia. En Adua, el 1 de marzo de 1896, derrotó a los italianos, que perdieron unos 6.000 muertos. Italia reconoció la independencia de Etiopía. Fue un símbolo de resistencia africana, y Mussolini la invadió en 1935."
 },

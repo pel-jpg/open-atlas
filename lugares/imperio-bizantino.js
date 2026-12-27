@@ -4,6 +4,7 @@ window.LUGARES={
 "t": "Antigua capital del Imperio, tomada por los ostrogodos de Teodorico. Belisario la ocupó en el año 536, en la guerra gótica de Justiniano, y resistió un sitio en 537-538. Después de 20 años de guerra, la ciudad había perdido mucha población. El papa, formalmente súbdito del emperador, tuvo relaciones tensas con Constantinopla, por la autoridad religiosa y por razones teológicas."
 },
 "Rávena": {
+"img": {"src": "img/imperio-bizantino/ravena.jpg", "alt": "Rávena", "cap": "Rávena. Steven Zucker.", "url": "https://commons.wikimedia.org/wiki/File:Justinian_mosaic,_San_Vitale,_consecrated_547,_Ravenna,_Italy.jpg", "lic": "CC BY 2.0 · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Capital del exarcado de Italia, creado hacia 584 por Mauricio, con un exarca, un gobernador militar y civil. Era una región con Venecia, Roma y el sur. Los lombardos conquistaron Rávena en 751, con Astolfo, y puso fin al dominio bizantino en el norte de Italia. Conserva los mosaicos de San Vital, con Justiniano y Teodora."
 },

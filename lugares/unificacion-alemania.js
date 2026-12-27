@@ -44,10 +44,12 @@ window.LUGARES={
 "t": "Capital de la Polonia rusa. El levantamiento polaco de 1863 contra el zar fue reprimido con dureza. Bismarck apoyó a Rusia con la convención Alvensleben, para cerrar la frontera a los rebeldes, mientras que Francia y Gran Bretaña protestaron. Esta ayuda aseguró la benevolencia rusa durante las guerras con Dinamarca, Austria y Francia."
 },
 "Congreso de Viena (1814-15)": {
+"img": {"src": "img/unificacion-alemania/congreso-de-viena-1814-15.jpg", "alt": "Congreso de Viena (1814-15)", "cap": "Congreso de Viena. After Jean-Baptiste Isabey.", "url": "https://commons.wikimedia.org/wiki/File:Congress_of_Vienna.PNG", "lic": "CC BY-SA 3.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras las guerras napoleónicas, las potencias vencedoras sustituyeron los más de trescientos Estados del antiguo Sacro Imperio por una Confederación de 39 miembros, entre ellos Austria, Prusia, reinos, ducados y cuatro ciudades libres. Su órgano común, la Dieta de Fráncfort, estaba presidido por Austria. El nacionalismo liberal alemán, nacido en la lucha contra Napoleón, quedó sin satisfacer."
 },
 "Dybbøl (abr. 1864)": {
+"img": {"src": "img/unificacion-alemania/dybbl-abr-1864.jpg", "alt": "Dybbøl (abr. 1864)", "cap": "Dybbøl. Vilhelm Rosenstand.", "url": "https://commons.wikimedia.org/wiki/File:8_brigades_angreb_ved_Dybb%C3%B8l_1864.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La guerra surgió cuando Dinamarca intentó incorporar el ducado de Schleswig. Prusia y Austria intervinieron en nombre de la Confederación. Las trincheras danesas de Dybbøl, que protegían el paso a la isla de Als, fueron bombardeadas con artillería rayada prusiana y asaltadas el 18 de abril. Por la paz de octubre, Dinamarca perdió Schleswig, Holstein y Lauenburgo, que Prusia y Austria administraron conjuntamente."
 },
@@ -72,6 +74,7 @@ window.LUGARES={
 "t": "El 18 de agosto, el ejército alemán atacó a Bazaine en Gravelotte y Saint-Privat. Aunque los alemanes sufrieron muchas bajas, Bazaine se retiró a Metz, donde quedó cercado con unos 170.000 hombres. Esto impidió que se uniese al ejército de Mac-Mahon. Metz capituló el 27 de octubre, sin haber hecho una salida decisiva, y sus soldados fueron enviados prisioneros a Alemania."
 },
 "Versalles: se proclama el Imperio (18 ene. 1871)": {
+"img": {"src": "img/unificacion-alemania/versalles-se-proclama-el-imperio-18-ene-.jpg", "alt": "Versalles: se proclama el Imperio (18 ene. 1871)", "cap": "Versalles: se proclama el Imperio. Anton von Werner.", "url": "https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Con París todavía sitiada, los príncipes alemanes se reunieron en el palacio de Versalles, símbolo de la monarquía francesa, para proclamar a Guillermo I emperador alemán. El acto fue elegido por Bismarck: Guillermo aceptó con reticencia el título de «emperador alemán» y no de «emperador de Alemania». El nuevo Imperio estaba formado por 25 Estados bajo la hegemonía prusiana."
 },

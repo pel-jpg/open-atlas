@@ -7,11 +7,6 @@
    "alt": "Toma de la Bastilla (14 jul. 1789)"
   },
   {
-   "estrella": "Constitución de 1791",
-   "search": "Constitution de 1791 painting",
-   "alt": "Constitución de 1791"
-  },
-  {
    "estrella": "París: caída del rey (1792) y ejecución (1793)",
    "search": "Prise des Tuileries 10 août 1792 painting",
    "alt": "París: caída del rey (1792) y ejecución (1793)"
@@ -20,6 +15,81 @@
    "estrella": "Tolón: sitio de Napoleón (1793)",
    "search": "Siege of Toulon 1793 painting",
    "alt": "Tolón: sitio de Napoleón (1793)"
+  },
+  {
+   "estrella": "Juramento del Juego de Pelota (1789)",
+   "search": "Tennis Court Oath David painting",
+   "alt": "Juramento del Juego de Pelota (1789)"
+  },
+  {
+   "estrella": "Gran Miedo en el campo (jul.-ago. 1789)",
+   "search": "Great Fear 1789 France engraving",
+   "alt": "Gran Miedo en el campo (jul.-ago. 1789)"
+  },
+  {
+   "estrella": "Varennes: el rey es detenido (jun. 1791)",
+   "search": "Arrest of Louis XVI at Varennes 1791 engraving",
+   "alt": "Varennes: el rey es detenido (jun. 1791)"
+  },
+  {
+   "estrella": "Valmy (20 sep. 1792)",
+   "search": "Battle of Valmy 1792 painting",
+   "alt": "Valmy (20 sep. 1792)"
+  },
+  {
+   "estrella": "Jemappes (6 nov. 1792)",
+   "search": "Battle of Jemappes 1792 painting Vernet",
+   "alt": "Jemappes (6 nov. 1792)"
+  },
+  {
+   "estrella": "Maguncia (oct. 1792)",
+   "search": "Siege of Mainz 1793",
+   "alt": "Maguncia (oct. 1792)"
+  },
+  {
+   "estrella": "Vendée: Cholet (oct. 1793)",
+   "search": "Battle of Cholet 1793 Vendée painting",
+   "alt": "Vendée: Cholet (oct. 1793)"
+  },
+  {
+   "estrella": "Lyon sometida (oct. 1793)",
+   "search": "Siege of Lyon 1793",
+   "alt": "Lyon sometida (oct. 1793)"
+  },
+  {
+   "estrella": "Fleurus (26 jun. 1794)",
+   "search": "Battle of Fleurus 1794 painting",
+   "alt": "Fleurus (26 jun. 1794)"
+  },
+  {
+   "estrella": "Robespierre cae (27 jul. 1794)",
+   "search": "Arrest of Robespierre 9 Thermidor painting",
+   "alt": "Robespierre cae (27 jul. 1794)"
+  },
+  {
+   "estrella": "Lodi (mayo 1796)",
+   "search": "Battle of Lodi 1796 Napoleon bridge painting",
+   "alt": "Lodi (mayo 1796)"
+  },
+  {
+   "estrella": "Arcole (nov. 1796)",
+   "search": "Napoleon at the Bridge of Arcole Gros painting",
+   "alt": "Arcole (nov. 1796)"
+  },
+  {
+   "estrella": "Campo Formio (oct. 1797)",
+   "search": "Treaty of Campo Formio 1797",
+   "alt": "Campo Formio (oct. 1797)"
+  },
+  {
+   "estrella": "Roma: república (feb. 1798)",
+   "search": "Roman Republic 1798 French",
+   "alt": "Roma: república (feb. 1798)"
+  },
+  {
+   "estrella": "18 de brumario (nov. 1799)",
+   "search": "Coup of 18 Brumaire Bouchot painting",
+   "alt": "18 de brumario (nov. 1799)"
   }
  ]
 }

@@ -104,6 +104,7 @@ window.LUGARES={
 "t": "En esta localidad michoacana, el Congreso insurgente promulgó el 22 de octubre de 1814 la Constitución de Apatzingán, llamada «Decreto Constitucional para la Libertad de la América Mexicana». Estableció la soberanía popular, la división de poderes y los derechos de los ciudadanos, aunque nunca llegó a aplicarse plenamente."
 },
 "Constitución de Apatzingán (1814)": {
+"img": {"src": "img/independencia/constitucion-de-apatzingan-1814.jpg", "alt": "Constitución de Apatzingán (1814)", "cap": "Constitución de Apatzingán. Mexican government.", "url": "https://commons.wikimedia.org/wiki/File:Const_apatzingan.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Primer texto constitucional de la insurgencia. Se aprobó cuando el Congreso era perseguido por los realistas. Estableció un gobierno republicano y reconoció la soberanía popular. No llegó a aplicarse plenamente."
 },
@@ -152,6 +153,7 @@ window.LUGARES={
 "t": "Acuerdo entre Agustín de Iturbide y Juan O’Donojú, considerado el último virrey. Reconocía la independencia de México y confirmaba el Plan de Iguala. España nunca lo aceptó, y solo reconoció a México en 1836."
 },
 "Entrada del Ejército Trigarante (27 sept. 1821)": {
+"img": {"src": "img/independencia/entrada-del-ejercito-trigarante-27-sept-.jpg", "alt": "Entrada del Ejército Trigarante (27 sept. 1821)", "cap": "Entrada del Ejército Trigarante. Jaontiveros.", "url": "https://commons.wikimedia.org/wiki/File:Entrada_del_Trigarante.JPG", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 27 de septiembre de 1821, día del cumpleaños de Iturbide, el Ejército Trigarante entró en la Ciudad de México. Al día siguiente, la Junta Provisional Gubernativa firmó el Acta de Independencia del Imperio Mexicano."
 },

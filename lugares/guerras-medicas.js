@@ -20,6 +20,7 @@ window.LUGARES={
 "t": "Gran ciudad jonia con el templo de Artemisa, una de las siete maravillas. En 498 a. C. los atenienses y jonios desembarcaron cerca y marcharon sobre Sardes desde allí. Al regresar fueron alcanzados por los persas y derrotados junto a Éfeso, tras lo cual Atenas retiró su apoyo a la revuelta. Con Persia fue después una importante ciudad costera."
 },
 "Sardes": {
+"img": {"src": "img/guerras-medicas/sardes.jpg", "alt": "Sardes", "cap": "Sardes. simonjenkins' photos.", "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Artemis_Sardis_Turkey.jpg", "lic": "CC BY-SA 2.0 · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Capital de la antigua Lidia, del rey Creso, y sede del sátrapa persa de la región. Era el extremo occidental de la Ruta Real de 2.500 km que llegaba desde Susa. En 498 a. C. los jonios y atenienses la tomaron y la incendiaron, salvo la acrópolis. Según Heródoto, Darío ordenó que un esclavo le repitiera tres veces al día «Señor, acuérdate de los atenienses»."
 },
@@ -68,6 +69,7 @@ window.LUGARES={
 "t": "Los persas desembarcaron en la bahía de Maratón, a unos 40 km de Atenas, guiados por el antiguo tirano Hipias. Milcíades convenció a los atenienses de atacar y reforzó los flancos de su formación, de modo que los persas, rodeados, huyeron a las naves. Murieron 192 atenienses, enterrados en un túmulo que aún existe, y unos 6.400 persas según Heródoto. La carrera del mensajero hasta Atenas es una leyenda posterior."
 },
 "Termópilas y Artemisio": {
+"img": {"src": "img/guerras-medicas/termopilas-y-artemisio.jpg", "alt": "Termópilas y Artemisio", "cap": "Termópilas y Artemisio. Jacques-Louis David.", "url": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_Leonidas_at_Thermopylae_(detail)_-_WGA6096.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En el desfiladero entre el monte y el mar, los griegos resistieron dos días de ataques frontales. Un traidor, Efialtes, indicó a los persas el sendero de montaña. Leónidas despidió a casi todos los aliados y se quedó con sus 300 espartanos y unos mil focenses y tespios, que murieron luchando. Al mismo tiempo, en Artemisio, la flota griega combatió con resultado indeciso y se retiró al conocer la derrota."
 },

@@ -40,6 +40,7 @@ window.LUGARES={
 "t": "Capital de Yugoslavia, donde Tito rompió con Stalin en 1948 y siguió una vía propia, el «socialismo autogestionario», fuera del Pacto de Varsovia. Fue sede, en septiembre de 1961, de la primera cumbre de los países no alineados, con Nehru, Nasser, Sukarno y Nkrumah. Yugoslavia recibió ayuda de Occidente y equilibró entre ambos bloques."
 },
 "Yalta (feb. 1945)": {
+"img": {"src": "img/guerra-fria/yalta-feb-1945.jpg", "alt": "Yalta (feb. 1945)", "cap": "Yalta. Photograph from the Army Signal Corps Collection in the U.S. National.", "url": "https://commons.wikimedia.org/wiki/File:Yalta_summit_1945_with_Churchill,_Roosevelt,_Stalin.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Roosevelt, Churchill y Stalin se reunieron en un palacio de Crimea. Acordaron dividir Alemania en zonas de ocupación, la creación de la ONU y la entrada de la URSS en la guerra contra Japón. Sobre Polonia se prometieron elecciones libres, que no se celebraron como se esperaba. Más tarde, se acusó a Roosevelt de ceder Europa del Este, aunque el Ejército Rojo ya la controlaba."
 },
@@ -60,6 +61,7 @@ window.LUGARES={
 "t": "En Grecia, los comunistas luchaban contra el gobierno monárquico desde 1946, y en Turquía la URSS presionaba por los estrechos. Gran Bretaña, agotada, anunció que no podía seguir ayudando. El 12 de marzo de 1947, el presidente Truman pidió al Congreso 400 millones de dólares para ambos países, y declaró que EE. UU. apoyaría a los pueblos libres amenazados. Fue el inicio de la política de contención."
 },
 "Guerra de Corea (1950–53)": {
+"img": {"src": "img/guerra-fria/guerra-de-corea-195053.jpg", "alt": "Guerra de Corea (1950–53)", "cap": "Guerra de Corea. Camera Operator: SGT. RILEY.", "url": "https://commons.wikimedia.org/wiki/File:HA-SC-98-06983-Crew_of_M24_along_Naktong_River_front-Korean_war-17_Aug_1950.JPEG", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "El 25 de junio de 1950, Corea del Norte, con apoyo de Stalin, invadió el sur. La ONU envió una fuerza dirigida por EE. UU., a las órdenes del general MacArthur, que llegó casi a la frontera china tras el desembarco de Inchon. China intervino con cientos de miles de soldados. El frente se estabilizó en el paralelo 38. El armisticio de Panmunjom (1953) no fue un tratado de paz y las dos Coreas siguen técnicamente en guerra."
 },
@@ -84,6 +86,7 @@ window.LUGARES={
 "t": "Aviones espía U-2 detectaron misiles soviéticos de alcance medio en Cuba. Kennedy anunció el 22 de octubre un bloqueo naval de la isla. El 27 de octubre un U-2 fue derribado. Tras trece días de máxima tensión, Jrushchov aceptó retirar los misiles a cambio de que EE. UU. prometiera no invadir Cuba y, en secreto, retirara sus misiles de Turquía. Se instaló después el «teléfono rojo»."
 },
 "Conferencia de Bandung (1955)": {
+"img": {"src": "img/guerra-fria/conferencia-de-bandung-1955.jpg", "alt": "Conferencia de Bandung (1955)", "cap": "Conferencia de Bandung. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Asian%E2%80%93African_Conference_at_Bandung_April_1955.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Se reunieron en Indonesia 29 países de Asia y África, la mayoría recién independizados, con líderes como Nehru, Nasser, Zhou Enlai y Sukarno. Condenaron el colonialismo y declararon su neutralidad respecto a los bloques. Propusieron principios de coexistencia pacífica. Fue el origen del movimiento de los países no alineados, que se constituyó en Belgrado en 1961."
 },
@@ -152,6 +155,7 @@ window.LUGARES={
 "t": "En la Conferencia de Seguridad y Cooperación en Europa participaron 35 países. El Acta Final reconoció la inviolabilidad de las fronteras de posguerra, que satisfacía a la URSS, y comprometió a respetar los derechos humanos y las libertades fundamentales. Grupos de disidentes del bloque, como los de la Carta 77 en Checoslovaquia, usaron este compromiso para exigir derechos."
 },
 "Solidaridad, Gdansk (1980)": {
+"img": {"src": "img/guerra-fria/solidaridad-gdansk-1980.jpg", "alt": "Solidaridad, Gdansk (1980)", "cap": "Solidaridad, Gdansk. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Solidarity_August_1980_gate_of_Gda%C5%84sk_Shipyard.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En agosto de 1980, tras una subida de precios, los obreros de los astilleros Lenin de Gdansk iniciaron una huelga. El electricista Lech Wałęsa la lideró. El gobierno aceptó la creación de un sindicato libre, Solidaridad, que llegó a tener unos 10 millones de afiliados. En diciembre de 1981, el general Jaruzelski impuso la ley marcial y lo prohibió, pero siguió en la clandestinidad."
 },

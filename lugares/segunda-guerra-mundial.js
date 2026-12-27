@@ -32,6 +32,7 @@ window.LUGARES={
 "t": "Ciudad de Oahu, en Hawái, y base de la flota estadounidense del Pacífico en Pearl Harbor. El 7 de diciembre de 1941 los japoneses atacaron por sorpresa con unos 350 aviones, hundieron o dañaron ocho acorazados y mataron a unas 2.400 personas. Los portaaviones no estaban en el puerto. EE. UU. declaró la guerra a Japón al día siguiente."
 },
 "Pearl Harbor (7 dic. 1941)": {
+"img": {"src": "img/segunda-guerra-mundial/pearl-harbor-7-dic-1941.jpg", "alt": "Pearl Harbor (7 dic. 1941)", "cap": "Pearl Harbor. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:USS_SHAW_exploding_Pearl_Harbor_Nara_80-G-16871_2.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "A las 7:55 de la mañana, seis portaaviones japoneses lanzaron unos 350 aviones contra la flota del Pacífico, anclada en Hawái. Murieron unos 2.400 estadounidenses y fueron hundidos o dañados ocho acorazados. Los portaaviones no estaban allí. Roosevelt habló de «un día de infamia» y EE. UU. declaró la guerra. Alemania e Italia declararon la guerra a EE. UU. pocos días después."
 },
@@ -124,6 +125,7 @@ window.LUGARES={
 "t": "Hitler quería destruir Leningrado por hambre, sin entrar en ella. Con el cerco desde septiembre de 1941, la ciudad quedó aislada, con los alemanes por el sur y los finlandeses por el norte. Más de 800 días después, en enero de 1944, el Ejército Rojo levantó el sitio. Murieron entre 600.000 y un millón de habitantes, casi todos de hambre y frío."
 },
 "Stalingrado (1942-43)": {
+"img": {"src": "img/segunda-guerra-mundial/stalingrado-1942-43.jpg", "alt": "Stalingrado (1942-43)", "cap": "Stalingrado. Главархив Москвы.", "url": "https://commons.wikimedia.org/wiki/File:Photographs_of_Stalingrad_Battle_by_mos.ru_03.jpg", "lic": "CC BY 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "La ciudad del Volga, con el nombre del líder soviético, era un objetivo simbólico y estratégico, por el petróleo del Cáucaso. Durante cinco meses se combatió en cada calle y fábrica. En noviembre de 1942, la operación Urano rodeó al 6.º ejército alemán, y Hitler prohibió la retirada. Paulus se rindió el 2 de febrero de 1943 con 90.000 hombres, de los que pocos regresaron. Las bajas totales superaron los dos millones."
 },

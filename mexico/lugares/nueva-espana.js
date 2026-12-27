@@ -1,5 +1,6 @@
 window.LUGARES={
 "Villa Rica de la Vera Cruz": {
+"img": {"src": "img/nueva-espana/cortes-retrato.jpg", "alt": "Retrato de Hernán Cortés con su escudo y armadura", "cap": "Retrato de Hernán Cortés, siglo XVII. Museo Nacional del Virreinato.", "url": "https://commons.wikimedia.org/wiki/File:Hern%C3%A1n_Cort%C3%A9s_Retrato_Portrait_17th_century.png", "lic": "Dominio público · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Primera población española en lo que hoy es México, fundada por Cortés en 1519 en la costa de Veracruz. Con su fundación, Cortés creó un ayuntamiento propio, lo que le permitió actuar sin depender del gobernador de Cuba. Después la ciudad cambió de lugar y dio origen al actual puerto de Veracruz."
 },
@@ -8,10 +9,12 @@ window.LUGARES={
 "t": "Ciudad de los totonacas en la costa de Veracruz. Sus gobernantes, descontentos con el tributo que pagaban a los mexicas, se aliaron con Cortés en 1519 y le dieron guerreros y porteadores."
 },
 "Tlaxcala": {
+"img": {"src": "img/nueva-espana/tlaxcala.jpg", "alt": "La Malinche y Hernán Cortés en el Lienzo de Tlaxcala", "cap": "Tlaxcala. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Malinche_Tlaxcala.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Señorío independiente, enemigo de los mexicas. Tras unos combates con Cortés en 1519, los tlaxcaltecas se aliaron con él y fueron decisivos en la conquista de Tenochtitlan, a la que aportaron miles de guerreros. Después recibieron privilegios de la Corona."
 },
 "Cholula": {
+"img": {"src": "img/nueva-espana/cholula.jpg", "alt": "Matanza de Cholula según el Lienzo de Tlaxcala", "cap": "Cholula. ALEXIS MARIN A.", "url": "https://commons.wikimedia.org/wiki/File:Matanza_de_Cholula_-_Lienzo_de_Tlaxcala.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Ciudad",
 "t": "Ciudad sagrada del valle de Puebla, con la mayor pirámide por volumen del mundo. En octubre de 1519 los españoles y sus aliados mataron a muchos cholultecas, en una matanza que sirvió de advertencia a los pueblos del camino."
 },
@@ -24,14 +27,17 @@ window.LUGARES={
 "t": "Capital mexica construida en un islote del lago de Texcoco. Cortés entró en ella en noviembre de 1519. Tras la Noche Triste y un sitio de unos tres meses, la ciudad se rindió el 13 de agosto de 1521. Sobre sus ruinas se fundó la Ciudad de México."
 },
 "Noche Triste (1520)": {
+"img": {"src": "img/nueva-espana/noche-triste-1520.jpg", "alt": "Noche Triste (1520)", "cap": "Noche Triste. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:The_Sad_Night_(Noche_Triste)_(Conquest_of_Mexico)_Painting.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "En la noche del 30 de junio al 1 de julio de 1520, los españoles huyeron de Tenochtitlan por la calzada de Tacuba, acosados por los mexicas, después de la muerte de Moctezuma II. Perdieron muchos hombres, caballos y el oro que llevaban. Se recuerda como la «Noche Triste», aunque para los mexicas fue una victoria."
 },
 "Rendición de Tenochtitlan (1521)": {
+"img": {"src": "img/nueva-espana/rendicion-tenochtitlan.jpg", "alt": "Pintura del asalto español a Tenochtitlan por la calzada", "cap": "«Conquista de México por Cortés», pintura anónima del siglo XVII.", "url": "https://commons.wikimedia.org/wiki/File:The_Conquest_of_Tenochtitlan.jpg", "lic": "Dominio público · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Tras un sitio de unos tres meses, con los bergantines españoles en el lago, el bloqueo, el hambre y la viruela, Cuauhtémoc, el último gobernante mexica, fue capturado y la ciudad se rindió el 13 de agosto de 1521. Fue la victoria de los españoles y de sus miles de aliados indígenas. Sobre ella se fundó la Ciudad de México."
 },
 "Ciudad de México": {
+"img": {"src": "img/nueva-espana/biombo-ciudad-mexico.jpg", "alt": "Detalle de una vista de la Ciudad de México con edificios y acequias", "cap": "Detalle del Biombo de la Conquista (vista de la Ciudad de México), finales del siglo XVII. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Biombo_con_la_Conquista_de_México,_s._XVII_(detalle_2).jpg", "lic": "Dominio público · Wikimedia Commons"},
 "k": "Capital",
 "t": "Fundada por los españoles sobre Tenochtitlan después de 1521. Fue capital de la Nueva España y sede del virrey, de la Audiencia, del arzobispado y de la Universidad (1551). Hacia 1800 era la mayor ciudad de América, con unos 110 000 a 130 000 habitantes, según las estimaciones."
 },

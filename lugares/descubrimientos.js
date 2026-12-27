@@ -116,10 +116,12 @@ window.LUGARES={
 "t": "Vasco da Gama salió de Lisboa en 1497 con cuatro naves y unos 170 hombres. Dobló el Cabo, siguió hasta Malindi, donde un piloto le guió a través del Índico. Llegó a Calicut en mayo de 1498. El gobernante local, el zamorín, lo recibió con recelo, y los comerciantes musulmanes se opusieron a él. Volvió con especias que se vendieron con gran beneficio, aunque murió casi la mitad de los hombres."
 },
 "Colón llega a América (1492)": {
+"img": {"src": "img/descubrimientos/colon-llega-a-america-1492.jpg", "alt": "Colón llega a América (1492)", "cap": "Colón llega a América. The Bureau of Engraving and Printing.", "url": "https://commons.wikimedia.org/wiki/File:BEP-(Multiple)-Landing_of_Columbus_(Vanderlyn).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Con el apoyo de los Reyes Católicos, y tras años de rechazos, Colón zarpó de Palos el 3 de agosto con la Santa María, la Pinta y la Niña. Calculó mal el tamaño de la Tierra, creyendo que Asia estaba más cerca. Tras una escala en Canarias y 33 días en el Atlántico, avistaron tierra la noche del 11 al 12 de octubre. Desembarcó en Guanahani, en las Bahamas."
 },
 "Brasil (1500)": {
+"img": {"src": "img/descubrimientos/brasil-1500.jpg", "alt": "Brasil (1500)", "cap": "Brasil. Aurélio de Figueiredo.", "url": "https://commons.wikimedia.org/wiki/File:Pedro_alvares_cabral_discovery_of_brazil_1500.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Pedro Álvares Cabral dirigía una flota de trece naves a la India. Para evitar las calmas del golfo de Guinea se alejó mucho hacia el oeste y avistó tierra el 22 de abril. Tomó posesión del territorio en nombre del rey Manuel I. Según el Tratado de Tordesillas (1494), que repartía el mundo entre Castilla y Portugal por una línea al oeste de Cabo Verde, esa tierra pertenecía a Portugal."
 },

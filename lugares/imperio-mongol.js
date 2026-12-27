@@ -100,6 +100,7 @@ window.LUGARES={
 "t": "Kiev, la mayor ciudad de Rusia, resistió un asedio de varias semanas en el invierno de 1240. Los mongoles la tomaron el 6 de diciembre con máquinas de asedio. Casi todos los habitantes fueron muertos o esclavizados. Desde entonces, la antigua capital quedó reducida a una pequeña villa y el centro político se desplazó hacia el norte, a Vladimir y luego a Moscú."
 },
 "Legnica (1241)": {
+"img": {"src": "img/imperio-mongol/legnica-1241.jpg", "alt": "Legnica (1241)", "cap": "Legnica. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Legnica1241-From_Legend_of_Saint_Hedwig.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Mientras Batu atacaba Hungría, otro ejército mongol invadió Polonia. En Legnica, el 9 de abril, derrotó a Enrique II el Piadoso, duque de Silesia, que murió en la batalla. Se dice que los mongoles recogieron los oídos de los muertos en sacos. No siguieron hacia Alemania, pues se reunieron con Batu en Hungría. La muerte del gran kan Ögedei, en diciembre, hizo que se retiraran."
 },

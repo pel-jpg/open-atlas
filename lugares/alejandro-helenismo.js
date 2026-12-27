@@ -92,6 +92,7 @@ window.LUGARES={
 "t": "Filipo reorganizó el ejército macedonio con la falange de sarisas y una caballería muy entrenada. En Queronea, Beocia, se enfrentó a Atenas, Tebas y sus aliados. Alejandro, con 18 años, mandó el ala de caballería que destruyó el Batallón Sagrado de Tebas, formado por 300 soldados. Poco después se creó la Liga de Corinto, que dio a Filipo el mando de una expedición contra Persia."
 },
 "Gránico (334)": {
+"img": {"src": "img/alejandro-helenismo/granico-334.jpg", "alt": "Gránico (334)", "cap": "Gránico. Charles Le Brun.", "url": "https://commons.wikimedia.org/wiki/File:Spithridates_attacking_Alexander_from_behind_at_the_Battle_of_Granicus.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Alejandro cruzó el Helesponto con unos 40.000 hombres. Los sátrapas persas, aconsejados por el griego Memnón de Rodas, lo esperaron en la orilla del río Gránico. Alejandro atacó de frente a caballo, estuvo a punto de morir golpeado en el casco y fue salvado por Clito. Venció y envió trofeos a Atenas. La victoria dio acceso a las ciudades griegas de Asia Menor."
 },
@@ -100,6 +101,7 @@ window.LUGARES={
 "t": "Darío III reunió a su ejército y, tras cortar las comunicaciones de Alejandro, lo atacó en una llanura estrecha entre el mar y las montañas, donde su superioridad numérica no servía. Alejandro cargó contra el centro, donde estaba el rey. Darío huyó dejando su carro, su arco y a su familia. Alejandro trató con respeto a su madre, a su mujer y a sus hijas."
 },
 "Gaugamela (331)": {
+"img": {"src": "img/alejandro-helenismo/gaugamela-331.jpg", "alt": "Gaugamela (331)", "cap": "Gaugamela. Charles Le Brun (1619-1690).", "url": "https://commons.wikimedia.org/wiki/File:Battle_of_Gaugamela_(1_October_331_BCE).jpg", "lic": "CC BY-SA 4.0 · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Darío escogió un llano amplio en Mesopotamia para sacar provecho de su caballería, sus carros con hoces y quince elefantes. Alejandro adoptó una formación oblicua, atrajo a la caballería persa hacia un flanco y abrió un hueco en el centro. Se lanzó hacia Darío, que huyó otra vez. El rey persa fue asesinado por uno de sus sátrapas en 330, y Alejandro se proclamó su sucesor."
 },
@@ -108,6 +110,7 @@ window.LUGARES={
 "t": "Después de conquistar Egipto, Alejandro eligió un lugar entre el mar y el lago Mareotis, cerca de la isla de Faros, y trazó el perímetro de la ciudad. Su arquitecto Dinócrates la diseñó con calles en cuadrícula. Bajo los Ptolomeos tuvo el Museo, la Biblioteca y el Faro, de unos 100 metros. Fue la mayor ciudad griega del Mediterráneo, con una gran comunidad judía."
 },
 "Incendio de Persépolis (330)": {
+"img": {"src": "img/alejandro-helenismo/incendio-de-persepolis-330.jpg", "alt": "Incendio de Persépolis (330)", "cap": "Incendio de Persépolis. Georges Rochegrosse.", "url": "https://commons.wikimedia.org/wiki/File:Georges-Antoine_Rochegrosse_Incendie_de_Persepolis_1890.jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Alejandro entró en Persépolis, donde se guardaba un enorme tesoro. Tras un banquete, y según algunos antiguos por instigación de la cortesana Táis, él mismo prendió fuego al palacio de Jerjes. Se dice que fue una venganza por la destrucción de los templos de Atenas. Otros piensan que fue una decisión política para mostrar que el imperio persa había acabado."
 },
@@ -116,6 +119,7 @@ window.LUGARES={
 "t": "Alejandro cruzó el río Hidaspes de noche y con tormenta, lejos del campamento de Poro. El rey indio tenía unos 200 elefantes y se defendió con gran valor. Alejandro lo derrotó y, admirado, le devolvió su reino. Poco después, en el río Hifasis, sus soldados, cansados tras ocho años de campaña, se negaron a continuar. Regresó por el valle del Indo y el desierto de Gedrosia."
 },
 "Muerte de Alejandro en Babilonia (323)": {
+"img": {"src": "img/alejandro-helenismo/muerte-de-alejandro-en-babilonia-323.jpg", "alt": "Muerte de Alejandro en Babilonia (323)", "cap": "Muerte de Alejandro en Babilonia. Autor desconocido.", "url": "https://commons.wikimedia.org/wiki/File:The_Death_of_Alexander_the_Great_after_the_painting_by_Karl_von_Piloty_(1886).jpg", "lic": "Public domain · Wikimedia Commons"},
 "k": "Acontecimiento",
 "t": "Alejandro enfermó tras un banquete y murió el 10 u 11 de junio, con 32 años. Se discute si fue malaria, fiebre tifoidea o envenenamiento. Al preguntarle a quién dejaba el reino, habría respondido «al más fuerte». No dejó heredero adulto: su hijo, Alejandro IV, nació después de su muerte. Sus generales, los diádocos, se repartieron el imperio."
 },
