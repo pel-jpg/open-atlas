@@ -1,1 +1,6 @@
 Maximiliano llega a México (1864) | ERROR RuntimeError('Commons no responde con datos')
+Plan de Tacubaya (1857) | ERROR RuntimeError('Commons no responde con datos')
+Batalla de Silao (1860) | Batalla de Silao, 10 de agosto de 1860.jpg | Public domain
+Batalla de Calpulalpan (1860) | Batalla de Calpulalpan.jpg | CC BY-SA 4.0
+Puebla: batalla del 5 de mayo (1862) | Batalla de Puebla, 5-5-1862 (1870).png | Public domain
+Querétaro: fusilamiento de Maximiliano (1867) | Edouard Manet 022.jpg | Public domain
