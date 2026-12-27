@@ -13,23 +13,46 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install pillow requests
-      - name: Descargar
-        run: |
-          if [ "${{ github.event.inputs.lista }}" = "todas" ]; then
-            for f in tools/imagenes/listas/*.json; do python3 tools/imagenes/bajar_imagenes.py "$f" || true; done
-          else
-            python3 tools/imagenes/bajar_imagenes.py "tools/imagenes/listas/${{ github.event.inputs.lista }}.json"
-          fi
-          python3 tools/imagenes/revision.py
-      - name: Guardar en una rama aparte (no toca main)
+      - name: Preparar rama de trabajo (continúa lo ya descargado)
         run: |
           git config user.name "Atlas Abierto bot"
           git config user.email "noreply@github.com"
-          git checkout -B "imagenes-${{ github.event.inputs.lista }}"
+          R="imagenes-${{ github.event.inputs.lista }}"
+          if git ls-remote --exit-code --heads origin "$R" >/dev/null 2>&1; then
+            git checkout -B "$R" "origin/$R"
+            git merge origin/main -X theirs --no-edit -m "Actualizar con main" || true
+          else
+            git checkout -B "$R"
+          fi
+      - name: Descargar (guarda tras cada mapa)
+        timeout-minutes: 340
+        run: |
+          R="imagenes-${{ github.event.inputs.lista }}"
+          guardar() {
+            git add img tools/imagenes/resultados
+            git commit -q -m "Imágenes libres descargadas ($1)" || true
+            git push -q -f origin "$R" || true
+          }
+          if [ "${{ github.event.inputs.lista }}" = "todas" ]; then
+            for f in tools/imagenes/listas/*.json; do
+              python3 tools/imagenes/bajar_imagenes.py "$f" || true
+              guardar "$(basename "$f" .json)"
+            done
+          else
+            python3 tools/imagenes/bajar_imagenes.py "tools/imagenes/listas/${{ github.event.inputs.lista }}.json" || true
+            guardar "${{ github.event.inputs.lista }}"
+          fi
+      - name: Hoja de revisión
+        if: always()
+        run: |
+          R="imagenes-${{ github.event.inputs.lista }}"
+          python3 tools/imagenes/revision.py || true
           git add img tools/imagenes/resultados tools/imagenes/revision.html
-          git commit -m "Imágenes libres descargadas: ${{ github.event.inputs.lista }}" || echo "Nada nuevo"
-          git push -f origin "imagenes-${{ github.event.inputs.lista }}"
+          git commit -q -m "Imágenes libres: hoja de revisión" || true
+          git push -q -f origin "$R" || true
