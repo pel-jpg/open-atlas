@@ -42,5 +42,49 @@
   "lic": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Narmer_Palette_(verso).jpg",
   "archivo": "Narmer Palette (verso).jpg"
+ },
+ {
+  "estrella": "Buhen",
+  "src": "img/egipto/buhen.jpg",
+  "alt": "Buhen",
+  "cap": "Pevnosti v Egyptě ~1200 př.Kr.  Zdroj:[1] Vol II. p.26. Zemanst.",
+  "autor": "Zemanst",
+  "fecha": "2020-11-30",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fortress_Buhen_Lover_Nubia_hiero.png",
+  "archivo": "Fortress Buhen Lover Nubia hiero.png"
+ },
+ {
+  "estrella": "Abu Simbel",
+  "src": "img/egipto/abu-simbel.jpg",
+  "alt": "Abu Simbel",
+  "cap": "Famous sanctuary of the temple of Ramses II, Abu Simbel, Egypt. The Great Temple at Abu Simbel, which took about twenty years to build, was. Diego Delso.",
+  "autor": "Diego Delso",
+  "fecha": "2022-04-02 07:19:15",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_26-28_HDR.jpg",
+  "archivo": "Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 26-28 HDR.jpg"
+ },
+ {
+  "estrella": "Serabit el-Jadim",
+  "src": "img/egipto/serabit-el-jadim.jpg",
+  "alt": "Serabit el-Jadim",
+  "cap": "The earliest trace of alphabetic writing was found at Serabit el-Khadim in the Sinai Peninsula, Egypt at a temple to the Goddess Hathor. Sin. NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Sci.",
+  "autor": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+  "fecha": "Taken on 7 November 2015",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Serabit_el-Khadim,_Egypt_(ASTER).jpg",
+  "archivo": "Serabit el-Khadim, Egypt (ASTER).jpg"
+ },
+ {
+  "estrella": "Mentuhotep II reunifica Egipto (c. 2050 a. C.)",
+  "src": "img/egipto/mentuhotep-ii-reunifica-egipto-c-2050-a-.jpg",
+  "alt": "Mentuhotep II reunifica Egipto (c. 2050 a. C.)",
+  "cap": "Statue, standing king, Mentuhotep, Nebhepetre. Autor desconocido.",
+  "autor": "Autor desconocido",
+  "fecha": "circa 2051date QS:P571,+2051-00-00T00:00:00Z/9,P1480,Q5727902–2000 B.C.\nPeriod: Middle Kingdom\nDynasty: Dynasty 11\nReign: reign of Mentuhotep II",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Statue_of_Nebhepetre_Mentuhotep_II_in_the_Jubilee_Garment_MET_DP302395.jpg",
+  "archivo": "Statue of Nebhepetre Mentuhotep II in the Jubilee Garment MET DP302395.jpg"
  }
 ]
